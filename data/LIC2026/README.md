@@ -11,7 +11,7 @@ Le 32 nuove schede hanno tutte le risposte chiuse compilate. Q2 è vuota in IMG_
 - Città: **Potenza**
 - Origine del kit: **Roma** (stessa denominazione degli altri dataset)
 - evento: **Lucania is comics**
-- Workbook: [questionari.xlsx](questionari.xlsx), con la struttura di `../ern2026/questionari.xlsx`.
+- Workbook principale unico: [data/questionari.xlsx](../questionari.xlsx), con tutti gli eventi. Filtrare città Potenza e kit Roma.
 - Dati riutilizzabili: [questionari.json](questionari.json).
 - ID univoci `LIC2026-IMG<n>` associati alle fotografie; la numerazione manoscritta è conservata nelle note.
 
@@ -30,7 +30,7 @@ Grafici, tabelle e report: [Roma / Potenza / LIC2026](../../kits/roma/potenza/LI
 Per rigenerare il report dalla radice del repository:
 
 ```sh
-hepscape plots data/LIC2026/questionari.xlsx --kit Roma --city Potenza --event "Lucania is comics" --out kits/roma/potenza/LIC2026
+hepscape plots data/questionari.xlsx --kit Roma --city Potenza --event "Lucania is comics" --out kits/roma/potenza/LIC2026
 ```
 
 La colonna `evento` è presente sia in **Dati codificati** sia in **Risposte originali**. Per la raccolta ERN2026 il valore è `ern2026`.

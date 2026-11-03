@@ -4,7 +4,7 @@
 
 109 schede del questionario ERNEST relative all’attività HEPscape!, trascritte e verificate con le correzioni confermate dal titolare dei dati. Città: Avezzano; origine del kit: Roma. La denominazione generale delle figure è «HEPscape! · Evento ERNEST – ERN 2026».
 
-- `data/ern2026/questionari.xlsx` è ora il workbook unico dei lotti Roma, Bari, Pisa e Perugia/Terni (325 schede); conserva risposte e codici delle 109 schede Roma.
+- `data/questionari.xlsx` è ora il workbook unico dei lotti Roma, Bari, Pisa e Perugia/Terni (325 schede); conserva risposte e codici delle 109 schede Roma.
 - `data/ern2026/trascrizione_storica.json` conserva risposte, annotazioni e storia delle verifiche della sessione, con i percorsi personali ridotti ai soli nomi dei file.
 - `data/ern2026/lotti/roma.json` conserva il lotto Roma nel formato del nuovo programma. I codici provengono dal workbook verificato; non da una nuova interpretazione delle foto.
 - `kits/roma/HEPscape_ERN2026_slide_originali.pdf` è una copia della raccolta finale della sessione originale.
@@ -29,7 +29,7 @@ La scansione e i ritagli usati per la revisione non sono pubblicati. I report pr
 
 Per Q1 e Q3–Q7 si applica esclusivamente la conversione 2→0, 1→1, 0→2. Q8 e Q11: sì→1, no→0. Genere ed età seguono la legenda comune; i vuoti diventano `null` nel JSON e 999 nel workbook. Q2 è convertita in maiuscolo, conservando il testo originale nel foglio delle risposte originali. Il campo `reviewed` indica il controllo della conversione della tabella fornita, non una verifica sulle fotografie.
 
-«INGRESSI BELLO?» (N=11) conserva il punto interrogativo della fonte. N=18 e N=20 sono identiche ma restano due schede distinte, come nella tabella. Sono disponibili il workbook Pisa in `kits/pisa/pisa/ERN2026/questionari_Pisa.xlsx` e il workbook unico in `data/ern2026/questionari.xlsx`. I report Roma/Bari già pubblicati conservano il proprio ambito e non includono Pisa.
+«INGRESSI BELLO?» (N=11) conserva il punto interrogativo della fonte. N=18 e N=20 sono identiche ma restano due schede distinte, come nella tabella. Sono disponibili il workbook Pisa in `kits/pisa/pisa/ERN2026/questionari_Pisa.xlsx` e il workbook unico in `data/questionari.xlsx`. I report Roma/Bari già pubblicati conservano il proprio ambito e non includono Pisa.
 
 ## Lotto Perugia / Terni
 

@@ -1,5 +1,5 @@
 {
-  "event": "Lucca Comics & Games 2026 - provvisorio",
+  "event": "Lucca Comics & Games 2026",
   "selection": {
     "kit": "Pisa",
     "city": "Lucca"
@@ -10,7 +10,7 @@
     "kit": "Pisa",
     "location": "Lucca"
   },
-  "questionnaires": 482,
+  "questionnaires": 479,
   "figures": [
     "01_risposte",
     "02_partecipanti",
@@ -63,68 +63,26 @@
     "grafici/frequenze_parole.csv",
     "grafici/metodo.txt"
   ],
-  "workbook": "questionari_completi.xlsx",
+  "workbook": "data/questionari.xlsx",
   "missing": [
-    7,
-    87,
-    15,
-    15,
+    5,
+    84,
     10,
-    14,
-    11,
-    33,
-    14,
-    9,
-    18
+    10,
+    6,
+    6,
+    5,
+    27,
+    7,
+    4,
+    9
   ],
   "valid_Q2": 395,
-  "lucca_validation": {
-    "total": 920,
-    "lucca": 482,
-    "pending_cells": 40,
-    "pending_sheets": 31,
-    "pending_by_question": {
-      "Q6": 6,
-      "Q10": 3,
-      "Q9": 4,
-      "Q8": 3,
-      "Q5": 2,
-      "Q11": 6,
-      "Q1": 2,
-      "Q2": 1,
-      "Q3": 5,
-      "Q7": 4,
-      "Q4": 4
-    },
-    "blank_by_question": {
-      "Q1": 5,
-      "Q2": 86,
-      "Q3": 10,
-      "Q4": 11,
-      "Q5": 8,
-      "Q6": 8,
-      "Q7": 7,
-      "Q8": 30,
-      "Q9": 10,
-      "Q10": 6,
-      "Q11": 12
-    }
-  },
-  "sources": [
-    {
-      "path": "data/ern2026/questionari.xlsx",
-      "questionnaires": 325,
-      "sha256": "cc1ce6f7134272afbd7434d115b3875feaa9dbe44a835961176b6db346e1b66a"
-    },
-    {
-      "path": "data/LIC2026/questionari.xlsx",
-      "questionnaires": 113,
-      "sha256": "eb637ce6d23cd9b2263c8384bca6e46efbaab27e9f40278ffec109d99b3fb22c"
-    },
-    {
-      "path": "data/LCG2026/trascrizione_originale.tsv",
-      "questionnaires": 482
-    }
-  ],
-  "provisional": true
+  "provisional": false,
+  "review": "data/LCG2026/correzioni_confermate.json",
+  "excluded_lucca_pages": [
+    117,
+    175,
+    13
+  ]
 }

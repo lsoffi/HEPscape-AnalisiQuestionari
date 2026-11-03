@@ -23,11 +23,11 @@
 05_eta_1,Q1,41–60,Bari,codice 0,0,1,0.0
 05_eta_1,Q1,Più di 60,Bari,codice 0,0,0,
 05_eta_1,Q1,Preferisco non rispondere,Bari,codice 0,0,2,0.0
-05_eta_1,Q1,Meno di 11,Pisa,codice 0,94,195,48.205128205128204
+05_eta_1,Q1,Meno di 11,Pisa,codice 0,95,196,48.46938775510204
 05_eta_1,Q1,11–14,Pisa,codice 0,24,91,26.373626373626372
 05_eta_1,Q1,15–18,Pisa,codice 0,7,31,22.580645161290324
 05_eta_1,Q1,19–25,Pisa,codice 0,14,17,82.3529411764706
-05_eta_1,Q1,26–40,Pisa,codice 0,16,33,48.484848484848484
+05_eta_1,Q1,26–40,Pisa,codice 0,16,34,47.05882352941177
 05_eta_1,Q1,41–60,Pisa,codice 0,60,111,54.054054054054056
 05_eta_1,Q1,Più di 60,Pisa,codice 0,4,4,100.0
 05_eta_1,Q1,Preferisco non rispondere,Pisa,codice 0,5,11,45.45454545454545
@@ -55,14 +55,14 @@
 05_eta_1,Q3,41–60,Bari,codice 0,0,1,0.0
 05_eta_1,Q3,Più di 60,Bari,codice 0,0,0,
 05_eta_1,Q3,Preferisco non rispondere,Bari,codice 0,0,2,0.0
-05_eta_1,Q3,Meno di 11,Pisa,codice 0,98,193,50.77720207253886
+05_eta_1,Q3,Meno di 11,Pisa,codice 0,98,196,50.0
 05_eta_1,Q3,11–14,Pisa,codice 0,38,90,42.22222222222222
 05_eta_1,Q3,15–18,Pisa,codice 0,10,31,32.25806451612903
 05_eta_1,Q3,19–25,Pisa,codice 0,9,16,56.25
-05_eta_1,Q3,26–40,Pisa,codice 0,22,33,66.66666666666667
+05_eta_1,Q3,26–40,Pisa,codice 0,22,34,64.70588235294117
 05_eta_1,Q3,41–60,Pisa,codice 0,60,110,54.54545454545455
 05_eta_1,Q3,Più di 60,Pisa,codice 0,3,4,75.0
-05_eta_1,Q3,Preferisco non rispondere,Pisa,codice 0,3,9,33.333333333333336
+05_eta_1,Q3,Preferisco non rispondere,Pisa,codice 0,4,10,40.0
 05_eta_2,Q4,Meno di 11,Roma,codice 0,21,26,80.76923076923077
 05_eta_2,Q4,11–14,Roma,codice 0,19,31,61.29032258064516
 05_eta_2,Q4,15–18,Roma,codice 0,43,78,55.12820512820513
@@ -87,11 +87,11 @@
 05_eta_2,Q4,41–60,Bari,codice 0,0,1,0.0
 05_eta_2,Q4,Più di 60,Bari,codice 0,0,0,
 05_eta_2,Q4,Preferisco non rispondere,Bari,codice 0,1,2,50.0
-05_eta_2,Q4,Meno di 11,Pisa,codice 0,113,193,58.54922279792746
-05_eta_2,Q4,11–14,Pisa,codice 0,46,90,51.111111111111114
+05_eta_2,Q4,Meno di 11,Pisa,codice 0,114,195,58.46153846153846
+05_eta_2,Q4,11–14,Pisa,codice 0,47,91,51.64835164835165
 05_eta_2,Q4,15–18,Pisa,codice 0,19,31,61.29032258064516
 05_eta_2,Q4,19–25,Pisa,codice 0,14,17,82.3529411764706
-05_eta_2,Q4,26–40,Pisa,codice 0,28,33,84.84848484848484
+05_eta_2,Q4,26–40,Pisa,codice 0,29,34,85.29411764705883
 05_eta_2,Q4,41–60,Pisa,codice 0,81,108,75.0
 05_eta_2,Q4,Più di 60,Pisa,codice 0,4,4,100.0
 05_eta_2,Q4,Preferisco non rispondere,Pisa,codice 0,4,11,36.36363636363637
@@ -119,14 +119,14 @@
 05_eta_2,Q5,41–60,Bari,codice 0,0,1,0.0
 05_eta_2,Q5,Più di 60,Bari,codice 0,0,0,
 05_eta_2,Q5,Preferisco non rispondere,Bari,codice 0,1,2,50.0
-05_eta_2,Q5,Meno di 11,Pisa,codice 0,115,195,58.97435897435897
+05_eta_2,Q5,Meno di 11,Pisa,codice 0,116,196,59.183673469387756
 05_eta_2,Q5,11–14,Pisa,codice 0,40,91,43.956043956043956
 05_eta_2,Q5,15–18,Pisa,codice 0,23,31,74.19354838709677
 05_eta_2,Q5,19–25,Pisa,codice 0,9,17,52.94117647058823
-05_eta_2,Q5,26–40,Pisa,codice 0,25,33,75.75757575757575
+05_eta_2,Q5,26–40,Pisa,codice 0,25,34,73.52941176470588
 05_eta_2,Q5,41–60,Pisa,codice 0,88,111,79.27927927927928
 05_eta_2,Q5,Più di 60,Pisa,codice 0,4,4,100.0
-05_eta_2,Q5,Preferisco non rispondere,Pisa,codice 0,5,10,50.0
+05_eta_2,Q5,Preferisco non rispondere,Pisa,codice 0,6,11,54.54545454545455
 parole,Q2,forme accorpate,Roma,ACCATTIVANTE,1,230,0.43478260869565216
 parole,Q2,forme accorpate,Roma,AFFASCINANTE,5,230,2.1739130434782608
 parole,Q2,forme accorpate,Roma,ALTERNATIVO/A,0,230,0.0
@@ -411,10 +411,10 @@ aumenti,Q4+Q5,coppie valide,Bari,Più curiosità e più interesse,35,97,36.08247
 aumenti,Q4+Q5,coppie valide,Bari,Solo più curiosità,13,97,13.402061855670103
 aumenti,Q4+Q5,coppie valide,Bari,Solo più interesse,10,97,10.309278350515465
 aumenti,Q4+Q5,coppie valide,Bari,Nessuno dei due aumenti,39,97,40.20618556701031
-aumenti,Q4+Q5,coppie valide,Pisa,Più curiosità e più interesse,244,487,50.10266940451746
-aumenti,Q4+Q5,coppie valide,Pisa,Solo più curiosità,65,487,13.347022587268993
-aumenti,Q4+Q5,coppie valide,Pisa,Solo più interesse,60,487,12.320328542094456
-aumenti,Q4+Q5,coppie valide,Pisa,Nessuno dei due aumenti,118,487,24.229979466119097
+aumenti,Q4+Q5,coppie valide,Pisa,Più curiosità e più interesse,245,490,50.0
+aumenti,Q4+Q5,coppie valide,Pisa,Solo più curiosità,65,490,13.26530612244898
+aumenti,Q4+Q5,coppie valide,Pisa,Solo più interesse,61,490,12.448979591836734
+aumenti,Q4+Q5,coppie valide,Pisa,Nessuno dei due aumenti,119,490,24.285714285714285
 facilita_gradimento,Q1,"Sì, molto",Roma,Mi è piaciuta tantissimo,117,195,60.0
 facilita_gradimento,Q1,"Sì, molto",Roma,Mi è piaciuta,76,195,38.97435897435897
 facilita_gradimento,Q1,"Sì, molto",Roma,Non mi è piaciuta molto,2,195,1.0256410256410255
@@ -442,15 +442,15 @@ facilita_gradimento,Q1,In parte,Bari,Non mi è piaciuta molto,1,12,8.33333333333
 facilita_gradimento,Q1,No,Bari,Mi è piaciuta tantissimo,0,3,0.0
 facilita_gradimento,Q1,No,Bari,Mi è piaciuta,2,3,66.66666666666667
 facilita_gradimento,Q1,No,Bari,Non mi è piaciuta molto,1,3,33.333333333333336
-facilita_gradimento,Q1,"Sì, molto",Pisa,Mi è piaciuta tantissimo,169,323,52.3219814241486
-facilita_gradimento,Q1,"Sì, molto",Pisa,Mi è piaciuta,147,323,45.5108359133127
-facilita_gradimento,Q1,"Sì, molto",Pisa,Non mi è piaciuta molto,7,323,2.1671826625387
+facilita_gradimento,Q1,"Sì, molto",Pisa,Mi è piaciuta tantissimo,170,325,52.30769230769231
+facilita_gradimento,Q1,"Sì, molto",Pisa,Mi è piaciuta,148,325,45.53846153846154
+facilita_gradimento,Q1,"Sì, molto",Pisa,Non mi è piaciuta molto,7,325,2.1538461538461537
 facilita_gradimento,Q1,In parte,Pisa,Mi è piaciuta tantissimo,49,148,33.108108108108105
 facilita_gradimento,Q1,In parte,Pisa,Mi è piaciuta,93,148,62.83783783783784
 facilita_gradimento,Q1,In parte,Pisa,Non mi è piaciuta molto,6,148,4.054054054054054
-facilita_gradimento,Q1,No,Pisa,Mi è piaciuta tantissimo,4,17,23.529411764705884
-facilita_gradimento,Q1,No,Pisa,Mi è piaciuta,7,17,41.1764705882353
-facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
+facilita_gradimento,Q1,No,Pisa,Mi è piaciuta tantissimo,4,19,21.05263157894737
+facilita_gradimento,Q1,No,Pisa,Mi è piaciuta,8,19,42.10526315789474
+facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,7,19,36.8421052631579
 10_occasioni,Q1,Spesso,Roma,codice 0,12,15,80.0
 10_occasioni,Q1,A volte,Roma,codice 0,34,59,57.6271186440678
 10_occasioni,Q1,Mai,Roma,codice 0,104,195,53.333333333333336
@@ -461,8 +461,8 @@ facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
 10_occasioni,Q1,A volte,Bari,codice 0,5,24,20.833333333333332
 10_occasioni,Q1,Mai,Bari,codice 0,16,58,27.586206896551722
 10_occasioni,Q1,Spesso,Pisa,codice 0,11,20,55.0
-10_occasioni,Q1,A volte,Pisa,codice 0,72,156,46.15384615384615
-10_occasioni,Q1,Mai,Pisa,codice 0,138,314,43.94904458598726
+10_occasioni,Q1,A volte,Pisa,codice 0,73,157,46.496815286624205
+10_occasioni,Q1,Mai,Pisa,codice 0,139,316,43.9873417721519
 10_occasioni,Q3,Spesso,Roma,codice 0,10,14,71.42857142857143
 10_occasioni,Q3,A volte,Roma,codice 0,31,59,52.54237288135593
 10_occasioni,Q3,Mai,Roma,codice 0,111,194,57.21649484536083
@@ -473,8 +473,8 @@ facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
 10_occasioni,Q3,A volte,Bari,codice 0,8,24,33.333333333333336
 10_occasioni,Q3,Mai,Bari,codice 0,28,58,48.275862068965516
 10_occasioni,Q3,Spesso,Pisa,codice 0,13,20,65.0
-10_occasioni,Q3,A volte,Pisa,codice 0,67,154,43.506493506493506
-10_occasioni,Q3,Mai,Pisa,codice 0,160,309,51.77993527508091
+10_occasioni,Q3,A volte,Pisa,codice 0,69,158,43.67088607594937
+10_occasioni,Q3,Mai,Pisa,codice 0,161,311,51.768488745980704
 10_occasioni,Q4,Spesso,Roma,codice 0,10,14,71.42857142857143
 10_occasioni,Q4,A volte,Roma,codice 0,42,59,71.1864406779661
 10_occasioni,Q4,Mai,Roma,codice 0,134,195,68.71794871794872
@@ -485,8 +485,8 @@ facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
 10_occasioni,Q4,A volte,Bari,codice 0,9,24,37.5
 10_occasioni,Q4,Mai,Bari,codice 0,26,58,44.827586206896555
 10_occasioni,Q4,Spesso,Pisa,codice 0,14,20,70.0
-10_occasioni,Q4,A volte,Pisa,codice 0,93,156,59.61538461538461
-10_occasioni,Q4,Mai,Pisa,codice 0,201,308,65.25974025974025
+10_occasioni,Q4,A volte,Pisa,codice 0,94,157,59.87261146496815
+10_occasioni,Q4,Mai,Pisa,codice 0,203,312,65.06410256410257
 10_occasioni,Q5,Spesso,Roma,codice 0,12,15,80.0
 10_occasioni,Q5,A volte,Roma,codice 0,41,59,69.49152542372882
 10_occasioni,Q5,Mai,Roma,codice 0,131,195,67.17948717948718
@@ -497,15 +497,15 @@ facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
 10_occasioni,Q5,A volte,Bari,codice 0,8,23,34.78260869565217
 10_occasioni,Q5,Mai,Bari,codice 0,25,58,43.10344827586207
 10_occasioni,Q5,Spesso,Pisa,codice 0,15,19,78.94736842105263
-10_occasioni,Q5,A volte,Pisa,codice 0,99,158,62.65822784810127
-10_occasioni,Q5,Mai,Pisa,codice 0,193,312,61.85897435897436
+10_occasioni,Q5,A volte,Pisa,codice 0,100,159,62.893081761006286
+10_occasioni,Q5,Mai,Pisa,codice 0,194,315,61.58730158730159
 11_familiarita,Q1,No,Roma,codice 0,93,168,55.357142857142854
 11_familiarita,Q1,Sì,Roma,codice 0,57,101,56.43564356435643
 11_familiarita,Q1,No,Perugia,codice 0,8,17,47.05882352941177
 11_familiarita,Q1,Sì,Perugia,codice 0,12,27,44.44444444444444
 11_familiarita,Q1,No,Bari,codice 0,28,74,37.83783783783784
 11_familiarita,Q1,Sì,Bari,codice 0,4,15,26.666666666666668
-11_familiarita,Q1,No,Pisa,codice 0,162,342,47.36842105263158
+11_familiarita,Q1,No,Pisa,codice 0,162,345,46.95652173913044
 11_familiarita,Q1,Sì,Pisa,codice 0,52,128,40.625
 11_familiarita,Q3,No,Roma,codice 0,88,166,53.01204819277108
 11_familiarita,Q3,Sì,Roma,codice 0,64,101,63.366336633663366
@@ -513,15 +513,15 @@ facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
 11_familiarita,Q3,Sì,Perugia,codice 0,14,27,51.851851851851855
 11_familiarita,Q3,No,Bari,codice 0,41,74,55.4054054054054
 11_familiarita,Q3,Sì,Bari,codice 0,5,15,33.333333333333336
-11_familiarita,Q3,No,Pisa,codice 0,177,337,52.52225519287834
-11_familiarita,Q3,Sì,Pisa,codice 0,54,126,42.857142857142854
+11_familiarita,Q3,No,Pisa,codice 0,179,341,52.49266862170088
+11_familiarita,Q3,Sì,Pisa,codice 0,54,128,42.1875
 11_familiarita,Q4,No,Roma,codice 0,115,168,68.45238095238095
 11_familiarita,Q4,Sì,Roma,codice 0,71,100,71.0
 11_familiarita,Q4,No,Perugia,codice 0,10,17,58.8235294117647
 11_familiarita,Q4,Sì,Perugia,codice 0,13,27,48.148148148148145
 11_familiarita,Q4,No,Bari,codice 0,38,74,51.351351351351354
 11_familiarita,Q4,Sì,Bari,codice 0,8,15,53.333333333333336
-11_familiarita,Q4,No,Pisa,codice 0,224,338,66.27218934911242
+11_familiarita,Q4,No,Pisa,codice 0,226,343,65.88921282798835
 11_familiarita,Q4,Sì,Pisa,codice 0,73,127,57.48031496062992
 11_familiarita,Q5,No,Roma,codice 0,117,169,69.23076923076923
 11_familiarita,Q5,Sì,Roma,codice 0,67,100,67.0
@@ -529,5 +529,5 @@ facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
 11_familiarita,Q5,Sì,Perugia,codice 0,18,27,66.66666666666667
 11_familiarita,Q5,No,Bari,codice 0,36,74,48.648648648648646
 11_familiarita,Q5,Sì,Bari,codice 0,7,15,46.666666666666664
-11_familiarita,Q5,No,Pisa,codice 0,223,341,65.39589442815249
+11_familiarita,Q5,No,Pisa,codice 0,223,344,64.82558139534883
 11_familiarita,Q5,Sì,Pisa,codice 0,74,129,57.36434108527132

@@ -145,7 +145,7 @@ def export_workbook(data, path, *, draft=False):
     wb.save(path)
 
 
-def read_workbook(path):
+def read_workbook(path, *, include_event=False):
     wb = load_workbook(path, data_only=False, read_only=True)
     ws = wb["Dati codificati"]
     if "BOZZA" in str(ws.cell(1, 1).value):
@@ -190,7 +190,12 @@ def read_workbook(path):
         city, kit = row[hdr.index("Città")], row[hdr.index("Origine del kit")]
         if not city or not kit:
             raise ValueError(f"{identity}: metadati mancanti.")
-        rows.append((identity, *values, city, kit))
+        result = (identity, *values, city, kit)
+        if include_event:
+            if 'evento' not in hdr or not row[hdr.index('evento')]:
+                raise ValueError(f"{identity}: evento mancante.")
+            result += (row[hdr.index('evento')],)
+        rows.append(result)
     wb.close()
     if not rows:
         raise ValueError("Workbook senza risposte.")

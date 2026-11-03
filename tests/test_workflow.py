@@ -77,9 +77,7 @@ def test_combined_dataset_matches_every_excel_cell(tmp_path):
     assert data["records"] == roma["records"] + bari["records"] + pisa["records"] + perugia["records"] + online["records"]
     target = tmp_path / "reproduced.xlsx"
     export_workbook(data, target)
-    assert read_workbook(target) == read_workbook(
-        ROOT / "data/ern2026/questionari.xlsx"
-    )
+    assert read_workbook(target) == read_workbook(ROOT / "data/questionari.xlsx")[:325]
     wb = load_workbook(target)
     assert wb["Dati codificati"].freeze_panes == "B7"
     assert len(wb["Dati codificati"].data_validations.dataValidation) == 10

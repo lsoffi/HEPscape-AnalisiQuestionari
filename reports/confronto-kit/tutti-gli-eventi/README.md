@@ -1,25 +1,15 @@
-# Confronto tra kit, aggregato sugli eventi
+# Confronto kit, tutti gli eventi
 
-920 questionari. Ogni scheda ha lo stesso peso: non si attribuisce lo stesso peso a ciascun evento. Le percentuali usano i validi del rispettivo kit e della domanda.
+Fonte unica: [workbook principale](../../../data/questionari.xlsx). 917 schede: Roma 271 (Avezzano 158 e Potenza 113), Perugia 46 (Terni), Bari 98, Pisa 502 (Pisa 23 e Lucca 479).
 
-| Kit | Eventi e città inclusi | Schede |
-| --- | --- | ---: |
-| Roma | ERN2026 Avezzano 158 + Lucania is comics Potenza 113 | 271 |
-| Perugia | ERN2026 Terni | 46 |
-| Bari | ERN2026 Bari | 98 |
-| Pisa | ERN2026 Pisa 23 + Lucca Comics & Games 2026 Lucca 482 | 505 |
+Ogni scheda ha lo stesso peso. Le percentuali sono sui validi della domanda nel kit. 999 indica soltanto risposte vuote; tutte le correzioni Lucca sono confermate e tre schede sono escluse integralmente. La pagina 2 riporta kit, città, evento e numerosità.
 
-Colori coerenti con i report precedenti. Include domande chiuse, mancanti, approfondimenti per età, familiarità e occasioni, combinazioni di risposte, parole Q2 e word wall a quattro colori. La tabella di pagina 2 distingue città ed evento.
+Il PDF contiene tutte le domande chiuse e gli approfondimenti del confronto precedente, più il word wall a quattro colori. I colori mantengono l'identità del kit. Il word wall usa conteggi grezzi; le barre delle parole usano percentuali sulle Q2 valide.
 
-Report provvisorio: le 40 risposte dubbie di Lucca sono escluse soltanto dalla domanda interessata. Nel workbook originale sono distinte dalle risposte vuote. Nei grafici dei mancanti e nella colonna `vuote` del CSV sono conteggiate insieme ai vuoti; dettaglio separato nel manifest della raccolta Lucca e nel foglio Da verificare del workbook.
+Il confronto è descrittivo: pubblico ed eventi differiscono, e non si isola un effetto causale del kit. Per Pisa, 479 delle 502 schede provengono da Lucca.
 
-I pubblici e gli eventi differiscono: il confronto è descrittivo e non misura un effetto causale del kit. Per Pisa, Lucca costituisce 482 delle 505 schede. Il word wall usa conteggi grezzi per kit; le tavole delle parole mostrano invece percentuali normalizzate per risposte Q2 valide.
-
-Rigenerazione dalla radice:
+Rigenerare dalla radice del repository:
 
 ```sh
-python scripts/integra_lucca.py
-PYTHONPATH=. python scripts/confronta_kit.py outputs/lucca-20261103/questionari_completi.xlsx --analysis-json work/lucca-20261103/payload.json --kits Roma Perugia Bari Pisa --event 'Tutti gli eventi - provvisorio (vuoti e dubbi esclusi)' --out reports/confronto-kit/tutti-gli-eventi
+PYTHONPATH=. python scripts/confronta_kit.py data/questionari.xlsx --kits Roma Perugia Bari Pisa --event 'Tutti gli eventi' --out reports/confronto-kit/tutti-gli-eventi
 ```
-
-Dati e report pubblicati su GitHub su richiesta dell’utente.

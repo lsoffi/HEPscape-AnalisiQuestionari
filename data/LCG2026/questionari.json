@@ -8,6 +8,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=1",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, STIMOLANTE",
@@ -56,6 +57,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=3",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -104,6 +106,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=6",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "CURIOSITÀ MERAVIGLIA",
@@ -152,6 +155,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "STIMOLANTE CURIOSA",
@@ -200,6 +204,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE SCIENTIFICA",
@@ -248,6 +253,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "CHIARA, ISTRUTTIVA, SEMPLICE",
@@ -296,13 +302,14 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=14",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
         "Q3": 1,
         "Q4": 1,
         "Q5": 1,
-        "Q6": null,
+        "Q6": 0,
         "Q7": 2,
         "Q8": 1,
         "Q9": 0,
@@ -328,17 +335,17 @@
         "Q3": true,
         "Q4": true,
         "Q5": true,
-        "Q6": false,
+        "Q6": true,
         "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q6": "MULTIPLA: Sì, molto | In parte"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q6": "Correzione confermata dall’utente: MULTIPLA: Sì, molto | In parte -> Sì, molto"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560120261103162426-P016",
@@ -346,6 +353,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=16",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -394,6 +402,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=18",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA INTERESSANTE",
@@ -442,6 +451,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "È stato molto bello e divertente ma non mi sono divertito al massimo perché ci sono già stato",
@@ -490,6 +500,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "È STATA INTERESSANTE E FATTA IN BREVE TEMPO",
@@ -538,6 +549,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=23",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, DIVERTENTE",
@@ -586,6 +598,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -634,6 +647,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=27",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Entusiasmante, Emozionante, Istruttivo",
@@ -682,6 +696,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "ISTRUTTIVA, INTERESSANTE, PIACEVOLE",
@@ -730,6 +745,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Interessante, istruttiva",
@@ -778,6 +794,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=33",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "COINVOLGENTE, INTERESSANTE",
@@ -826,6 +843,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=35",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -874,6 +892,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560120261103162426.pdf#page=37",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "divertente e istruttive",
@@ -922,6 +941,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=1",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMO, STANCANTE, FIGO.",
@@ -970,6 +990,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=3",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -1018,6 +1039,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=5",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -1066,6 +1088,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -1114,6 +1137,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "divertente, bello, curioso",
@@ -1162,6 +1186,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MI PIACE MOLTO",
@@ -1172,7 +1197,7 @@
         "Q7": 0,
         "Q8": 1,
         "Q9": 1,
-        "Q10": null,
+        "Q10": 0,
         "Q11": 0
       },
       "originals": {
@@ -1198,13 +1223,13 @@
         "Q7": true,
         "Q8": true,
         "Q9": true,
-        "Q10": false,
+        "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q10": "MULTIPLA: Meno di 11 | 11-14"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q10": "Correzione confermata dall’utente: MULTIPLA: Meno di 11 | 11-14 -> Meno di 11"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P013",
@@ -1212,6 +1237,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=13",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA, INTERESSANTE",
@@ -1260,6 +1286,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=15",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE - ISTRUTTIVA",
@@ -1308,6 +1335,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=17",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "interessante e acculturante",
@@ -1356,6 +1384,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interessante, intrattenente, divertente",
@@ -1404,6 +1433,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, DIVERTENTE",
@@ -1452,6 +1482,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=23",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COINVOLGENTE, COREOGRAFICA",
@@ -1500,6 +1531,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Novità, incuriosiscente, scoperta",
@@ -1548,6 +1580,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=27",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "bella, carina",
@@ -1596,6 +1629,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE ISTRUTTIVA DIVERTENTE",
@@ -1644,6 +1678,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA, CARINA FANTASTICA",
@@ -1692,6 +1727,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=33",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -1740,6 +1776,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=35",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "IMMERSIVA ED EDUCATIVA",
@@ -1788,6 +1825,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=37",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -1836,6 +1874,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=39",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "PENSAVO UNA COSA PIÙ PAUROSA",
@@ -1845,7 +1884,7 @@
         "Q6": 1,
         "Q7": 1,
         "Q8": 1,
-        "Q9": null,
+        "Q9": 1,
         "Q10": 1,
         "Q11": 1
       },
@@ -1871,14 +1910,14 @@
         "Q6": true,
         "Q7": true,
         "Q8": true,
-        "Q9": false,
+        "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q9": "MULTIPLA: Maschile | Preferisco non rispondere"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q9": "Correzione confermata dall’utente: MULTIPLA: Maschile | Preferisco non rispondere -> Maschile"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P041",
@@ -1886,6 +1925,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=41",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "MI IMMAGINAVO UNA COSA UN PO’ PIÙ INTRATTENENTE E UNA COSA ESCAPE ROOM",
@@ -1934,6 +1974,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=43",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "PENSAVO UNA COSA PIÙ PAUROSA",
@@ -1982,6 +2023,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=45",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "IMPEGNATO - DIVERTENTE",
@@ -2030,6 +2072,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=47",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -2038,7 +2081,7 @@
         "Q5": 1,
         "Q6": 1,
         "Q7": 2,
-        "Q8": null,
+        "Q8": 0,
         "Q9": 0,
         "Q10": 0,
         "Q11": 0
@@ -2064,15 +2107,15 @@
         "Q5": true,
         "Q6": true,
         "Q7": true,
-        "Q8": false,
+        "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q8": "MULTIPLA: Sì | No"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q8": "Correzione confermata dall’utente: MULTIPLA: Sì | No -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P049",
@@ -2080,6 +2123,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=49",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE",
@@ -2128,6 +2172,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=51",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE E [illeggibile]",
@@ -2136,7 +2181,7 @@
         "Q5": 1,
         "Q6": 0,
         "Q7": 2,
-        "Q8": null,
+        "Q8": 0,
         "Q9": 1,
         "Q10": 0,
         "Q11": 0
@@ -2162,16 +2207,15 @@
         "Q5": true,
         "Q6": true,
         "Q7": true,
-        "Q8": false,
+        "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q8": "MULTIPLA: Sì | No"
-      },
+      "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole.",
+        "Q8": "Correzione confermata dall’utente: MULTIPLA: Sì | No -> No"
       }
     },
     {
@@ -2180,6 +2224,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=53",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA, INTERESSANTE",
@@ -2228,13 +2273,14 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=55",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
         "Q3": 2,
         "Q4": 2,
         "Q5": 2,
-        "Q6": null,
+        "Q6": 2,
         "Q7": 2,
         "Q8": 0,
         "Q9": 3,
@@ -2260,17 +2306,17 @@
         "Q3": true,
         "Q4": true,
         "Q5": true,
-        "Q6": false,
+        "Q6": true,
         "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q6": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q6": "Correzione confermata dall’utente: AMBIGUA -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P057",
@@ -2278,6 +2324,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=57",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -2326,6 +2373,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=59",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE",
@@ -2374,6 +2422,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=61",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMO FIGO",
@@ -2422,6 +2471,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=63",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO BELLA",
@@ -2470,12 +2520,13 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=65",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
         "Q3": 2,
         "Q4": 2,
-        "Q5": null,
+        "Q5": 0,
         "Q6": 2,
         "Q7": 2,
         "Q8": null,
@@ -2501,7 +2552,7 @@
         "Q2": true,
         "Q3": true,
         "Q4": true,
-        "Q5": false,
+        "Q5": true,
         "Q6": true,
         "Q7": true,
         "Q8": true,
@@ -2509,10 +2560,10 @@
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q5": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q5": "Correzione confermata dall’utente: AMBIGUA -> Più interessato/a"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P067",
@@ -2520,6 +2571,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=67",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE",
@@ -2568,6 +2620,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=69",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ILLUMINANTE ED ECCITANTE",
@@ -2616,6 +2669,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=72",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "TROPPO AFFOLLATO MA BELLO",
@@ -2664,6 +2718,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=74",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -2712,6 +2767,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=76",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INNOVATIVA ED EDUCATIVA",
@@ -2760,6 +2816,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=78",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, APPROFONDITA",
@@ -2808,6 +2865,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=80",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA, COOL, MI PIACE",
@@ -2856,6 +2914,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=81",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "FANTASTICA, SENSAZIONALE, INDIMENTICABILE",
@@ -2904,6 +2963,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=84",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENZA AVVENTURA ESPERIMENTO",
@@ -2952,6 +3012,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=86",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE",
@@ -3000,13 +3061,14 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=88",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
         "Q3": 0,
         "Q4": 0,
         "Q5": 0,
-        "Q6": null,
+        "Q6": 0,
         "Q7": 2,
         "Q8": 0,
         "Q9": 1,
@@ -3032,17 +3094,17 @@
         "Q3": true,
         "Q4": true,
         "Q5": true,
-        "Q6": false,
+        "Q6": true,
         "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q6": "MULTIPLA: Sì, molto | In parte"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q6": "Correzione confermata dall’utente: MULTIPLA: Sì, molto | In parte -> Sì, molto"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P090",
@@ -3050,6 +3112,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=90",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -3098,6 +3161,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=91",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "È BELLA MOLTO",
@@ -3146,13 +3210,14 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=94",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
         "Q3": 2,
         "Q4": 2,
         "Q5": 2,
-        "Q6": null,
+        "Q6": 2,
         "Q7": 1,
         "Q8": 0,
         "Q9": 0,
@@ -3178,17 +3243,17 @@
         "Q3": true,
         "Q4": true,
         "Q5": true,
-        "Q6": false,
+        "Q6": true,
         "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q6": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q6": "Correzione confermata dall’utente: AMBIGUA -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P096",
@@ -3196,6 +3261,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=96",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "HO PROVATO TANTE COSE ♡",
@@ -3244,6 +3310,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=98",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "SPECIFICA DIVERTENTE ISTRUTTIVA",
@@ -3292,6 +3359,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=100",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "curiosa, Interessante",
@@ -3303,7 +3371,7 @@
         "Q8": 1,
         "Q9": 1,
         "Q10": 1,
-        "Q11": null
+        "Q11": 0
       },
       "originals": {
         "Q1": "Mi è piaciuta",
@@ -3329,12 +3397,12 @@
         "Q8": true,
         "Q9": true,
         "Q10": true,
-        "Q11": false
+        "Q11": true
       },
-      "issues": {
-        "Q11": "MULTIPLA: Sì | No"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q11": "Correzione confermata dall’utente: MULTIPLA: Sì | No -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P101",
@@ -3342,6 +3410,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=101",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA, SCIENTIFICA, INTERESSANTE.",
@@ -3390,6 +3459,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=103",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "bella e Super bello",
@@ -3438,6 +3508,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=105",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interessante stimolante",
@@ -3486,6 +3557,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=108",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -3534,6 +3606,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=110",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -3582,6 +3655,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=112",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Avventuroso - divertente -",
@@ -3630,6 +3704,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=114",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "CARINA, SEMPLICE",
@@ -3678,6 +3753,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=116",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENZA NEOTRIONI",
@@ -3726,6 +3802,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=118",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENZA PARTICELLE NEUTRIONI",
@@ -3774,6 +3851,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=120",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -3822,6 +3900,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=122",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENZA · PARTICELLE · NEUTRONI",
@@ -3870,6 +3949,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=124",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "RILASSANTE - È STATO BELLO PERCHÉ ERA UN “GIOCO” DI SQUADRA",
@@ -3918,6 +3998,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=126",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, STRANO",
@@ -3966,6 +4047,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=128",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "NON HO NIENTE DA DIRE",
@@ -4014,6 +4096,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=130",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "NON O NIENTE DA DIRE",
@@ -4062,6 +4145,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=132",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -4110,6 +4194,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=134",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -4158,6 +4243,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=136",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESANTE, STRANA",
@@ -4206,6 +4292,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=137",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA E DIVERTENTE",
@@ -4254,6 +4341,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=140",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA DIVERTENTE",
@@ -4302,6 +4390,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=141",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MI È PIACIUTA",
@@ -4350,6 +4439,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=144",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -4398,6 +4488,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=146",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "CURIOSITÀ ATTENZIONE",
@@ -4446,6 +4537,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=148",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLO, INTERESSANTE, DIVERTENTE",
@@ -4494,6 +4586,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=150",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, COSTRUTTIVA",
@@ -4542,6 +4635,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=152",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "CURIOSITÀ - INTERESSE",
@@ -4590,6 +4684,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=154",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -4638,6 +4733,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=156",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA CARINA SCIENTIFICA",
@@ -4686,6 +4782,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=157",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "M: PIACIUTO TANTISIMO",
@@ -4734,6 +4831,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=159",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA ENIGMISTICA",
@@ -4782,6 +4880,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=162",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, CURIOSI",
@@ -4830,6 +4929,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=164",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Ho imparato tante cose",
@@ -4878,6 +4978,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=166",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE - ORIGINALE",
@@ -4926,6 +5027,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=168",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO - INPORTANTE",
@@ -4974,6 +5076,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=170",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -5022,6 +5125,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=172",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -5070,6 +5174,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=173",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, DIVERTENTE, GIOCOSO",
@@ -5113,66 +5218,12 @@
       "notes": {}
     },
     {
-      "id": "PISA-LUCCA-2026-doc02560220261103162738-P175",
-      "city": "Lucca",
-      "kit": "Pisa",
-      "event": "Lucca Comics & Games 2026",
-      "source": "doc02560220261103162738.pdf#page=175",
-      "answers": {
-        "Q1": null,
-        "Q2": null,
-        "Q3": null,
-        "Q4": null,
-        "Q5": null,
-        "Q6": null,
-        "Q7": null,
-        "Q8": null,
-        "Q9": null,
-        "Q10": null,
-        "Q11": null
-      },
-      "originals": {
-        "Q1": "AMBIGUA",
-        "Q2": "[illeggibile]",
-        "Q3": "AMBIGUA",
-        "Q4": "NON_RISPOSTO",
-        "Q5": "NON_RISPOSTO",
-        "Q6": "NON_RISPOSTO",
-        "Q7": "NON_RISPOSTO",
-        "Q8": "NON_RISPOSTO",
-        "Q9": "NON_RISPOSTO",
-        "Q10": "AMBIGUA",
-        "Q11": "NON_RISPOSTO"
-      },
-      "reviewed": {
-        "Q1": false,
-        "Q2": false,
-        "Q3": false,
-        "Q4": true,
-        "Q5": true,
-        "Q6": true,
-        "Q7": true,
-        "Q8": true,
-        "Q9": true,
-        "Q10": false,
-        "Q11": true
-      },
-      "issues": {
-        "Q1": "AMBIGUA",
-        "Q2": "[illeggibile]",
-        "Q3": "AMBIGUA",
-        "Q10": "AMBIGUA"
-      },
-      "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
-      }
-    },
-    {
       "id": "PISA-LUCCA-2026-doc02560220261103162738-P177",
       "city": "Lucca",
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560220261103162738.pdf#page=177",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -5221,6 +5272,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=2",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE, INTERESSANTE",
@@ -5269,6 +5321,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=3",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERATTIVA-CURIOSA",
@@ -5317,6 +5370,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=5",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE - CURIOSO",
@@ -5365,6 +5419,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Mi è piaciuta molto ma un pò noioso.",
@@ -5413,6 +5468,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, BELLA E DIVERTENTE",
@@ -5461,6 +5517,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA",
@@ -5509,6 +5566,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=13",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA",
@@ -5557,6 +5615,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=15",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Bosone di Higgs, Acceleratore di Particelle, bella esperienza",
@@ -5605,6 +5664,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=17",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -5653,6 +5713,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE EMOZIONANTE",
@@ -5701,6 +5762,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENZA, CURIOSITÀ, INTERESSANTE",
@@ -5749,6 +5811,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=23",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "IO CI ERO GIÀ STATO E QUINDI NON MI SONO SORPRESO MOLTO",
@@ -5797,6 +5860,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -5845,6 +5909,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=27",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO INTERESSANTE ED ESPLICATIVA",
@@ -5893,6 +5958,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "STIMOLANTE, CURIOSA",
@@ -5941,6 +6007,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -5989,6 +6056,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=33",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -6037,6 +6105,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=35",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -6085,6 +6154,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=37",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -6133,6 +6203,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=39",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO SCIENTIFICO",
@@ -6140,7 +6211,7 @@
         "Q4": 1,
         "Q5": 1,
         "Q6": 0,
-        "Q7": null,
+        "Q7": 2,
         "Q8": 0,
         "Q9": 3,
         "Q10": 7,
@@ -6166,16 +6237,16 @@
         "Q4": true,
         "Q5": true,
         "Q6": true,
-        "Q7": false,
+        "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q7": "MULTIPLA: Spesso | Mai"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q7": "Correzione confermata dall’utente: MULTIPLA: Spesso | Mai -> Mai"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P041",
@@ -6183,10 +6254,11 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=41",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE",
-        "Q3": null,
+        "Q3": 1,
         "Q4": null,
         "Q5": 0,
         "Q6": 0,
@@ -6212,7 +6284,7 @@
       "reviewed": {
         "Q1": true,
         "Q2": true,
-        "Q3": false,
+        "Q3": true,
         "Q4": true,
         "Q5": true,
         "Q6": true,
@@ -6222,10 +6294,10 @@
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q3": "MULTIPLA: Sì, molto | Sì, un po’"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q3": "Correzione confermata dall’utente: MULTIPLA: Sì, molto | Sì, un po’ -> Sì, un po’"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P043",
@@ -6233,6 +6305,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=43",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE",
@@ -6281,6 +6354,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=45",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ERA DIVERTENTISSIMA",
@@ -6329,6 +6403,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=47",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -6377,6 +6452,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=49",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "UNA SUPER AVVENTURA",
@@ -6425,6 +6501,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=51",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA INTERESSANTE",
@@ -6473,6 +6550,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=53",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Bello divertente \"scienzativo\"",
@@ -6521,13 +6599,14 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=55",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": null,
         "Q2": "MI È PIACIUTA",
         "Q3": 0,
         "Q4": 0,
         "Q5": 0,
-        "Q6": null,
+        "Q6": 0,
         "Q7": 1,
         "Q8": 0,
         "Q9": 1,
@@ -6553,17 +6632,17 @@
         "Q3": true,
         "Q4": true,
         "Q5": true,
-        "Q6": false,
+        "Q6": true,
         "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q6": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q6": "Correzione confermata dall’utente: AMBIGUA -> Sì, molto"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P057",
@@ -6571,6 +6650,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=57",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MI PIACE",
@@ -6580,7 +6660,7 @@
         "Q6": 0,
         "Q7": 1,
         "Q8": null,
-        "Q9": null,
+        "Q9": 3,
         "Q10": 0,
         "Q11": 1
       },
@@ -6606,14 +6686,14 @@
         "Q6": true,
         "Q7": true,
         "Q8": true,
-        "Q9": false,
+        "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q9": "MULTIPLA: Maschile | Preferisco non rispondere"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q9": "Correzione confermata dall’utente: MULTIPLA: Maschile | Preferisco non rispondere -> Preferisco non rispondere"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P059",
@@ -6621,6 +6701,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=59",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MI È PIACIUTA MOLTISSIMO PERCHÉ HO IMPARATO",
@@ -6669,6 +6750,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=61",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTELLIGENTE, ADATTA, COMPRENSIBILE",
@@ -6717,6 +6799,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=63",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Bellissima, Divertente, Interessante",
@@ -6765,6 +6848,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=66",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "TROPPO [cancellato] DIFFICILE, INTERESSANTE",
@@ -6776,7 +6860,7 @@
         "Q8": 0,
         "Q9": 0,
         "Q10": 5,
-        "Q11": null
+        "Q11": 0
       },
       "originals": {
         "Q1": "Mi è piaciuta",
@@ -6802,13 +6886,12 @@
         "Q8": true,
         "Q9": true,
         "Q10": true,
-        "Q11": false
+        "Q11": true
       },
-      "issues": {
-        "Q11": "MULTIPLA: Sì | No"
-      },
+      "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole.",
+        "Q11": "Correzione confermata dall’utente: MULTIPLA: Sì | No -> No"
       }
     },
     {
@@ -6817,6 +6900,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=68",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA, DIVERTENTE E CARINA.",
@@ -6865,6 +6949,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=69",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -6876,7 +6961,7 @@
         "Q8": 0,
         "Q9": 3,
         "Q10": 7,
-        "Q11": null
+        "Q11": 0
       },
       "originals": {
         "Q1": "Mi è piaciuta",
@@ -6902,12 +6987,12 @@
         "Q8": true,
         "Q9": true,
         "Q10": true,
-        "Q11": false
+        "Q11": true
       },
-      "issues": {
-        "Q11": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q11": "Correzione confermata dall’utente: AMBIGUA -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P071",
@@ -6915,6 +7000,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=71",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "FELICE E DIVERT[illeggibile]",
@@ -6956,7 +7042,7 @@
       },
       "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole."
       }
     },
     {
@@ -6965,6 +7051,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=73",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO INTERESSANTE",
@@ -7013,6 +7100,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=75",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA, DIVERTENTE E",
@@ -7061,6 +7149,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=77",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENZE BELLO",
@@ -7072,7 +7161,7 @@
         "Q8": 1,
         "Q9": 0,
         "Q10": 0,
-        "Q11": null
+        "Q11": 0
       },
       "originals": {
         "Q1": "Mi è piaciuta",
@@ -7098,12 +7187,12 @@
         "Q8": true,
         "Q9": true,
         "Q10": true,
-        "Q11": false
+        "Q11": true
       },
-      "issues": {
-        "Q11": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q11": "Correzione confermata dall’utente: AMBIGUA -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P079",
@@ -7111,6 +7200,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=79",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "VERAMENTE DIVERTENTE",
@@ -7159,6 +7249,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=81",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLISSIMA E INTERESSANTE",
@@ -7207,6 +7298,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=84",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": null,
         "Q2": "NON MI È PIACIUTA MOLTO",
@@ -7255,6 +7347,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=85",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -7303,6 +7396,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=87",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLISSIMO MI PIACE",
@@ -7351,6 +7445,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=89",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO BELLO",
@@ -7399,6 +7494,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=91",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -7447,6 +7543,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=93",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -7495,6 +7592,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=95",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -7503,7 +7601,7 @@
         "Q5": 2,
         "Q6": 2,
         "Q7": 2,
-        "Q8": null,
+        "Q8": 0,
         "Q9": 0,
         "Q10": 0,
         "Q11": 0
@@ -7529,15 +7627,15 @@
         "Q5": true,
         "Q6": true,
         "Q7": true,
-        "Q8": false,
+        "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q8": "MULTIPLA: Sì | No"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q8": "Correzione confermata dall’utente: MULTIPLA: Sì | No -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P097",
@@ -7545,6 +7643,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=97",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO BELLA",
@@ -7593,6 +7692,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=99",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "È STATO BELLISSIMO",
@@ -7641,6 +7741,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=101",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "UN'ESPERIENZA FANTASTICA",
@@ -7689,6 +7790,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=103",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "FELICITÀ E DIVERTIMENTO",
@@ -7737,6 +7839,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=105",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO BELLA",
@@ -7785,10 +7888,11 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=107",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
-        "Q3": null,
+        "Q3": 0,
         "Q4": 0,
         "Q5": 0,
         "Q6": 0,
@@ -7814,7 +7918,7 @@
       "reviewed": {
         "Q1": true,
         "Q2": true,
-        "Q3": false,
+        "Q3": true,
         "Q4": true,
         "Q5": true,
         "Q6": true,
@@ -7824,10 +7928,10 @@
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q3": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q3": "Correzione confermata dall’utente: AMBIGUA -> Sì, molto"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560420261103163853-P110",
@@ -7835,6 +7939,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=110",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "TROPPO ORIENTATA AI BAMBINI",
@@ -7883,6 +7988,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=112",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "EPICO, INTERESSANTE (anche per grandi)",
@@ -7931,6 +8037,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=114",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "EPICO",
@@ -7979,6 +8086,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=116",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Molto interessante",
@@ -8027,6 +8135,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=118",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE ISTRUTTIVO PARTECIPATIVA",
@@ -8075,6 +8184,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=120",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Abbiamo lavorato come \"piccoli fisici\" risolvendo enigmi!",
@@ -8123,6 +8233,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=122",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA",
@@ -8171,6 +8282,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=124",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE ISTRUTTIVA",
@@ -8219,6 +8331,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=126",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE UN PO' COMPLICATA DA COMPRENDERE",
@@ -8267,6 +8380,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=128",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -8315,6 +8429,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=130",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "molto interessante, stimolante",
@@ -8363,6 +8478,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=131",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ILLUMINATRICE",
@@ -8411,6 +8527,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=134",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "STIMOLANTE, INTERESSANTE",
@@ -8459,6 +8576,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=135",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE CREATIVA",
@@ -8507,6 +8625,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=138",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Muone gluone protone",
@@ -8555,6 +8674,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=140",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "interessante, interattivo",
@@ -8603,6 +8723,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=141",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interattiva, istruttiva",
@@ -8651,6 +8772,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=144",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -8699,6 +8821,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=146",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "STIMOLANTE, INTERESSANTE, INTERATTIVA",
@@ -8747,6 +8870,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=147",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "COINVOLGENTE, LUDICO",
@@ -8795,6 +8919,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=149",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "bella, interessante",
@@ -8843,6 +8968,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=151",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "bella, interessante",
@@ -8891,6 +9017,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=153",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Fantastica!",
@@ -8939,6 +9066,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=155",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "È MOLTO INTERESSANTE IMPARARE QUALCOSA DI NUOVO CON ESEMPI PRATICI",
@@ -8987,6 +9115,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=157",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -9035,6 +9164,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=159",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -9083,6 +9213,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=161",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -9131,6 +9262,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=163",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO CARINA E STIMOLANTE",
@@ -9179,6 +9311,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=165",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO BELLA",
@@ -9227,6 +9360,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=167",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "CERN CURIOSITÀ SAPERE",
@@ -9275,6 +9409,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560420261103163853.pdf#page=169",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Mi è piaciuta molto",
@@ -9323,6 +9458,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=1",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE",
@@ -9371,6 +9507,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=3",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "EMOZIONALE, DIVERTENTE",
@@ -9419,6 +9556,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=5",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Bo.",
@@ -9467,6 +9605,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLINA",
@@ -9515,6 +9654,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO",
@@ -9563,6 +9703,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "AVVENTUROSO INTERESSANTE",
@@ -9611,6 +9752,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=13",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "mi è piaciuta",
@@ -9659,6 +9801,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=15",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COINVOLGENTE, INTERESSANTE",
@@ -9707,6 +9850,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=17",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE",
@@ -9755,6 +9899,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA WUAU",
@@ -9803,6 +9948,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA",
@@ -9851,6 +9997,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=24",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "istruttiva",
@@ -9899,6 +10046,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE - INASPETTATA",
@@ -9947,6 +10095,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=27",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA ALLEGRA INTERESSANTE",
@@ -9995,6 +10144,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "NOIOSO, NON MOLTO DIVERTENTE",
@@ -10043,6 +10193,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "COINVOLGENTE",
@@ -10091,6 +10242,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=33",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COINVOLGENTE INTERESSANTE",
@@ -10139,6 +10291,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=35",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COINVOLGENTE GIOCOSA",
@@ -10187,6 +10340,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=38",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COINVOLGENTE GIOCOSA",
@@ -10235,6 +10389,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=39",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE Coinvolgente",
@@ -10283,6 +10438,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=41",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -10331,6 +10487,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=43",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -10379,6 +10536,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=45",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "IMMERSIVA - ISTRUTTIVA",
@@ -10427,6 +10585,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=47",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INNOVATIVA - COOPERAZIONE - SCIENZA",
@@ -10475,6 +10634,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=50",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "TROPPO BASILARE",
@@ -10523,6 +10683,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=51",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "È STATO BELLO/DIVERTENTE/INTERESSANTE",
@@ -10571,6 +10732,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=53",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -10619,6 +10781,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=55",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "CHIARA-SIMPATICA",
@@ -10667,6 +10830,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=57",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE PIACEVOLE SIMPATICO",
@@ -10715,6 +10879,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=59",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE DIVERTENTE E INFORMATIVA",
@@ -10763,6 +10928,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=61",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interessante,",
@@ -10811,6 +10977,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=63",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "PARTICELLE, GENERATORE",
@@ -10859,6 +11026,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=65",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "NORMALE FACILE DIDATTICA",
@@ -10907,6 +11075,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=67",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -10955,6 +11124,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=70",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interattiva, interessante, organizzata",
@@ -10962,7 +11132,7 @@
         "Q4": 0,
         "Q5": 0,
         "Q6": 1,
-        "Q7": null,
+        "Q7": 1,
         "Q8": 0,
         "Q9": 0,
         "Q10": 2,
@@ -10988,16 +11158,16 @@
         "Q4": true,
         "Q5": true,
         "Q6": true,
-        "Q7": false,
+        "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q7": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q7": "Correzione confermata dall’utente: AMBIGUA -> A volte"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560720261103165057-P071",
@@ -11005,6 +11175,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=71",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -11053,6 +11224,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=73",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -11101,6 +11273,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=75",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE LUNGA DIFFICILE",
@@ -11149,6 +11322,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=77",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA E MISTERIOSA",
@@ -11197,6 +11371,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=79",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "È MOLTO BELLA",
@@ -11206,7 +11381,7 @@
         "Q6": 0,
         "Q7": 2,
         "Q8": 0,
-        "Q9": null,
+        "Q9": 0,
         "Q10": 0,
         "Q11": 1
       },
@@ -11232,14 +11407,14 @@
         "Q6": true,
         "Q7": true,
         "Q8": true,
-        "Q9": false,
+        "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q9": "MULTIPLA: Femminile | Preferisco non rispondere"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q9": "Correzione confermata dall’utente: MULTIPLA: Femminile | Preferisco non rispondere -> Femminile"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560720261103165057-P081",
@@ -11247,6 +11422,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=81",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Interessante, Divertente, Istruttiva",
@@ -11295,6 +11471,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=83",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE - COINVOLGENTE - COMPRENSIBILE",
@@ -11343,6 +11520,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=85",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -11391,6 +11569,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=87",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA EMOZIONANTE",
@@ -11439,6 +11618,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=89",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -11487,6 +11667,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=91",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -11535,6 +11716,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=93",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "informative",
@@ -11583,6 +11765,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=95",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -11631,11 +11814,12 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=97",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE, SCOPERTA",
         "Q3": 0,
-        "Q4": null,
+        "Q4": 1,
         "Q5": 1,
         "Q6": 0,
         "Q7": 2,
@@ -11661,7 +11845,7 @@
         "Q1": true,
         "Q2": true,
         "Q3": true,
-        "Q4": false,
+        "Q4": true,
         "Q5": true,
         "Q6": true,
         "Q7": true,
@@ -11670,10 +11854,10 @@
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q4": "MULTIPLA: Più curioso/a | Curioso/a come prima"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q4": "Correzione confermata dall’utente: MULTIPLA: Più curioso/a | Curioso/a come prima -> Curioso/a come prima"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560720261103165057-P100",
@@ -11681,6 +11865,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=100",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE, SCOPERTA",
@@ -11729,6 +11914,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=101",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "STIMOLANTE, INTERESSANTE, ANALOGICA",
@@ -11777,6 +11963,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=103",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA E INTERESSANTE",
@@ -11825,6 +12012,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=105",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE SEMPLICE",
@@ -11873,6 +12061,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=107",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE DIVERTENTE",
@@ -11921,6 +12110,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=109",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MISTICO SIMPATICO",
@@ -11969,6 +12159,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=111",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interessante, divertente",
@@ -12017,6 +12208,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=113",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE DIVERTENTE",
@@ -12065,11 +12257,12 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=115",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "mi è piaciuto",
         "Q3": 1,
-        "Q4": null,
+        "Q4": 0,
         "Q5": 0,
         "Q6": 1,
         "Q7": 2,
@@ -12095,7 +12288,7 @@
         "Q1": true,
         "Q2": true,
         "Q3": true,
-        "Q4": false,
+        "Q4": true,
         "Q5": true,
         "Q6": true,
         "Q7": true,
@@ -12104,10 +12297,10 @@
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q4": "AMBIGUA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q4": "Correzione confermata dall’utente: AMBIGUA -> Più curioso/a"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560720261103165057-P117",
@@ -12115,6 +12308,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=117",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE E DIVERTENTE",
@@ -12163,6 +12357,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=119",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Simpatica istruttiva",
@@ -12211,6 +12406,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=121",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -12259,6 +12455,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=123",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -12307,6 +12504,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=125",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLE E INTERESSANTE",
@@ -12355,6 +12553,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=127",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA, FICA",
@@ -12403,10 +12602,11 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=130",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
-        "Q3": null,
+        "Q3": 1,
         "Q4": 1,
         "Q5": 1,
         "Q6": 0,
@@ -12414,7 +12614,7 @@
         "Q8": 1,
         "Q9": 0,
         "Q10": 0,
-        "Q11": null
+        "Q11": 0
       },
       "originals": {
         "Q1": "Non mi è piaciuta molto",
@@ -12432,7 +12632,7 @@
       "reviewed": {
         "Q1": true,
         "Q2": true,
-        "Q3": false,
+        "Q3": true,
         "Q4": true,
         "Q5": true,
         "Q6": true,
@@ -12440,13 +12640,13 @@
         "Q8": true,
         "Q9": true,
         "Q10": true,
-        "Q11": false
+        "Q11": true
       },
-      "issues": {
-        "Q3": "MULTIPLA: Sì, un po’ | No, per niente",
-        "Q11": "ALTRO: PRIMA IN CENTRO CITTÀ, ADESSO A MARLIA"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q3": "Correzione confermata dall’utente: MULTIPLA: Sì, un po’ | No, per niente -> Sì, un po’",
+        "Q11": "Correzione confermata dall’utente: ALTRO: PRIMA IN CENTRO CITTÀ, ADESSO A MARLIA -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560720261103165057-P132",
@@ -12454,6 +12654,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=132",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -12502,6 +12703,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=133",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA INTERESSANTE",
@@ -12550,6 +12752,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=135",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "SCIENZE, PROTONI, DIVERTIMENTO",
@@ -12598,6 +12801,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=138",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "LIBRI CODICI VIDEO",
@@ -12646,6 +12850,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560720261103165057.pdf#page=140",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "[illeggibile] interessante divertente",
@@ -12687,7 +12892,7 @@
       },
       "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole."
       }
     },
     {
@@ -12696,6 +12901,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=1",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO INTERESSANTE",
@@ -12744,6 +12950,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=4",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "COINVOLGENTE, INTERESSANTE",
@@ -12792,6 +12999,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=5",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO DIVERTENTE",
@@ -12840,6 +13048,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "informativa e interessante",
@@ -12888,6 +13097,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Un po’ frettolosa e non dà la possibilità di trovare effettivamente le risposte con calma, ma comunque molto interessante!",
@@ -12936,6 +13146,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": null,
         "Q2": null,
@@ -12979,61 +13190,12 @@
       "notes": {}
     },
     {
-      "id": "PISA-LUCCA-2026-doc02560920261103170155-P013",
-      "city": "Lucca",
-      "kit": "Pisa",
-      "event": "Lucca Comics & Games 2026",
-      "source": "doc02560920261103170155.pdf#page=13",
-      "answers": {
-        "Q1": 1,
-        "Q2": null,
-        "Q3": 0,
-        "Q4": null,
-        "Q5": null,
-        "Q6": null,
-        "Q7": null,
-        "Q8": null,
-        "Q9": null,
-        "Q10": null,
-        "Q11": null
-      },
-      "originals": {
-        "Q1": "Mi è piaciuta",
-        "Q2": "NON_RISPOSTO",
-        "Q3": "Sì, molto",
-        "Q4": "AMBIGUA",
-        "Q5": "NON_RISPOSTO",
-        "Q6": "NON_RISPOSTO",
-        "Q7": "NON_RISPOSTO",
-        "Q8": "NON_RISPOSTO",
-        "Q9": "NON_RISPOSTO",
-        "Q10": "NON_RISPOSTO",
-        "Q11": "NON_RISPOSTO"
-      },
-      "reviewed": {
-        "Q1": true,
-        "Q2": true,
-        "Q3": true,
-        "Q4": false,
-        "Q5": true,
-        "Q6": true,
-        "Q7": true,
-        "Q8": true,
-        "Q9": true,
-        "Q10": true,
-        "Q11": true
-      },
-      "issues": {
-        "Q4": "AMBIGUA"
-      },
-      "notes": {}
-    },
-    {
       "id": "PISA-LUCCA-2026-doc02560920261103170155-P015",
       "city": "Lucca",
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=15",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "divertente, informativa",
@@ -13082,6 +13244,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=18",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "INFORMATIVA E SCIENTIFICA",
@@ -13130,6 +13293,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "divertente, interessante, intrattenimento",
@@ -13178,6 +13342,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE, PASSATEMPO",
@@ -13226,6 +13391,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=23",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERATTIVA ARRICCHENTE",
@@ -13274,6 +13440,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "POCO TEMPO; DIVERTENTE; MODO X STARE INSIEME E FARE LAVORO DI GRUPPO",
@@ -13322,6 +13489,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=28",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Interessante, coinvolgente, divertente",
@@ -13370,6 +13538,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE E BELLA",
@@ -13418,6 +13587,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELO",
@@ -13466,6 +13636,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=33",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA, INTERESSANTE E DIVERTENTE",
@@ -13514,6 +13685,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=35",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INCLUSIVA, DIVERTENTE",
@@ -13562,6 +13734,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=37",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE / [illeggibile]",
@@ -13603,7 +13776,7 @@
       },
       "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole."
       }
     },
     {
@@ -13612,6 +13785,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=40",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -13660,6 +13834,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=41",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -13708,6 +13883,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=43",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "PROTONI PARTICELLE BOSONE",
@@ -13756,6 +13932,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=45",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE - ISTRUTTIVA",
@@ -13804,6 +13981,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=47",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE E CARINA",
@@ -13852,6 +14030,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=50",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": null,
@@ -13900,6 +14079,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=51",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "PARTICELLE PROTONI",
@@ -13948,6 +14128,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=53",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -13996,6 +14177,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=55",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Crazy",
@@ -14044,6 +14226,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=58",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Nuova Esperienze",
@@ -14092,6 +14275,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=60",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Scoperto cose nuove",
@@ -14140,6 +14324,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=62",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "EDUCATIVO - INTERESSANTE -",
@@ -14188,6 +14373,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=64",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "interessante, preziosa, coinvolgente",
@@ -14236,6 +14422,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=66",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "SPETTACOLARE, INTERESSANTE, SUGGESTIVA",
@@ -14284,6 +14471,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=68",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Bella, divertente",
@@ -14332,6 +14520,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=70",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": null,
         "Q2": null,
@@ -14380,6 +14569,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=72",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE SODDISFACENTE",
@@ -14428,6 +14618,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=74",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -14476,6 +14667,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=75",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "fa imparare tante cose belle e è divertente",
@@ -14524,6 +14716,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=77",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "COINVOLGENTE",
@@ -14572,6 +14765,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=79",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO CURIOSO",
@@ -14620,6 +14814,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=81",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENTIFICA, INFORMATIVA",
@@ -14668,6 +14863,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=83",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SENTIFICA, INFORMATIVA",
@@ -14716,6 +14912,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=85",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA EMOZIONANTE",
@@ -14764,6 +14961,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=87",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "NON MI È PIACIUTA MOLTO",
@@ -14812,6 +15010,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=89",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "EMOZIONANTE E INTERESSANTE",
@@ -14860,6 +15059,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=91",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERATTIVA DIVERTENTE INSEGNATIVA",
@@ -14908,6 +15108,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=93",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ISTRUTTIVA",
@@ -14956,6 +15157,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=95",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "emozionante, divertente,",
@@ -15004,6 +15206,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=97",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE / COINVOLGENTE",
@@ -15052,6 +15255,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=99",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -15100,6 +15304,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=101",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE E QURIOSA",
@@ -15148,6 +15353,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=103",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Emozionante divertente",
@@ -15196,6 +15402,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=105",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE NUOVA",
@@ -15244,6 +15451,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=107",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -15292,6 +15500,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=109",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA E DIVERTENTE",
@@ -15340,6 +15549,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=111",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "secondo me è una bella esperienza da cui si può imparare qualcosa, ma non è adatta ai bambini e per far sì che tutti partecipino serve un numero più basso di persone",
@@ -15388,6 +15598,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=114",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "HO IMPARATO MOLTO E MI È PIACIUTA",
@@ -15436,6 +15647,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=116",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "BRUTTA",
@@ -15484,6 +15696,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=117",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "BELLO",
@@ -15532,6 +15745,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=119",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "CURIOSA ORIGINALE EMOZIONANTE",
@@ -15542,7 +15756,7 @@
         "Q7": 1,
         "Q8": 0,
         "Q9": 3,
-        "Q10": null,
+        "Q10": 4,
         "Q11": 0
       },
       "originals": {
@@ -15568,13 +15782,13 @@
         "Q7": true,
         "Q8": true,
         "Q9": true,
-        "Q10": false,
+        "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q10": "MULTIPLA: Meno di 11 | 26-40"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q10": "Correzione confermata dall’utente: MULTIPLA: Meno di 11 | 26-40 -> 26–40"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02560920261103170155-P121",
@@ -15582,6 +15796,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=121",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE INTERESSANTE INTERATTIVA",
@@ -15630,6 +15845,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=123",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "bella, interessante",
@@ -15678,6 +15894,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=125",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE",
@@ -15726,6 +15943,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=127",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTUSIASMANTE, BELLO",
@@ -15774,6 +15992,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=129",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLO SCOPRIRE INTERESSANTE",
@@ -15822,6 +16041,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=131",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ACCATTIVANTE, ISTRUTTIVA, DIVERTENTE",
@@ -15870,6 +16090,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=133",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "AFFASCINANTE SORPRENDENTE DIFFICILE",
@@ -15918,6 +16139,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=135",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENTIFICA INTERESSANO DIVERTENTE",
@@ -15966,6 +16188,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=137",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE BELLO",
@@ -16014,6 +16237,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=139",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLA DIVERTENTE FIGHISSIMO",
@@ -16062,6 +16286,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=141",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO FORMATIVA",
@@ -16110,6 +16335,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=143",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -16158,6 +16384,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=145",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "interessante divertente istruttiva",
@@ -16206,6 +16433,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=148",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -16254,6 +16482,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=150",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Interattiva Interessante",
@@ -16302,6 +16531,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=151",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO BELLO ATTRAENTE",
@@ -16350,6 +16580,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=153",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SCIENTIFICA,",
@@ -16398,6 +16629,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=155",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "PULSANTE",
@@ -16446,6 +16678,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=157",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "curioso, scientifico, per ragazzi/bambini",
@@ -16494,6 +16727,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02560920261103170155.pdf#page=160",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "CURIOSA, INTERESSANTE",
@@ -16542,6 +16776,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=1",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "conoscitiva - nuova",
@@ -16590,6 +16825,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=3",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Bella - Interessante - complicata",
@@ -16638,6 +16874,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=5",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE AFFOLLATA",
@@ -16686,6 +16923,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "PIACEVOLE, INTERESSANTE, AFFOLLATA CONCETTI DIFFICILI IN MODO CHIARO",
@@ -16734,6 +16972,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLO DIVERTENTE STUDIOSO",
@@ -16782,6 +17021,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE ED INTERATTIVO",
@@ -16830,6 +17070,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=13",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COINVOLGENTE, INTERESSANTE, INFORMATIVO",
@@ -16878,6 +17119,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=15",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -16926,6 +17168,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=17",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MI È PIACIUTA PERCHÉ MI PIACE LA MATEMATICA",
@@ -16937,7 +17180,7 @@
         "Q8": 0,
         "Q9": 0,
         "Q10": 0,
-        "Q11": null
+        "Q11": 0
       },
       "originals": {
         "Q1": "Mi è piaciuta tantissimo",
@@ -16963,12 +17206,12 @@
         "Q8": true,
         "Q9": true,
         "Q10": true,
-        "Q11": false
+        "Q11": true
       },
-      "issues": {
-        "Q11": "ALTRO: Preferisco non rispondere"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q11": "Correzione confermata dall’utente: ALTRO: Preferisco non rispondere -> No"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02561020261103171207-P019",
@@ -16976,6 +17219,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "TI SPIEGA LE PARTICELLE E LE MOLECOLE",
@@ -17024,6 +17268,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -17072,6 +17317,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=23",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -17120,6 +17366,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "CURIOSITÀ, COMPLESSITÀ, CONOSCENZA",
@@ -17168,6 +17415,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=27",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 2,
         "Q2": "difficile tecnologia",
@@ -17216,6 +17464,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE E INTERESSANTE",
@@ -17264,6 +17513,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE INFORMATIVA",
@@ -17312,6 +17562,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=33",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, INFORMATIVA",
@@ -17360,6 +17611,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=35",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE",
@@ -17408,6 +17660,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=37",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -17456,6 +17709,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=39",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO DIVERTENTE E COSTRUTTIVA",
@@ -17504,6 +17758,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=42",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INFORMATIVA DIVERTENTE",
@@ -17552,6 +17807,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=44",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -17600,6 +17856,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=45",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "LA SCIENZA",
@@ -17648,6 +17905,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=47",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE - DIVERTENTE",
@@ -17696,6 +17954,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=49",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -17744,6 +18003,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=51",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE - DIVERTENTE",
@@ -17792,6 +18052,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=53",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "interessante, istruttiva",
@@ -17840,6 +18101,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=55",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "interessante, divertente",
@@ -17888,6 +18150,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=57",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTELLIGENTE, STIMOLANTE",
@@ -17936,6 +18199,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=59",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, STIMOLANTE",
@@ -17984,6 +18248,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=61",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO E INTERESSANTE",
@@ -18032,6 +18297,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=63",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, BELLA, INTERATTIVA",
@@ -18080,6 +18346,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=65",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "SIMPATICA ALTERNATIVA BELLA",
@@ -18128,6 +18395,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=67",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "STIMOLANTE, STRETTA, DIVERTENTE",
@@ -18176,6 +18444,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=69",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -18224,6 +18493,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=71",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE, INTERESSANTE, SCIENTIFICO",
@@ -18272,6 +18542,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=73",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": null,
@@ -18320,6 +18591,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=75",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELO INTERESSANTE",
@@ -18368,6 +18640,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=77",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO ISTRUTTIVO",
@@ -18375,7 +18648,7 @@
         "Q4": 0,
         "Q5": 1,
         "Q6": 1,
-        "Q7": null,
+        "Q7": 2,
         "Q8": 0,
         "Q9": 1,
         "Q10": 0,
@@ -18401,16 +18674,16 @@
         "Q4": true,
         "Q5": true,
         "Q6": true,
-        "Q7": false,
+        "Q7": true,
         "Q8": true,
         "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q7": "MULTIPLA: A volte | Mai"
-      },
-      "notes": {}
+      "issues": {},
+      "notes": {
+        "Q7": "Correzione confermata dall’utente: MULTIPLA: A volte | Mai -> Mai"
+      }
     },
     {
       "id": "PISA-LUCCA-2026-doc02561020261103171207-P079",
@@ -18418,6 +18691,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=79",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "bella, divertente, scientifica",
@@ -18466,6 +18740,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=81",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIFFICILE, DIVERTENTE",
@@ -18514,6 +18789,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=83",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMO INTERESSANTE",
@@ -18562,6 +18838,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=85",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO INTERESSANTE",
@@ -18610,6 +18887,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=87",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SIMPATICA EDUCATIVA",
@@ -18658,6 +18936,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=89",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO INTERESSANTE",
@@ -18706,6 +18985,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=91",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "divertente, interessante",
@@ -18754,6 +19034,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=93",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Scienza e divertimento",
@@ -18802,6 +19083,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=95",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "PARTICOLARE COINVOLGENTE FACILE",
@@ -18850,6 +19132,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=97",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, SFIDANTE, DIVERTENTE",
@@ -18898,6 +19181,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=99",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE",
@@ -18946,6 +19230,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=101",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -18994,6 +19279,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=103",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE INFORMATIVA",
@@ -19042,6 +19328,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=105",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE / FORMATIVO",
@@ -19090,6 +19377,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=107",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "COSTRUTTIVA AFFASCINANTE",
@@ -19138,6 +19426,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=109",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Interessante - Formativo",
@@ -19186,6 +19475,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=111",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA MI FA IMPARARE",
@@ -19234,6 +19524,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=113",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA",
@@ -19282,6 +19573,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=115",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "ISTRUTTIVA - DIVERTENTE",
@@ -19330,6 +19622,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=117",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ESPLOSIVA",
@@ -19378,6 +19671,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=119",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "molto interessante",
@@ -19426,6 +19720,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=121",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE / EDUCATIVA / INTELLIGENTE",
@@ -19474,6 +19769,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=123",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "SUPER IMPER BELLA",
@@ -19522,6 +19818,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=125",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE E ISTRUTTIVA",
@@ -19570,6 +19867,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=127",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -19618,6 +19916,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=129",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "AFFASCINANTE, INFORMATIVA, ENTUSIASMANTE",
@@ -19666,6 +19965,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=131",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": null,
         "Q2": null,
@@ -19714,6 +20014,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=133",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO INTERESSANTE",
@@ -19762,6 +20063,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=135",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "educativo, ricercato, affascinante",
@@ -19810,6 +20112,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=137",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ILLUMINANTE DIVERTENTE",
@@ -19858,6 +20161,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=139",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLISSIMA. MERAVIGLIOSA. MOLTA MECCANICA.",
@@ -19906,6 +20210,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=141",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "FACILE DIVERTENTE SCIENTIFICA",
@@ -19954,6 +20259,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=143",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "carina, interessante, poco coinvolgente",
@@ -20002,6 +20308,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=145",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE DIVERTENTE",
@@ -20050,6 +20357,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561020261103171207.pdf#page=147",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE DIVULGATIVA IMMERSIVA",
@@ -20098,6 +20406,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=1",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLO INTERESSANTE SCIENTIFICO",
@@ -20146,6 +20455,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=3",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "scienze imparare attività",
@@ -20194,6 +20504,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=5",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "PRECISA, TECNICA, COINVOL[illeggibile]",
@@ -20235,7 +20546,7 @@
       },
       "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole."
       }
     },
     {
@@ -20244,6 +20555,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=7",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO BELLA PER ME,",
@@ -20292,6 +20604,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=9",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Fantastica",
@@ -20340,6 +20653,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=11",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "EPICO - INTERESSANTE - EMOZIONANTE",
@@ -20388,6 +20702,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=13",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIVERTENTE",
@@ -20436,6 +20751,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=15",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ESPERIENZA DIVERTENTE E MOLTO INTERESSANTE",
@@ -20484,6 +20800,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=17",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -20532,6 +20849,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=19",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -20580,6 +20898,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=21",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "COMPLESSA - INTERATTIVA - SCIENTIFICA",
@@ -20628,6 +20947,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=23",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE, COINVOLGENTE",
@@ -20676,6 +20996,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=25",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "bella",
@@ -20724,6 +21045,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=28",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE ISTRUTTIVA DI COLABORAZIONE",
@@ -20772,6 +21094,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=29",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO INTERESSANTE",
@@ -20820,6 +21143,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=31",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "SONO STATE INTERESSANTI LE PROVE DI LOGICA",
@@ -20868,6 +21192,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=34",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Gluone",
@@ -20916,6 +21241,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=36",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO INTERESSANTE",
@@ -20964,6 +21290,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=38",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Divertente, [illeggibile]",
@@ -21005,7 +21332,7 @@
       },
       "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole."
       }
     },
     {
@@ -21014,6 +21341,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=40",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -21062,6 +21390,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=42",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "Bella e educativa",
@@ -21110,6 +21439,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=44",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE, BELLA",
@@ -21158,6 +21488,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=46",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA MA NON TROPPO",
@@ -21206,6 +21537,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=48",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "PIACEVOLE E INTERESSANTE",
@@ -21254,6 +21586,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=50",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, IMPEGNIATIVA",
@@ -21302,6 +21635,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=52",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE",
@@ -21350,6 +21684,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=54",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE CLAUSTROFOBICO",
@@ -21398,6 +21733,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=56",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -21446,6 +21782,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=58",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "È STATO MOLTO INTERESSANTE",
@@ -21494,6 +21831,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=60",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "ISTRUTTIVA COINVOLGENTE",
@@ -21542,6 +21880,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=62",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INTERESSANTE, APPASSIONANTE",
@@ -21590,6 +21929,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=64",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "ISTRUTTIVA",
@@ -21638,6 +21978,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=66",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO",
@@ -21686,6 +22027,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=68",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA [illeggibile]",
@@ -21695,7 +22037,7 @@
         "Q6": 0,
         "Q7": 0,
         "Q8": 1,
-        "Q9": null,
+        "Q9": 1,
         "Q10": 1,
         "Q11": 0
       },
@@ -21721,15 +22063,14 @@
         "Q6": true,
         "Q7": true,
         "Q8": true,
-        "Q9": false,
+        "Q9": true,
         "Q10": true,
         "Q11": true
       },
-      "issues": {
-        "Q9": "AMBIGUA"
-      },
+      "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole.",
+        "Q9": "Correzione confermata dall’utente: AMBIGUA -> Maschile"
       }
     },
     {
@@ -21738,6 +22079,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=70",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -21786,6 +22128,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=72",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -21834,6 +22177,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=74",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "DIVERTENTE, ISTRUTTIVA, COLLABORATIVA",
@@ -21882,6 +22226,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=76",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "bella,",
@@ -21930,6 +22275,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=78",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MI SONO DIVERTITA",
@@ -21978,6 +22324,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=80",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "DIDATTICA, INTERESSANTE",
@@ -22026,6 +22373,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=81",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INFORMATIVA, INTRAPRENDENTE",
@@ -22074,6 +22422,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=84",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "AFFASCINANTE",
@@ -22122,6 +22471,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=86",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "ISTRUTTIVO",
@@ -22170,6 +22520,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=88",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "divertente, collaborativa, interessante",
@@ -22218,6 +22569,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=90",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLA GEOMETRICA",
@@ -22266,6 +22618,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=92",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "NESSUNA",
@@ -22314,6 +22667,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=93",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "CARINA ED INFORMATIVA",
@@ -22362,6 +22716,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=95",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -22410,6 +22765,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=97",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": null,
@@ -22458,6 +22814,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=99",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "è Bello",
@@ -22506,6 +22863,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=101",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "BELLO INTERESSANTE",
@@ -22554,6 +22912,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=103",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "BELLO",
@@ -22602,6 +22961,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=105",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO BELLO - INTERESSANTE - SCIENTIFICO",
@@ -22650,6 +23010,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=107",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "IMMERSIVA - CURATA - AVVINCENTE",
@@ -22698,6 +23059,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=109",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "OTTIMA GUIDA",
@@ -22746,6 +23108,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=111",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "INCLUSIVA INTERESSANTE",
@@ -22794,6 +23157,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=113",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MERAVIGLIOSA!!!! [cuori]",
@@ -22835,7 +23199,7 @@
       },
       "issues": {},
       "notes": {
-        "Q2": "Trascrizione parzialmente o totalmente illeggibile; annotazioni editoriali escluse dalle parole."
+        "Q2": "Parte leggibile conservata; annotazioni editoriali escluse dalle parole."
       }
     },
     {
@@ -22844,6 +23208,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=115",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO MOLTO INTERESSANTE",
@@ -22887,66 +23252,12 @@
       "notes": {}
     },
     {
-      "id": "PISA-LUCCA-2026-doc02561220261103172141-P117",
-      "city": "Lucca",
-      "kit": "Pisa",
-      "event": "Lucca Comics & Games 2026",
-      "source": "doc02561220261103172141.pdf#page=117",
-      "answers": {
-        "Q1": null,
-        "Q2": null,
-        "Q3": null,
-        "Q4": null,
-        "Q5": null,
-        "Q6": null,
-        "Q7": null,
-        "Q8": null,
-        "Q9": null,
-        "Q10": null,
-        "Q11": null
-      },
-      "originals": {
-        "Q1": "MULTIPLA: Mi è piaciuta tantissimo | Mi è piaciuta",
-        "Q2": "NON_RISPOSTO",
-        "Q3": "MULTIPLA: Sì, molto | Sì, un po’",
-        "Q4": "MULTIPLA: Più curioso/a | Curioso/a come prima",
-        "Q5": "MULTIPLA: Più interessato/a | Interessato/a come prima",
-        "Q6": "MULTIPLA: Sì, molto | In parte",
-        "Q7": "MULTIPLA: Spesso | A volte",
-        "Q8": "NON_RISPOSTO",
-        "Q9": "NON_RISPOSTO",
-        "Q10": "NON_RISPOSTO",
-        "Q11": "NON_RISPOSTO"
-      },
-      "reviewed": {
-        "Q1": false,
-        "Q2": true,
-        "Q3": false,
-        "Q4": false,
-        "Q5": false,
-        "Q6": false,
-        "Q7": false,
-        "Q8": true,
-        "Q9": true,
-        "Q10": true,
-        "Q11": true
-      },
-      "issues": {
-        "Q1": "MULTIPLA: Mi è piaciuta tantissimo | Mi è piaciuta",
-        "Q3": "MULTIPLA: Sì, molto | Sì, un po’",
-        "Q4": "MULTIPLA: Più curioso/a | Curioso/a come prima",
-        "Q5": "MULTIPLA: Più interessato/a | Interessato/a come prima",
-        "Q6": "MULTIPLA: Sì, molto | In parte",
-        "Q7": "MULTIPLA: Spesso | A volte"
-      },
-      "notes": {}
-    },
-    {
       "id": "PISA-LUCCA-2026-doc02561220261103172141-P119",
       "city": "Lucca",
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=119",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "INTERESSANTE EDUCATIVA",
@@ -22995,6 +23306,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=121",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "FORMATIVA, INTERESSANTE",
@@ -23043,6 +23355,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=123",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "PARTICOLARE",
@@ -23091,6 +23404,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=125",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 1,
         "Q2": "MOLTO ISTRUTTIVA E DIVERTENTE",
@@ -23139,6 +23453,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=127",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "Molto interessante",
@@ -23187,6 +23502,7 @@
       "kit": "Pisa",
       "event": "Lucca Comics & Games 2026",
       "source": "doc02561220261103172141.pdf#page=129",
+      "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
       "answers": {
         "Q1": 0,
         "Q2": "MOLTO BELLA",
@@ -23231,5 +23547,5 @@
     }
   ],
   "source_sha256": "58daa17ad51c60e20bca808833b8e235d4199d46fca0b9c428a8fc40e006e8af",
-  "status": "Risposte dubbie conservate, non risolte automaticamente"
+  "status": "Correzioni confermate; tre schede escluse integralmente"
 }

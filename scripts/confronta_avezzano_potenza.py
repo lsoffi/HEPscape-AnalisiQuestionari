@@ -17,7 +17,7 @@ from hepscape.sample_summary import draw_sample_summary, sample_counts
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'reports/confronto-avezzano-potenza/kit-roma'
-SOURCES = ['data/ern2026/questionari.xlsx', 'data/LIC2026/questionari.xlsx']
+SOURCES = ['data/questionari.xlsx', 'data/questionari.xlsx']
 CITIES = ['Avezzano', 'Potenza']
 COLORS = ['#234A8C', '#7BBA48']
 OUTCOMES = [(1,'Gradimento: tantissimo'),(3,'Apprendimento: sì, molto'),(4,'Più curiosità'),(5,'Più interesse'),(6,'Facilità: sì, molto')]
