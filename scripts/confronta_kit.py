@@ -2,6 +2,8 @@
 
 import argparse
 import csv
+import json
+from collections import Counter
 from pathlib import Path
 import matplotlib
 
@@ -34,6 +36,7 @@ def main():
     p.add_argument("--kits", nargs="+", default=["Roma", "Bari", "Pisa"])
     p.add_argument("--out", default="reports/confronto-roma-bari-pisa/ERN2026")
     p.add_argument("--event", default="Evento ERNEST - ERN 2026")
+    p.add_argument("--analysis-json", help="Payload integrato con esclusioni per cella documentate")
     args = p.parse_args()
     if len(args.kits) not in (2, 3, 4) or len(
         set(k.casefold() for k in args.kits)
@@ -41,7 +44,12 @@ def main():
         p.error("Scegli da due a quattro kit distinti.")
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    rows = read_workbook(args.workbook)
+    payload = json.loads(Path(args.analysis_json).read_text()) if args.analysis_json else None
+    if payload:
+        events = {str(r[0]): r[14] for r in payload['coded']}
+        rows = [tuple(r) + (events[str(r[0])],) for r in payload['analysis']]
+    else:
+        rows = read_workbook(args.workbook)
     groups = [
         [r for r in rows if r[13].casefold() == kit.casefold()] for kit in args.kits
     ]
@@ -84,7 +92,7 @@ def main():
                     pct,
                     height=step * 0.9,
                     color=colors[j],
-                    label=f"{kit}: n={n}, vuote={len(rs)-n}",
+                    label=f"{kit}: n={n}, escluse={len(rs)-n}",
                 )
                 for k, (count, pc) in enumerate(zip(counts, pct)):
                     ax.text(
@@ -120,7 +128,7 @@ def main():
             0.04,
             0.925,
             args.event
-            + " | Confronto descrittivo: ogni kit è associato a una sola location in questi dati.",
+            + " | Eventi aggregati per kit; pubblico e numerosità diversi.",
             fontsize=12,
         )
         fig.text(
@@ -154,7 +162,7 @@ def main():
     ax.invert_yaxis()
     ax.set_xlim(0, 100)
     ax.legend()
-    ax.set_xlabel("% di risposte vuote su tutte le schede del kit")
+    ax.set_xlabel("% di risposte vuote o non interpretabili" if payload else "% di risposte vuote su tutte le schede del kit")
     ax.set_title("HEPscape! · Risposte mancanti, inclusa Q2", fontsize=23, pad=25)
     fig.tight_layout(pad=3)
     fig.savefig(out / "mancanti.png", dpi=160)
@@ -195,7 +203,8 @@ def main():
         len(figures) + 2,
     )
     c.showPage()
-    draw_sample_summary(c, sample_counts(groups, [args.event] * len(groups)), len(figures) + 2)
+    samples = [(*key, n) for key, n in Counter((r[13], r[12], r[14]) for rs in groups for r in rs).items()] if payload else sample_counts(groups, [args.event] * len(groups))
+    draw_sample_summary(c, samples, len(figures) + 2)
     c.showPage()
     for i, path in enumerate(figures, 3):
         c.drawImage(
@@ -211,6 +220,10 @@ def main():
         c.drawRightString(980, 12, f"{i} / {len(figures)+2}")
         c.showPage()
     c.save()
+    if payload:
+        manifest = dict(questionnaires=sum(map(len, groups)), kits={kit: len(rs) for kit, rs in zip(args.kits, groups)}, samples=samples, figures=[f.name for f in figures], provisional=True, validation=payload['stats'])
+        (out/'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
+        (out/'metodo.txt').write_text('Eventi aggregati per kit, una scheda un peso. Percentuali sui validi del kit. Le 40 celle dubbie di Lucca sono escluse solo dalla domanda interessata; le risposte vuote restano distinte nel workbook. La tavola dei mancanti e la colonna vuote del CSV comprendono entrambe le cause. Confronto descrittivo: eventi e pubblici differiscono, senza inferenze causali sul kit. Q2 usa la stessa normalizzazione dei report individuali.\n')
     print(pdf)
 
 

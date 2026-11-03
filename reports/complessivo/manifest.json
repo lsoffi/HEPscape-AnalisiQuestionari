@@ -1,5 +1,5 @@
 {
-  "event": "ERN2026 e Lucania is comics - dati complessivi",
+  "event": "Tutti i dati integrati - provvisorio",
   "selection": {
     "kit": null,
     "city": null
@@ -10,7 +10,7 @@
     "kit": "Tutti i kit",
     "location": "Tutte le location"
   },
-  "questionnaires": 438,
+  "questionnaires": 920,
   "figures": [
     "01_risposte",
     "02_partecipanti",
@@ -63,21 +63,53 @@
     "grafici/frequenze_parole.csv",
     "grafici/metodo.txt"
   ],
-  "workbook": "questionari_complessivi.xlsx",
+  "workbook": "questionari_completi.xlsx",
   "missing": [
-    1,
-    87,
-    4,
-    3,
-    3,
-    5,
-    7,
-    12,
-    6,
-    5,
-    4
+    8,
+    174,
+    19,
+    18,
+    13,
+    19,
+    18,
+    45,
+    20,
+    14,
+    22
   ],
-  "valid_Q2": 351,
+  "valid_Q2": 746,
+  "lucca_validation": {
+    "total": 920,
+    "lucca": 482,
+    "pending_cells": 40,
+    "pending_sheets": 31,
+    "pending_by_question": {
+      "Q6": 6,
+      "Q10": 3,
+      "Q9": 4,
+      "Q8": 3,
+      "Q5": 2,
+      "Q11": 6,
+      "Q1": 2,
+      "Q2": 1,
+      "Q3": 5,
+      "Q7": 4,
+      "Q4": 4
+    },
+    "blank_by_question": {
+      "Q1": 5,
+      "Q2": 86,
+      "Q3": 10,
+      "Q4": 11,
+      "Q5": 8,
+      "Q6": 8,
+      "Q7": 7,
+      "Q8": 30,
+      "Q9": 10,
+      "Q10": 6,
+      "Q11": 12
+    }
+  },
   "sources": [
     {
       "path": "data/ern2026/questionari.xlsx",
@@ -88,7 +120,11 @@
       "path": "data/LIC2026/questionari.xlsx",
       "questionnaires": 113,
       "sha256": "eb637ce6d23cd9b2263c8384bca6e46efbaab27e9f40278ffec109d99b3fb22c"
+    },
+    {
+      "path": "data/LCG2026/trascrizione_originale.tsv",
+      "questionnaires": 482
     }
   ],
-  "unique_questionnaire_ids": 438
+  "provisional": true
 }

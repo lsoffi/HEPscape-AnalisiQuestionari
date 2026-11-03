@@ -1,4 +1,4 @@
-"""Aggregate the two canonical collections, without kit or city comparisons."""
+"""Aggregate canonical collections, including Lucca when available."""
 
 import hashlib
 import json
@@ -17,6 +17,10 @@ from hepscape.workbook import read_workbook
 
 
 def main():
+    if (ROOT / "data/LCG2026/trascrizione_originale.tsv").exists():
+        from integra_lucca import prepare, reports
+        reports(prepare(), overall_only=True)
+        return
     sources = [ROOT / "data/ern2026/questionari.xlsx", ROOT / "data/LIC2026/questionari.xlsx"]
     output = ROOT / "reports/complessivo"
     rows, provenance = [], []

@@ -1,0 +1,94 @@
+{
+  "questionnaires": 920,
+  "kits": {
+    "Roma": 271,
+    "Perugia": 46,
+    "Bari": 98,
+    "Pisa": 505
+  },
+  "samples": [
+    [
+      "Roma",
+      "Avezzano",
+      "ern2026",
+      158
+    ],
+    [
+      "Roma",
+      "Potenza",
+      "Lucania is comics",
+      113
+    ],
+    [
+      "Perugia",
+      "Terni",
+      "ern2026",
+      46
+    ],
+    [
+      "Bari",
+      "Bari",
+      "ern2026",
+      98
+    ],
+    [
+      "Pisa",
+      "Pisa",
+      "ern2026",
+      23
+    ],
+    [
+      "Pisa",
+      "Lucca",
+      "Lucca Comics & Games 2026",
+      482
+    ]
+  ],
+  "figures": [
+    "confronto_01.png",
+    "confronto_02.png",
+    "confronto_03.png",
+    "mancanti.png",
+    "05_eta_1.png",
+    "05_eta_2.png",
+    "06_parole.png",
+    "08_aumenti.png",
+    "09_facilita_gradimento.png",
+    "10_occasioni.png",
+    "11_familiarita.png",
+    "12_word_wall_insieme.png"
+  ],
+  "provisional": true,
+  "validation": {
+    "total": 920,
+    "lucca": 482,
+    "pending_cells": 40,
+    "pending_sheets": 31,
+    "pending_by_question": {
+      "Q6": 6,
+      "Q10": 3,
+      "Q9": 4,
+      "Q8": 3,
+      "Q5": 2,
+      "Q11": 6,
+      "Q1": 2,
+      "Q2": 1,
+      "Q3": 5,
+      "Q7": 4,
+      "Q4": 4
+    },
+    "blank_by_question": {
+      "Q1": 5,
+      "Q2": 86,
+      "Q3": 10,
+      "Q4": 11,
+      "Q5": 8,
+      "Q6": 8,
+      "Q7": 7,
+      "Q8": 30,
+      "Q9": 10,
+      "Q10": 6,
+      "Q11": 12
+    }
+  }
+}

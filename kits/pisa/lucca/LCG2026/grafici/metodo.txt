@@ -1,0 +1,16 @@
+ANALISI PROVVISORIA: Lucca contiene 40 risposte non interpretabili in 31 schede. Sono escluse solo dalla domanda interessata, senza scartare le altre risposte della scheda. Nel workbook 999 indica solo NON_RISPOSTO; DA VERIFICARE resta distinto. Nel solo array di analisi entrambi sono esclusi. Le tavole dei mancanti includono risposte vuote e non interpretabili: il dettaglio distinto è nel manifest e in revisione.csv. Per Q2 sono conservate le parti leggibili, escludendo le annotazioni editoriali. La trascrizione è fornita dall'utente e non è stata ricontrollata sui PDF.
+
+HEPscape! - Analisi descrittiva di 482 questionari | Lucca Comics & Games 2026 - provvisorio
+Il campione riguarda esclusivamente HEPscape!, non tutte le attività degli eventi di raccolta.
+Palette dal sito https://web.infn.it/hepscape/: blu #234A8C / #335BA6, azzurro #5F8FC4, verde #7BBA48.
+Fonte: Workbook integrato; fonti ERN2026, LIC2026 e trascrizione Lucca LCG2026, foglio Dati codificati.
+Una riga per scheda. Città e origine kit sono lette dalle rispettive colonne del workbook.
+I codici sono categorie, non punteggi su cui calcolare medie. 999 escluso dai denominatori validi.
+Nei confronti si escludono le schede mancanti in una delle due variabili. n è indicato per gruppo.
+Non sono stati effettuati test di significatività, selezioni di risultati in base a p-value o inferenze causali.
+Gruppi piccoli (<10 risposte) contrassegnati da asterisco; risultati esplorativi non generalizzabili automaticamente.
+Q4 e Q5 misurano cambiamenti dichiarati: non esistono misure pre-attività.
+Q2: conteggio di presenza per scheda; BELLA BELLA conta una volta. Rimosse annotazioni editoriali tra parentesi quadre e stopword.
+Le forme esatte non correggono refusi. Nelle forme accorpate si uniscono solo le voci della mappa sotto; EDUCATTIVA è ricondotta a EDUCATIVO/A.
+I dati originali non sono stati modificati. Nessuna classificazione automatica di sentiment.
+Analisi aggregata senza suddivisioni per kit o città. Ogni questionario ha lo stesso peso.

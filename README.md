@@ -6,7 +6,7 @@ Le fotografie si caricano nella propria conversazione con ChatGPT, come abbiamo 
 
 ## Risultati già pronti
 
-**Report complessivo, 438 questionari:** [PDF unico](reports/complessivo/HEPscape_raccolta_grafici.pdf), con tutte le risposte ERN2026 e Lucania is comics aggregate, senza confronti per kit o città. Ogni scheda pesa allo stesso modo; le risposte mancanti sono escluse dai denominatori validi. Include tutte le domande, approfondimenti e parole Q2. Si rigenera con `python scripts/report_complessivo.py`; le due fonti canoniche e i relativi conteggi sono registrati nel manifest del report.
+**Report complessivo aggiornato, 920 questionari (provvisorio per le risposte dubbie di Lucca):** [PDF unico](reports/complessivo/HEPscape_raccolta_grafici.pdf), con tutte le risposte ERN2026, Lucania is comics e Lucca Comics & Games 2026 aggregate, senza confronti per kit o città. Ogni scheda pesa allo stesso modo; le risposte mancanti sono escluse dai denominatori validi. Include tutte le domande, approfondimenti e parole Q2. Si rigenera con `python scripts/report_complessivo.py`; le fonti canoniche e i relativi conteggi sono registrati nel manifest del report.
 
 **Lucania is comics, Potenza, kit Roma:** [113 questionari trascritti](data/LIC2026/questionari.xlsx), [dati e note di revisione](data/LIC2026/README.md), [report con grafici](kits/roma/potenza/LIC2026/HEPscape_raccolta_grafici.pdf). La raccolta è separata da ERN2026; la colonna `evento` distingue i due eventi.
 
@@ -28,6 +28,23 @@ Il workbook unico contiene **325 questionari HEPscape! dell’evento ERNEST – 
 - [Grafici e word wall del lotto storico Roma](reports/ern2026/HEPscape_raccolta_grafici.pdf)
 - [PNG, SVG e tabelle del lotto storico Roma](reports/ern2026/grafici/)
 - [Dati verificati e riutilizzabili](data/ern2026/questionari_verificati.json)
+
+## Confronto kit su tutti gli eventi
+
+[PDF di confronto aggiornato](reports/confronto-kit/tutti-gli-eventi/HEPscape_confronto_kit.pdf): Roma 271, Perugia 46, Bari 98, Pisa 505. Tutti gli eventi di ogni kit sono aggregati, una scheda un peso; percentuali sui validi del kit. [Metodo e rigenerazione](reports/confronto-kit/tutti-gli-eventi/README.md). Risultati provvisori per le 40 celle dubbie di Lucca.
+
+## Lucca Comics & Games 2026 - kit Pisa
+
+Aggiunte **482 schede** da sette PDF, identificati tramite nome PDF e pagina della risposta. Totale integrato: **920 schede**, senza modificare le 438 precedenti.
+
+- [Workbook integrato](outputs/lucca-20261103/questionari_completi.xlsx), con dati codificati, originali e foglio delle risposte da verificare.
+- [Report complessivo](reports/complessivo/HEPscape_raccolta_grafici.pdf).
+- [Stessi grafici, solo Lucca](kits/pisa/lucca/LCG2026/HEPscape_raccolta_grafici.pdf).
+- [Trascrizione e metodo](data/LCG2026/README.md).
+
+Sono presenti **40 celle non interpretabili in 31 schede**. Nel workbook `DA VERIFICARE` resta distinto da `999` (risposta vuota). I grafici sono provvisori: escludono soltanto la risposta dubbia dalla relativa domanda, conservando le altre risposte della scheda. La tavola dei mancanti comprende entrambe le cause, dettagliate separatamente nel manifest. Nessuna risposta multipla viene arbitrariamente ricondotta a una sola categoria.
+
+Rigenerazione dei due report: `python scripts/integra_lucca.py` prepara dati e audit, poi `python scripts/integra_lucca.py --reports` genera le figure. Il workbook si costruisce con il builder Artifact Tool conservato in `scripts/build_questionari_integrati.mjs` (dipendenza `@oai/artifact-tool`). La tabella incollata è la fonte: non è stata confrontata con i PDF originali.
 
 ## Installazione
 

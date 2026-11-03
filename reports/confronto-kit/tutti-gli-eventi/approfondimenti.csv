@@ -1,0 +1,533 @@
+﻿analisi,domanda,sottogruppo,kit,risposta,conteggio,validi,percentuale
+05_eta_1,Q1,Meno di 11,Roma,codice 0,17,28,60.714285714285715
+05_eta_1,Q1,11–14,Roma,codice 0,18,31,58.064516129032256
+05_eta_1,Q1,15–18,Roma,codice 0,35,78,44.87179487179487
+05_eta_1,Q1,19–25,Roma,codice 0,8,20,40.0
+05_eta_1,Q1,26–40,Roma,codice 0,24,41,58.53658536585366
+05_eta_1,Q1,41–60,Roma,codice 0,43,63,68.25396825396825
+05_eta_1,Q1,Più di 60,Roma,codice 0,5,7,71.42857142857143
+05_eta_1,Q1,Preferisco non rispondere,Roma,codice 0,0,0,
+05_eta_1,Q1,Meno di 11,Perugia,codice 0,3,5,60.0
+05_eta_1,Q1,11–14,Perugia,codice 0,2,4,50.0
+05_eta_1,Q1,15–18,Perugia,codice 0,4,22,18.181818181818183
+05_eta_1,Q1,19–25,Perugia,codice 0,2,3,66.66666666666667
+05_eta_1,Q1,26–40,Perugia,codice 0,2,4,50.0
+05_eta_1,Q1,41–60,Perugia,codice 0,4,5,80.0
+05_eta_1,Q1,Più di 60,Perugia,codice 0,2,2,100.0
+05_eta_1,Q1,Preferisco non rispondere,Perugia,codice 0,1,1,100.0
+05_eta_1,Q1,Meno di 11,Bari,codice 0,12,24,50.0
+05_eta_1,Q1,11–14,Bari,codice 0,3,20,15.0
+05_eta_1,Q1,15–18,Bari,codice 0,17,49,34.69387755102041
+05_eta_1,Q1,19–25,Bari,codice 0,0,0,
+05_eta_1,Q1,26–40,Bari,codice 0,0,0,
+05_eta_1,Q1,41–60,Bari,codice 0,0,1,0.0
+05_eta_1,Q1,Più di 60,Bari,codice 0,0,0,
+05_eta_1,Q1,Preferisco non rispondere,Bari,codice 0,0,2,0.0
+05_eta_1,Q1,Meno di 11,Pisa,codice 0,94,195,48.205128205128204
+05_eta_1,Q1,11–14,Pisa,codice 0,24,91,26.373626373626372
+05_eta_1,Q1,15–18,Pisa,codice 0,7,31,22.580645161290324
+05_eta_1,Q1,19–25,Pisa,codice 0,14,17,82.3529411764706
+05_eta_1,Q1,26–40,Pisa,codice 0,16,33,48.484848484848484
+05_eta_1,Q1,41–60,Pisa,codice 0,60,111,54.054054054054056
+05_eta_1,Q1,Più di 60,Pisa,codice 0,4,4,100.0
+05_eta_1,Q1,Preferisco non rispondere,Pisa,codice 0,5,11,45.45454545454545
+05_eta_1,Q3,Meno di 11,Roma,codice 0,15,27,55.55555555555556
+05_eta_1,Q3,11–14,Roma,codice 0,18,30,60.0
+05_eta_1,Q3,15–18,Roma,codice 0,38,78,48.717948717948715
+05_eta_1,Q3,19–25,Roma,codice 0,10,20,50.0
+05_eta_1,Q3,26–40,Roma,codice 0,26,41,63.41463414634146
+05_eta_1,Q3,41–60,Roma,codice 0,43,64,67.1875
+05_eta_1,Q3,Più di 60,Roma,codice 0,2,7,28.571428571428573
+05_eta_1,Q3,Preferisco non rispondere,Roma,codice 0,0,0,
+05_eta_1,Q3,Meno di 11,Perugia,codice 0,3,5,60.0
+05_eta_1,Q3,11–14,Perugia,codice 0,2,4,50.0
+05_eta_1,Q3,15–18,Perugia,codice 0,6,22,27.272727272727273
+05_eta_1,Q3,19–25,Perugia,codice 0,1,3,33.333333333333336
+05_eta_1,Q3,26–40,Perugia,codice 0,1,4,25.0
+05_eta_1,Q3,41–60,Perugia,codice 0,4,5,80.0
+05_eta_1,Q3,Più di 60,Perugia,codice 0,1,2,50.0
+05_eta_1,Q3,Preferisco non rispondere,Perugia,codice 0,0,1,0.0
+05_eta_1,Q3,Meno di 11,Bari,codice 0,12,24,50.0
+05_eta_1,Q3,11–14,Bari,codice 0,6,20,30.0
+05_eta_1,Q3,15–18,Bari,codice 0,30,49,61.224489795918366
+05_eta_1,Q3,19–25,Bari,codice 0,0,0,
+05_eta_1,Q3,26–40,Bari,codice 0,0,0,
+05_eta_1,Q3,41–60,Bari,codice 0,0,1,0.0
+05_eta_1,Q3,Più di 60,Bari,codice 0,0,0,
+05_eta_1,Q3,Preferisco non rispondere,Bari,codice 0,0,2,0.0
+05_eta_1,Q3,Meno di 11,Pisa,codice 0,98,193,50.77720207253886
+05_eta_1,Q3,11–14,Pisa,codice 0,38,90,42.22222222222222
+05_eta_1,Q3,15–18,Pisa,codice 0,10,31,32.25806451612903
+05_eta_1,Q3,19–25,Pisa,codice 0,9,16,56.25
+05_eta_1,Q3,26–40,Pisa,codice 0,22,33,66.66666666666667
+05_eta_1,Q3,41–60,Pisa,codice 0,60,110,54.54545454545455
+05_eta_1,Q3,Più di 60,Pisa,codice 0,3,4,75.0
+05_eta_1,Q3,Preferisco non rispondere,Pisa,codice 0,3,9,33.333333333333336
+05_eta_2,Q4,Meno di 11,Roma,codice 0,21,26,80.76923076923077
+05_eta_2,Q4,11–14,Roma,codice 0,19,31,61.29032258064516
+05_eta_2,Q4,15–18,Roma,codice 0,43,78,55.12820512820513
+05_eta_2,Q4,19–25,Roma,codice 0,12,20,60.0
+05_eta_2,Q4,26–40,Roma,codice 0,32,41,78.04878048780488
+05_eta_2,Q4,41–60,Roma,codice 0,55,64,85.9375
+05_eta_2,Q4,Più di 60,Roma,codice 0,4,7,57.142857142857146
+05_eta_2,Q4,Preferisco non rispondere,Roma,codice 0,0,0,
+05_eta_2,Q4,Meno di 11,Perugia,codice 0,4,5,80.0
+05_eta_2,Q4,11–14,Perugia,codice 0,2,4,50.0
+05_eta_2,Q4,15–18,Perugia,codice 0,7,22,31.818181818181817
+05_eta_2,Q4,19–25,Perugia,codice 0,3,3,100.0
+05_eta_2,Q4,26–40,Perugia,codice 0,1,4,25.0
+05_eta_2,Q4,41–60,Perugia,codice 0,4,5,80.0
+05_eta_2,Q4,Più di 60,Perugia,codice 0,2,2,100.0
+05_eta_2,Q4,Preferisco non rispondere,Perugia,codice 0,0,1,0.0
+05_eta_2,Q4,Meno di 11,Bari,codice 0,14,24,58.333333333333336
+05_eta_2,Q4,11–14,Bari,codice 0,6,20,30.0
+05_eta_2,Q4,15–18,Bari,codice 0,27,49,55.10204081632653
+05_eta_2,Q4,19–25,Bari,codice 0,0,0,
+05_eta_2,Q4,26–40,Bari,codice 0,0,0,
+05_eta_2,Q4,41–60,Bari,codice 0,0,1,0.0
+05_eta_2,Q4,Più di 60,Bari,codice 0,0,0,
+05_eta_2,Q4,Preferisco non rispondere,Bari,codice 0,1,2,50.0
+05_eta_2,Q4,Meno di 11,Pisa,codice 0,113,193,58.54922279792746
+05_eta_2,Q4,11–14,Pisa,codice 0,46,90,51.111111111111114
+05_eta_2,Q4,15–18,Pisa,codice 0,19,31,61.29032258064516
+05_eta_2,Q4,19–25,Pisa,codice 0,14,17,82.3529411764706
+05_eta_2,Q4,26–40,Pisa,codice 0,28,33,84.84848484848484
+05_eta_2,Q4,41–60,Pisa,codice 0,81,108,75.0
+05_eta_2,Q4,Più di 60,Pisa,codice 0,4,4,100.0
+05_eta_2,Q4,Preferisco non rispondere,Pisa,codice 0,4,11,36.36363636363637
+05_eta_2,Q5,Meno di 11,Roma,codice 0,19,28,67.85714285714286
+05_eta_2,Q5,11–14,Roma,codice 0,19,31,61.29032258064516
+05_eta_2,Q5,15–18,Roma,codice 0,43,78,55.12820512820513
+05_eta_2,Q5,19–25,Roma,codice 0,13,20,65.0
+05_eta_2,Q5,26–40,Roma,codice 0,32,40,80.0
+05_eta_2,Q5,41–60,Roma,codice 0,53,64,82.8125
+05_eta_2,Q5,Più di 60,Roma,codice 0,5,7,71.42857142857143
+05_eta_2,Q5,Preferisco non rispondere,Roma,codice 0,0,0,
+05_eta_2,Q5,Meno di 11,Perugia,codice 0,4,5,80.0
+05_eta_2,Q5,11–14,Perugia,codice 0,3,4,75.0
+05_eta_2,Q5,15–18,Perugia,codice 0,12,22,54.54545454545455
+05_eta_2,Q5,19–25,Perugia,codice 0,3,3,100.0
+05_eta_2,Q5,26–40,Perugia,codice 0,3,4,75.0
+05_eta_2,Q5,41–60,Perugia,codice 0,4,5,80.0
+05_eta_2,Q5,Più di 60,Perugia,codice 0,1,2,50.0
+05_eta_2,Q5,Preferisco non rispondere,Perugia,codice 0,1,1,100.0
+05_eta_2,Q5,Meno di 11,Bari,codice 0,10,24,41.666666666666664
+05_eta_2,Q5,11–14,Bari,codice 0,10,20,50.0
+05_eta_2,Q5,15–18,Bari,codice 0,24,49,48.97959183673469
+05_eta_2,Q5,19–25,Bari,codice 0,0,0,
+05_eta_2,Q5,26–40,Bari,codice 0,0,0,
+05_eta_2,Q5,41–60,Bari,codice 0,0,1,0.0
+05_eta_2,Q5,Più di 60,Bari,codice 0,0,0,
+05_eta_2,Q5,Preferisco non rispondere,Bari,codice 0,1,2,50.0
+05_eta_2,Q5,Meno di 11,Pisa,codice 0,115,195,58.97435897435897
+05_eta_2,Q5,11–14,Pisa,codice 0,40,91,43.956043956043956
+05_eta_2,Q5,15–18,Pisa,codice 0,23,31,74.19354838709677
+05_eta_2,Q5,19–25,Pisa,codice 0,9,17,52.94117647058823
+05_eta_2,Q5,26–40,Pisa,codice 0,25,33,75.75757575757575
+05_eta_2,Q5,41–60,Pisa,codice 0,88,111,79.27927927927928
+05_eta_2,Q5,Più di 60,Pisa,codice 0,4,4,100.0
+05_eta_2,Q5,Preferisco non rispondere,Pisa,codice 0,5,10,50.0
+parole,Q2,forme accorpate,Roma,ACCATTIVANTE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,AFFASCINANTE,5,230,2.1739130434782608
+parole,Q2,forme accorpate,Roma,ALTERNATIVO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,APPASSIONANTE,3,230,1.3043478260869565
+parole,Q2,forme accorpate,Roma,AVVINCENTE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,BELLISSIMO/A,3,230,1.3043478260869565
+parole,Q2,forme accorpate,Roma,BELLO/BELLA,34,230,14.782608695652174
+parole,Q2,forme accorpate,Roma,BUFFO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,BUONO/A,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,CARINO/A,5,230,2.1739130434782608
+parole,Q2,forme accorpate,Roma,COINVOLGENTE,32,230,13.91304347826087
+parole,Q2,forme accorpate,Roma,COINVOLGIMENTO,0,230,0.0
+parole,Q2,forme accorpate,Roma,COLLABORAZIONE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,COMPLESSO/A,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,CONCENTRAZIONE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,CORTO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,CREATIVO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,CULTURA,0,230,0.0
+parole,Q2,forme accorpate,Roma,CURIOSITÀ,3,230,1.3043478260869565
+parole,Q2,forme accorpate,Roma,CURIOSO/A,7,230,3.0434782608695654
+parole,Q2,forme accorpate,Roma,DELUSIONE,0,230,0.0
+parole,Q2,forme accorpate,Roma,DIDATTICO/A,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,DIFFICILE,0,230,0.0
+parole,Q2,forme accorpate,Roma,DINAMICO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,DIVERSO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,DIVERTENTE,61,230,26.52173913043478
+parole,Q2,forme accorpate,Roma,DIVERTITO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,DIVULGAZIONE,0,230,0.0
+parole,Q2,forme accorpate,Roma,EDUCATIVO/A,12,230,5.217391304347826
+parole,Q2,forme accorpate,Roma,EMOZIONANTE,4,230,1.7391304347826086
+parole,Q2,forme accorpate,Roma,ENTUSIASMANTE,5,230,2.1739130434782608
+parole,Q2,forme accorpate,Roma,FACILE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,FANTASTICO/A,6,230,2.608695652173913
+parole,Q2,forme accorpate,Roma,FELICITÀ,0,230,0.0
+parole,Q2,forme accorpate,Roma,FICO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,FORMATIVO/A,7,230,3.0434782608695654
+parole,Q2,forme accorpate,Roma,GANZO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,GIOCOSO/A,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,IMMERSIVO/A,6,230,2.608695652173913
+parole,Q2,forme accorpate,Roma,IMPARARE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,INCLUSIVO/A,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,INDIMENTICABILE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,INFANTILE,0,230,0.0
+parole,Q2,forme accorpate,Roma,INFORMATIVO/A,7,230,3.0434782608695654
+parole,Q2,forme accorpate,Roma,INNOVATIVO/A,4,230,1.7391304347826086
+parole,Q2,forme accorpate,Roma,INTELLIGENTE,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,INTERATTIVO/A,5,230,2.1739130434782608
+parole,Q2,forme accorpate,Roma,INTERESSANTE,98,230,42.608695652173914
+parole,Q2,forme accorpate,Roma,INTRIGANTE,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,ISTRUTTIVO/A,21,230,9.130434782608695
+parole,Q2,forme accorpate,Roma,NOIOSO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,NOVITÀ,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,NUOVO/A,3,230,1.3043478260869565
+parole,Q2,forme accorpate,Roma,ORGANIZZATO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,ORIGINALE,6,230,2.608695652173913
+parole,Q2,forme accorpate,Roma,OTTIMO/A,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,PARTICOLARE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Roma,PIACEVOLE,3,230,1.3043478260869565
+parole,Q2,forme accorpate,Roma,PIACIUTO/A,0,230,0.0
+parole,Q2,forme accorpate,Roma,PUZZLE,0,230,0.0
+parole,Q2,forme accorpate,Roma,SCIENTIFICO/A,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,SENSAZIONALE,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,SIMPATICO/A,13,230,5.6521739130434785
+parole,Q2,forme accorpate,Roma,STIMOLANTE,14,230,6.086956521739131
+parole,Q2,forme accorpate,Roma,STUPENDO/A,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,TOP,2,230,0.8695652173913043
+parole,Q2,forme accorpate,Roma,UNICO/A,3,230,1.3043478260869565
+parole,Q2,forme accorpate,Roma,UTILE,1,230,0.43478260869565216
+parole,Q2,forme accorpate,Perugia,ACCATTIVANTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,AFFASCINANTE,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,ALTERNATIVO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,APPASSIONANTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,AVVINCENTE,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,BELLISSIMO/A,3,44,6.818181818181818
+parole,Q2,forme accorpate,Perugia,BELLO/BELLA,5,44,11.363636363636363
+parole,Q2,forme accorpate,Perugia,BUFFO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,BUONO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,CARINO/A,6,44,13.636363636363637
+parole,Q2,forme accorpate,Perugia,COINVOLGENTE,4,44,9.090909090909092
+parole,Q2,forme accorpate,Perugia,COINVOLGIMENTO,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,COLLABORAZIONE,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,COMPLESSO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,CONCENTRAZIONE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,CORTO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,CREATIVO/A,2,44,4.545454545454546
+parole,Q2,forme accorpate,Perugia,CULTURA,0,44,0.0
+parole,Q2,forme accorpate,Perugia,CURIOSITÀ,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,CURIOSO/A,4,44,9.090909090909092
+parole,Q2,forme accorpate,Perugia,DELUSIONE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,DIDATTICO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,DIFFICILE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,DINAMICO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,DIVERSO/A,3,44,6.818181818181818
+parole,Q2,forme accorpate,Perugia,DIVERTENTE,20,44,45.45454545454545
+parole,Q2,forme accorpate,Perugia,DIVERTITO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,DIVULGAZIONE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,EDUCATIVO/A,3,44,6.818181818181818
+parole,Q2,forme accorpate,Perugia,EMOZIONANTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,ENTUSIASMANTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,FACILE,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,FANTASTICO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,FELICITÀ,0,44,0.0
+parole,Q2,forme accorpate,Perugia,FICO/A,2,44,4.545454545454546
+parole,Q2,forme accorpate,Perugia,FORMATIVO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,GANZO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,GIOCOSO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,IMMERSIVO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,IMPARARE,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,INCLUSIVO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,INDIMENTICABILE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,INFANTILE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,INFORMATIVO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,INNOVATIVO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,INTELLIGENTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,INTERATTIVO/A,2,44,4.545454545454546
+parole,Q2,forme accorpate,Perugia,INTERESSANTE,14,44,31.818181818181817
+parole,Q2,forme accorpate,Perugia,INTRIGANTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,ISTRUTTIVO/A,4,44,9.090909090909092
+parole,Q2,forme accorpate,Perugia,NOIOSO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,NOVITÀ,0,44,0.0
+parole,Q2,forme accorpate,Perugia,NUOVO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,ORGANIZZATO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,ORIGINALE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,OTTIMO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,PARTICOLARE,2,44,4.545454545454546
+parole,Q2,forme accorpate,Perugia,PIACEVOLE,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,PIACIUTO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,PUZZLE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,SCIENTIFICO/A,0,44,0.0
+parole,Q2,forme accorpate,Perugia,SENSAZIONALE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,SIMPATICO/A,2,44,4.545454545454546
+parole,Q2,forme accorpate,Perugia,STIMOLANTE,0,44,0.0
+parole,Q2,forme accorpate,Perugia,STUPENDO/A,1,44,2.272727272727273
+parole,Q2,forme accorpate,Perugia,TOP,0,44,0.0
+parole,Q2,forme accorpate,Perugia,UNICO/A,2,44,4.545454545454546
+parole,Q2,forme accorpate,Perugia,UTILE,0,44,0.0
+parole,Q2,forme accorpate,Bari,ACCATTIVANTE,0,66,0.0
+parole,Q2,forme accorpate,Bari,AFFASCINANTE,0,66,0.0
+parole,Q2,forme accorpate,Bari,ALTERNATIVO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,APPASSIONANTE,0,66,0.0
+parole,Q2,forme accorpate,Bari,AVVINCENTE,0,66,0.0
+parole,Q2,forme accorpate,Bari,BELLISSIMO/A,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,BELLO/BELLA,18,66,27.272727272727273
+parole,Q2,forme accorpate,Bari,BUFFO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,BUONO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,CARINO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,COINVOLGENTE,5,66,7.575757575757576
+parole,Q2,forme accorpate,Bari,COINVOLGIMENTO,0,66,0.0
+parole,Q2,forme accorpate,Bari,COLLABORAZIONE,0,66,0.0
+parole,Q2,forme accorpate,Bari,COMPLESSO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,CONCENTRAZIONE,0,66,0.0
+parole,Q2,forme accorpate,Bari,CORTO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,CREATIVO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,CULTURA,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,CURIOSITÀ,5,66,7.575757575757576
+parole,Q2,forme accorpate,Bari,CURIOSO/A,3,66,4.545454545454546
+parole,Q2,forme accorpate,Bari,DELUSIONE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,DIDATTICO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,DIFFICILE,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,DINAMICO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,DIVERSO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,DIVERTENTE,15,66,22.727272727272727
+parole,Q2,forme accorpate,Bari,DIVERTITO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,DIVULGAZIONE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,EDUCATIVO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,EMOZIONANTE,0,66,0.0
+parole,Q2,forme accorpate,Bari,ENTUSIASMANTE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,FACILE,0,66,0.0
+parole,Q2,forme accorpate,Bari,FANTASTICO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,FELICITÀ,3,66,4.545454545454546
+parole,Q2,forme accorpate,Bari,FICO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,FORMATIVO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,GANZO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,GIOCOSO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,IMMERSIVO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,IMPARARE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,INCLUSIVO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,INDIMENTICABILE,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,INFANTILE,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,INFORMATIVO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,INNOVATIVO/A,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,INTELLIGENTE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,INTERATTIVO/A,4,66,6.0606060606060606
+parole,Q2,forme accorpate,Bari,INTERESSANTE,22,66,33.333333333333336
+parole,Q2,forme accorpate,Bari,INTRIGANTE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,ISTRUTTIVO/A,3,66,4.545454545454546
+parole,Q2,forme accorpate,Bari,NOIOSO/A,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,NOVITÀ,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,NUOVO/A,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,ORGANIZZATO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,ORIGINALE,0,66,0.0
+parole,Q2,forme accorpate,Bari,OTTIMO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,PARTICOLARE,0,66,0.0
+parole,Q2,forme accorpate,Bari,PIACEVOLE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,PIACIUTO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,PUZZLE,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,SCIENTIFICO/A,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,SENSAZIONALE,0,66,0.0
+parole,Q2,forme accorpate,Bari,SIMPATICO/A,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,STIMOLANTE,1,66,1.5151515151515151
+parole,Q2,forme accorpate,Bari,STUPENDO/A,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,TOP,2,66,3.0303030303030303
+parole,Q2,forme accorpate,Bari,UNICO/A,0,66,0.0
+parole,Q2,forme accorpate,Bari,UTILE,0,66,0.0
+parole,Q2,forme accorpate,Pisa,ACCATTIVANTE,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,AFFASCINANTE,5,406,1.2315270935960592
+parole,Q2,forme accorpate,Pisa,ALTERNATIVO/A,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,APPASSIONANTE,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,AVVINCENTE,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,BELLISSIMO/A,15,406,3.6945812807881775
+parole,Q2,forme accorpate,Pisa,BELLO/BELLA,86,406,21.182266009852217
+parole,Q2,forme accorpate,Pisa,BUFFO/A,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,BUONO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,CARINO/A,11,406,2.70935960591133
+parole,Q2,forme accorpate,Pisa,COINVOLGENTE,20,406,4.926108374384237
+parole,Q2,forme accorpate,Pisa,COINVOLGIMENTO,0,406,0.0
+parole,Q2,forme accorpate,Pisa,COLLABORAZIONE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,COMPLESSO/A,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,CONCENTRAZIONE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,CORTO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,CREATIVO/A,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,CULTURA,0,406,0.0
+parole,Q2,forme accorpate,Pisa,CURIOSITÀ,6,406,1.477832512315271
+parole,Q2,forme accorpate,Pisa,CURIOSO/A,11,406,2.70935960591133
+parole,Q2,forme accorpate,Pisa,DELUSIONE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,DIDATTICO/A,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,DIFFICILE,6,406,1.477832512315271
+parole,Q2,forme accorpate,Pisa,DINAMICO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,DIVERSO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,DIVERTENTE,95,406,23.399014778325125
+parole,Q2,forme accorpate,Pisa,DIVERTITO/A,3,406,0.7389162561576355
+parole,Q2,forme accorpate,Pisa,DIVULGAZIONE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,EDUCATIVO/A,8,406,1.9704433497536946
+parole,Q2,forme accorpate,Pisa,EMOZIONANTE,9,406,2.2167487684729066
+parole,Q2,forme accorpate,Pisa,ENTUSIASMANTE,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,FACILE,3,406,0.7389162561576355
+parole,Q2,forme accorpate,Pisa,FANTASTICO/A,5,406,1.2315270935960592
+parole,Q2,forme accorpate,Pisa,FELICITÀ,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,FICO/A,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,FORMATIVO/A,4,406,0.9852216748768473
+parole,Q2,forme accorpate,Pisa,GANZO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,GIOCOSO/A,3,406,0.7389162561576355
+parole,Q2,forme accorpate,Pisa,IMMERSIVO/A,4,406,0.9852216748768473
+parole,Q2,forme accorpate,Pisa,IMPARARE,5,406,1.2315270935960592
+parole,Q2,forme accorpate,Pisa,INCLUSIVO/A,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,INDIMENTICABILE,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,INFANTILE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,INFORMATIVO/A,15,406,3.6945812807881775
+parole,Q2,forme accorpate,Pisa,INNOVATIVO/A,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,INTELLIGENTE,3,406,0.7389162561576355
+parole,Q2,forme accorpate,Pisa,INTERATTIVO/A,12,406,2.955665024630542
+parole,Q2,forme accorpate,Pisa,INTERESSANTE,160,406,39.40886699507389
+parole,Q2,forme accorpate,Pisa,INTRIGANTE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,ISTRUTTIVO/A,29,406,7.142857142857143
+parole,Q2,forme accorpate,Pisa,NOIOSO/A,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,NOVITÀ,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,NUOVO/A,5,406,1.2315270935960592
+parole,Q2,forme accorpate,Pisa,ORGANIZZATO/A,3,406,0.7389162561576355
+parole,Q2,forme accorpate,Pisa,ORIGINALE,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,OTTIMO/A,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,PARTICOLARE,2,406,0.49261083743842365
+parole,Q2,forme accorpate,Pisa,PIACEVOLE,4,406,0.9852216748768473
+parole,Q2,forme accorpate,Pisa,PIACIUTO/A,13,406,3.2019704433497536
+parole,Q2,forme accorpate,Pisa,PUZZLE,0,406,0.0
+parole,Q2,forme accorpate,Pisa,SCIENTIFICO/A,16,406,3.9408866995073892
+parole,Q2,forme accorpate,Pisa,SENSAZIONALE,1,406,0.24630541871921183
+parole,Q2,forme accorpate,Pisa,SIMPATICO/A,7,406,1.7241379310344827
+parole,Q2,forme accorpate,Pisa,STIMOLANTE,12,406,2.955665024630542
+parole,Q2,forme accorpate,Pisa,STUPENDO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,TOP,0,406,0.0
+parole,Q2,forme accorpate,Pisa,UNICO/A,0,406,0.0
+parole,Q2,forme accorpate,Pisa,UTILE,0,406,0.0
+aumenti,Q4+Q5,coppie valide,Roma,Più curiosità e più interesse,157,267,58.80149812734082
+aumenti,Q4+Q5,coppie valide,Roma,Solo più curiosità,28,267,10.486891385767791
+aumenti,Q4+Q5,coppie valide,Roma,Solo più interesse,25,267,9.363295880149813
+aumenti,Q4+Q5,coppie valide,Roma,Nessuno dei due aumenti,57,267,21.348314606741575
+aumenti,Q4+Q5,coppie valide,Perugia,Più curiosità e più interesse,20,46,43.47826086956522
+aumenti,Q4+Q5,coppie valide,Perugia,Solo più curiosità,3,46,6.521739130434782
+aumenti,Q4+Q5,coppie valide,Perugia,Solo più interesse,11,46,23.91304347826087
+aumenti,Q4+Q5,coppie valide,Perugia,Nessuno dei due aumenti,12,46,26.08695652173913
+aumenti,Q4+Q5,coppie valide,Bari,Più curiosità e più interesse,35,97,36.08247422680412
+aumenti,Q4+Q5,coppie valide,Bari,Solo più curiosità,13,97,13.402061855670103
+aumenti,Q4+Q5,coppie valide,Bari,Solo più interesse,10,97,10.309278350515465
+aumenti,Q4+Q5,coppie valide,Bari,Nessuno dei due aumenti,39,97,40.20618556701031
+aumenti,Q4+Q5,coppie valide,Pisa,Più curiosità e più interesse,244,487,50.10266940451746
+aumenti,Q4+Q5,coppie valide,Pisa,Solo più curiosità,65,487,13.347022587268993
+aumenti,Q4+Q5,coppie valide,Pisa,Solo più interesse,60,487,12.320328542094456
+aumenti,Q4+Q5,coppie valide,Pisa,Nessuno dei due aumenti,118,487,24.229979466119097
+facilita_gradimento,Q1,"Sì, molto",Roma,Mi è piaciuta tantissimo,117,195,60.0
+facilita_gradimento,Q1,"Sì, molto",Roma,Mi è piaciuta,76,195,38.97435897435897
+facilita_gradimento,Q1,"Sì, molto",Roma,Non mi è piaciuta molto,2,195,1.0256410256410255
+facilita_gradimento,Q1,In parte,Roma,Mi è piaciuta tantissimo,33,68,48.529411764705884
+facilita_gradimento,Q1,In parte,Roma,Mi è piaciuta,34,68,50.0
+facilita_gradimento,Q1,In parte,Roma,Non mi è piaciuta molto,1,68,1.4705882352941178
+facilita_gradimento,Q1,No,Roma,Mi è piaciuta tantissimo,0,4,0.0
+facilita_gradimento,Q1,No,Roma,Mi è piaciuta,3,4,75.0
+facilita_gradimento,Q1,No,Roma,Non mi è piaciuta molto,1,4,25.0
+facilita_gradimento,Q1,"Sì, molto",Perugia,Mi è piaciuta tantissimo,16,33,48.484848484848484
+facilita_gradimento,Q1,"Sì, molto",Perugia,Mi è piaciuta,17,33,51.515151515151516
+facilita_gradimento,Q1,"Sì, molto",Perugia,Non mi è piaciuta molto,0,33,0.0
+facilita_gradimento,Q1,In parte,Perugia,Mi è piaciuta tantissimo,4,12,33.333333333333336
+facilita_gradimento,Q1,In parte,Perugia,Mi è piaciuta,8,12,66.66666666666667
+facilita_gradimento,Q1,In parte,Perugia,Non mi è piaciuta molto,0,12,0.0
+facilita_gradimento,Q1,No,Perugia,Mi è piaciuta tantissimo,0,1,0.0
+facilita_gradimento,Q1,No,Perugia,Mi è piaciuta,1,1,100.0
+facilita_gradimento,Q1,No,Perugia,Non mi è piaciuta molto,0,1,0.0
+facilita_gradimento,Q1,"Sì, molto",Bari,Mi è piaciuta tantissimo,30,83,36.144578313253014
+facilita_gradimento,Q1,"Sì, molto",Bari,Mi è piaciuta,41,83,49.397590361445786
+facilita_gradimento,Q1,"Sì, molto",Bari,Non mi è piaciuta molto,12,83,14.457831325301205
+facilita_gradimento,Q1,In parte,Bari,Mi è piaciuta tantissimo,2,12,16.666666666666668
+facilita_gradimento,Q1,In parte,Bari,Mi è piaciuta,9,12,75.0
+facilita_gradimento,Q1,In parte,Bari,Non mi è piaciuta molto,1,12,8.333333333333334
+facilita_gradimento,Q1,No,Bari,Mi è piaciuta tantissimo,0,3,0.0
+facilita_gradimento,Q1,No,Bari,Mi è piaciuta,2,3,66.66666666666667
+facilita_gradimento,Q1,No,Bari,Non mi è piaciuta molto,1,3,33.333333333333336
+facilita_gradimento,Q1,"Sì, molto",Pisa,Mi è piaciuta tantissimo,169,323,52.3219814241486
+facilita_gradimento,Q1,"Sì, molto",Pisa,Mi è piaciuta,147,323,45.5108359133127
+facilita_gradimento,Q1,"Sì, molto",Pisa,Non mi è piaciuta molto,7,323,2.1671826625387
+facilita_gradimento,Q1,In parte,Pisa,Mi è piaciuta tantissimo,49,148,33.108108108108105
+facilita_gradimento,Q1,In parte,Pisa,Mi è piaciuta,93,148,62.83783783783784
+facilita_gradimento,Q1,In parte,Pisa,Non mi è piaciuta molto,6,148,4.054054054054054
+facilita_gradimento,Q1,No,Pisa,Mi è piaciuta tantissimo,4,17,23.529411764705884
+facilita_gradimento,Q1,No,Pisa,Mi è piaciuta,7,17,41.1764705882353
+facilita_gradimento,Q1,No,Pisa,Non mi è piaciuta molto,6,17,35.294117647058826
+10_occasioni,Q1,Spesso,Roma,codice 0,12,15,80.0
+10_occasioni,Q1,A volte,Roma,codice 0,34,59,57.6271186440678
+10_occasioni,Q1,Mai,Roma,codice 0,104,195,53.333333333333336
+10_occasioni,Q1,Spesso,Perugia,codice 0,4,4,100.0
+10_occasioni,Q1,A volte,Perugia,codice 0,4,11,36.36363636363637
+10_occasioni,Q1,Mai,Perugia,codice 0,11,29,37.93103448275862
+10_occasioni,Q1,Spesso,Bari,codice 0,10,14,71.42857142857143
+10_occasioni,Q1,A volte,Bari,codice 0,5,24,20.833333333333332
+10_occasioni,Q1,Mai,Bari,codice 0,16,58,27.586206896551722
+10_occasioni,Q1,Spesso,Pisa,codice 0,11,20,55.0
+10_occasioni,Q1,A volte,Pisa,codice 0,72,156,46.15384615384615
+10_occasioni,Q1,Mai,Pisa,codice 0,138,314,43.94904458598726
+10_occasioni,Q3,Spesso,Roma,codice 0,10,14,71.42857142857143
+10_occasioni,Q3,A volte,Roma,codice 0,31,59,52.54237288135593
+10_occasioni,Q3,Mai,Roma,codice 0,111,194,57.21649484536083
+10_occasioni,Q3,Spesso,Perugia,codice 0,4,4,100.0
+10_occasioni,Q3,A volte,Perugia,codice 0,5,11,45.45454545454545
+10_occasioni,Q3,Mai,Perugia,codice 0,8,29,27.586206896551722
+10_occasioni,Q3,Spesso,Bari,codice 0,11,14,78.57142857142857
+10_occasioni,Q3,A volte,Bari,codice 0,8,24,33.333333333333336
+10_occasioni,Q3,Mai,Bari,codice 0,28,58,48.275862068965516
+10_occasioni,Q3,Spesso,Pisa,codice 0,13,20,65.0
+10_occasioni,Q3,A volte,Pisa,codice 0,67,154,43.506493506493506
+10_occasioni,Q3,Mai,Pisa,codice 0,160,309,51.77993527508091
+10_occasioni,Q4,Spesso,Roma,codice 0,10,14,71.42857142857143
+10_occasioni,Q4,A volte,Roma,codice 0,42,59,71.1864406779661
+10_occasioni,Q4,Mai,Roma,codice 0,134,195,68.71794871794872
+10_occasioni,Q4,Spesso,Perugia,codice 0,3,4,75.0
+10_occasioni,Q4,A volte,Perugia,codice 0,5,11,45.45454545454545
+10_occasioni,Q4,Mai,Perugia,codice 0,14,29,48.275862068965516
+10_occasioni,Q4,Spesso,Bari,codice 0,12,14,85.71428571428571
+10_occasioni,Q4,A volte,Bari,codice 0,9,24,37.5
+10_occasioni,Q4,Mai,Bari,codice 0,26,58,44.827586206896555
+10_occasioni,Q4,Spesso,Pisa,codice 0,14,20,70.0
+10_occasioni,Q4,A volte,Pisa,codice 0,93,156,59.61538461538461
+10_occasioni,Q4,Mai,Pisa,codice 0,201,308,65.25974025974025
+10_occasioni,Q5,Spesso,Roma,codice 0,12,15,80.0
+10_occasioni,Q5,A volte,Roma,codice 0,41,59,69.49152542372882
+10_occasioni,Q5,Mai,Roma,codice 0,131,195,67.17948717948718
+10_occasioni,Q5,Spesso,Perugia,codice 0,3,4,75.0
+10_occasioni,Q5,A volte,Perugia,codice 0,6,11,54.54545454545455
+10_occasioni,Q5,Mai,Perugia,codice 0,20,29,68.96551724137932
+10_occasioni,Q5,Spesso,Bari,codice 0,11,14,78.57142857142857
+10_occasioni,Q5,A volte,Bari,codice 0,8,23,34.78260869565217
+10_occasioni,Q5,Mai,Bari,codice 0,25,58,43.10344827586207
+10_occasioni,Q5,Spesso,Pisa,codice 0,15,19,78.94736842105263
+10_occasioni,Q5,A volte,Pisa,codice 0,99,158,62.65822784810127
+10_occasioni,Q5,Mai,Pisa,codice 0,193,312,61.85897435897436
+11_familiarita,Q1,No,Roma,codice 0,93,168,55.357142857142854
+11_familiarita,Q1,Sì,Roma,codice 0,57,101,56.43564356435643
+11_familiarita,Q1,No,Perugia,codice 0,8,17,47.05882352941177
+11_familiarita,Q1,Sì,Perugia,codice 0,12,27,44.44444444444444
+11_familiarita,Q1,No,Bari,codice 0,28,74,37.83783783783784
+11_familiarita,Q1,Sì,Bari,codice 0,4,15,26.666666666666668
+11_familiarita,Q1,No,Pisa,codice 0,162,342,47.36842105263158
+11_familiarita,Q1,Sì,Pisa,codice 0,52,128,40.625
+11_familiarita,Q3,No,Roma,codice 0,88,166,53.01204819277108
+11_familiarita,Q3,Sì,Roma,codice 0,64,101,63.366336633663366
+11_familiarita,Q3,No,Perugia,codice 0,4,17,23.529411764705884
+11_familiarita,Q3,Sì,Perugia,codice 0,14,27,51.851851851851855
+11_familiarita,Q3,No,Bari,codice 0,41,74,55.4054054054054
+11_familiarita,Q3,Sì,Bari,codice 0,5,15,33.333333333333336
+11_familiarita,Q3,No,Pisa,codice 0,177,337,52.52225519287834
+11_familiarita,Q3,Sì,Pisa,codice 0,54,126,42.857142857142854
+11_familiarita,Q4,No,Roma,codice 0,115,168,68.45238095238095
+11_familiarita,Q4,Sì,Roma,codice 0,71,100,71.0
+11_familiarita,Q4,No,Perugia,codice 0,10,17,58.8235294117647
+11_familiarita,Q4,Sì,Perugia,codice 0,13,27,48.148148148148145
+11_familiarita,Q4,No,Bari,codice 0,38,74,51.351351351351354
+11_familiarita,Q4,Sì,Bari,codice 0,8,15,53.333333333333336
+11_familiarita,Q4,No,Pisa,codice 0,224,338,66.27218934911242
+11_familiarita,Q4,Sì,Pisa,codice 0,73,127,57.48031496062992
+11_familiarita,Q5,No,Roma,codice 0,117,169,69.23076923076923
+11_familiarita,Q5,Sì,Roma,codice 0,67,100,67.0
+11_familiarita,Q5,No,Perugia,codice 0,11,17,64.70588235294117
+11_familiarita,Q5,Sì,Perugia,codice 0,18,27,66.66666666666667
+11_familiarita,Q5,No,Bari,codice 0,36,74,48.648648648648646
+11_familiarita,Q5,Sì,Bari,codice 0,7,15,46.666666666666664
+11_familiarita,Q5,No,Pisa,codice 0,223,341,65.39589442815249
+11_familiarita,Q5,Sì,Pisa,codice 0,74,129,57.36434108527132

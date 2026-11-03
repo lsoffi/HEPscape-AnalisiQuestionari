@@ -21,6 +21,8 @@ def generate(
     compare_kits=False,
     compare_cities=True,
     source_description=None,
+    data_rows=None,
+    exclusion_note=None,
 ):
     base = Path(output)
     out = base / "grafici"
@@ -28,7 +30,7 @@ def generate(
 
     from .routing import select_rows
 
-    rows = select_rows(read_workbook(workbook), kit, city)
+    rows = select_rows(read_workbook(workbook) if data_rows is None else data_rows, kit, city)
     out.mkdir(parents=True, exist_ok=True)
     N = len(rows)
     labels = {
@@ -100,6 +102,8 @@ def generate(
         subtitle,
         foot="Percentuali sulle risposte valide; 999 escluso. Analisi descrittiva, non causale.",
     ):
+        if exclusion_note:
+            foot = "Risposte vuote o non interpretabili escluse per domanda. Analisi provvisoria."
         fig.suptitle(title, x=0.06, ha="left", fontsize=20, fontweight="bold", y=0.975)
         fig.text(0.06, 0.915, subtitle, fontsize=11, color="#56697B")
         fig.text(
@@ -517,6 +521,9 @@ def generate(
 
     kit_label = kit or "Tutti i kit"
     location_label = city or "Tutte le location"
+    if exclusion_note:
+        method = exclusion_note + "\n\n" + method
+        (out / "metodo.txt").write_text(method, encoding="utf-8")
     method_pages = [[]]
     y = 675
     for paragraph in (
