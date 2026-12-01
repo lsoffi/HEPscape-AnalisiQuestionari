@@ -1,348 +1,419 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1800" viewBox="0 0 2600 1800"><rect width="100%" height="100%" fill="white"/>
-<text x="85" y="97" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#18304F">HEPscape! · LE PAROLE DI ROMA E PERUGIA E BARI E PISA</text>
-<text x="85" y="167" font-family="DejaVu Sans" font-size="29" font-weight="normal" fill="#18304F">68 parole diverse · 746 risposte Q2 non vuote · Tutti gli eventi</text>
-<text x="85.0" y="242" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#234A8C">● Roma: 230 risposte</text>
-<text x="692.5" y="242" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#39754B">● Perugia: 44 risposte</text>
-<text x="1300.0" y="242" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#7BBA48">● Bari: 66 risposte</text>
-<text x="1907.5" y="242" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#5F8FC4">● Pisa: 406 risposte</text>
-<defs><clipPath id="kit0_0"><rect x="144" y="826" width="771" height="207"/></clipPath></defs>
-<text x="144" y="1029" font-family="DejaVu Sans" font-size="274" font-weight="bold" fill="#234A8C" clip-path="url(#kit0_0)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 160; totale: 294</title>INTERESSANTE</text>
-<defs><clipPath id="kit0_1"><rect x="915" y="826" width="110" height="207"/></clipPath></defs>
-<text x="144" y="1029" font-family="DejaVu Sans" font-size="274" font-weight="bold" fill="#39754B" clip-path="url(#kit0_1)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 160; totale: 294</title>INTERESSANTE</text>
-<defs><clipPath id="kit0_2"><rect x="1025" y="826" width="173" height="207"/></clipPath></defs>
-<text x="144" y="1029" font-family="DejaVu Sans" font-size="274" font-weight="bold" fill="#7BBA48" clip-path="url(#kit0_2)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 160; totale: 294</title>INTERESSANTE</text>
-<defs><clipPath id="kit0_3"><rect x="1198" y="826" width="1258" height="207"/></clipPath></defs>
-<text x="144" y="1029" font-family="DejaVu Sans" font-size="274" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit0_3)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 160; totale: 294</title>INTERESSANTE</text>
-<defs><clipPath id="kit1_0"><rect x="519" y="647" width="494" height="161"/></clipPath></defs>
-<text x="519" y="808" font-family="DejaVu Sans" font-size="221" font-weight="bold" fill="#234A8C" clip-path="url(#kit1_0)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 95; totale: 191</title>DIVERTENTE</text>
-<defs><clipPath id="kit1_1"><rect x="1013" y="647" width="162" height="161"/></clipPath></defs>
-<text x="519" y="808" font-family="DejaVu Sans" font-size="221" font-weight="bold" fill="#39754B" clip-path="url(#kit1_1)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 95; totale: 191</title>DIVERTENTE</text>
-<defs><clipPath id="kit1_2"><rect x="1175" y="647" width="121" height="161"/></clipPath></defs>
-<text x="519" y="808" font-family="DejaVu Sans" font-size="221" font-weight="bold" fill="#7BBA48" clip-path="url(#kit1_2)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 95; totale: 191</title>DIVERTENTE</text>
-<defs><clipPath id="kit1_3"><rect x="1296" y="647" width="769" height="161"/></clipPath></defs>
-<text x="519" y="808" font-family="DejaVu Sans" font-size="221" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit1_3)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 95; totale: 191</title>DIVERTENTE</text>
-<defs><clipPath id="kit2_0"><rect x="590" y="1051" width="338" height="160"/></clipPath></defs>
-<text x="590" y="1193" font-family="DejaVu Sans" font-size="191" font-weight="bold" fill="#234A8C" clip-path="url(#kit2_0)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 86; totale: 143</title>BELLO/BELLA</text>
-<defs><clipPath id="kit2_1"><rect x="928" y="1051" width="49" height="160"/></clipPath></defs>
-<text x="590" y="1193" font-family="DejaVu Sans" font-size="191" font-weight="bold" fill="#39754B" clip-path="url(#kit2_1)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 86; totale: 143</title>BELLO/BELLA</text>
-<defs><clipPath id="kit2_2"><rect x="977" y="1051" width="179" height="160"/></clipPath></defs>
-<text x="590" y="1193" font-family="DejaVu Sans" font-size="191" font-weight="bold" fill="#7BBA48" clip-path="url(#kit2_2)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 86; totale: 143</title>BELLO/BELLA</text>
-<defs><clipPath id="kit2_3"><rect x="1156" y="1051" width="854" height="160"/></clipPath></defs>
-<text x="590" y="1193" font-family="DejaVu Sans" font-size="191" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit2_3)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 86; totale: 143</title>BELLO/BELLA</text>
-<defs><clipPath id="kit3_0"><rect x="741" y="1230" width="575" height="95"/></clipPath></defs>
-<text x="741" y="1323" font-family="DejaVu Sans" font-size="125" font-weight="bold" fill="#234A8C" clip-path="url(#kit3_0)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 20; totale: 61</title>COINVOLGENTE</text>
-<defs><clipPath id="kit3_1"><rect x="1316" y="1230" width="72" height="95"/></clipPath></defs>
-<text x="741" y="1323" font-family="DejaVu Sans" font-size="125" font-weight="bold" fill="#39754B" clip-path="url(#kit3_1)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 20; totale: 61</title>COINVOLGENTE</text>
-<defs><clipPath id="kit3_2"><rect x="1388" y="1230" width="90" height="95"/></clipPath></defs>
-<text x="741" y="1323" font-family="DejaVu Sans" font-size="125" font-weight="bold" fill="#7BBA48" clip-path="url(#kit3_2)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 20; totale: 61</title>COINVOLGENTE</text>
-<defs><clipPath id="kit3_3"><rect x="1478" y="1230" width="359" height="95"/></clipPath></defs>
-<text x="741" y="1323" font-family="DejaVu Sans" font-size="125" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit3_3)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 20; totale: 61</title>COINVOLGENTE</text>
-<defs><clipPath id="kit4_0"><rect x="900" y="528" width="351" height="101"/></clipPath></defs>
-<text x="900" y="618" font-family="DejaVu Sans" font-size="121" font-weight="bold" fill="#234A8C" clip-path="url(#kit4_0)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 29; totale: 57</title>ISTRUTTIVO/A</text>
-<defs><clipPath id="kit4_1"><rect x="1251" y="528" width="67" height="101"/></clipPath></defs>
-<text x="900" y="618" font-family="DejaVu Sans" font-size="121" font-weight="bold" fill="#39754B" clip-path="url(#kit4_1)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 29; totale: 57</title>ISTRUTTIVO/A</text>
-<defs><clipPath id="kit4_2"><rect x="1318" y="528" width="50" height="101"/></clipPath></defs>
-<text x="900" y="618" font-family="DejaVu Sans" font-size="121" font-weight="bold" fill="#7BBA48" clip-path="url(#kit4_2)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 29; totale: 57</title>ISTRUTTIVO/A</text>
-<defs><clipPath id="kit4_3"><rect x="1368" y="528" width="484" height="101"/></clipPath></defs>
-<text x="900" y="618" font-family="DejaVu Sans" font-size="121" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit4_3)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 29; totale: 57</title>ISTRUTTIVO/A</text>
-<defs><clipPath id="kit5_0"><rect x="938" y="1345" width="312" height="63"/></clipPath></defs>
-<text x="938" y="1407" font-family="DejaVu Sans" font-size="83" font-weight="bold" fill="#234A8C" clip-path="url(#kit5_0)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 12; totale: 27</title>STIMOLANTE</text>
-<defs><clipPath id="kit5_2"><rect x="1250" y="1345" width="22" height="63"/></clipPath></defs>
-<text x="938" y="1407" font-family="DejaVu Sans" font-size="83" font-weight="bold" fill="#7BBA48" clip-path="url(#kit5_2)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 12; totale: 27</title>STIMOLANTE</text>
-<defs><clipPath id="kit5_3"><rect x="1272" y="1345" width="268" height="63"/></clipPath></defs>
-<text x="938" y="1407" font-family="DejaVu Sans" font-size="83" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit5_3)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 12; totale: 27</title>STIMOLANTE</text>
-<defs><clipPath id="kit6_0"><rect x="1095" y="442" width="140" height="67"/></clipPath></defs>
-<text x="1095" y="501" font-family="DejaVu Sans" font-size="80" font-weight="bold" fill="#234A8C" clip-path="url(#kit6_0)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 11; totale: 25</title>CURIOSO/A</text>
-<defs><clipPath id="kit6_1"><rect x="1235" y="442" width="80" height="67"/></clipPath></defs>
-<text x="1095" y="501" font-family="DejaVu Sans" font-size="80" font-weight="bold" fill="#39754B" clip-path="url(#kit6_1)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 11; totale: 25</title>CURIOSO/A</text>
-<defs><clipPath id="kit6_2"><rect x="1315" y="442" width="61" height="67"/></clipPath></defs>
-<text x="1095" y="501" font-family="DejaVu Sans" font-size="80" font-weight="bold" fill="#7BBA48" clip-path="url(#kit6_2)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 11; totale: 25</title>CURIOSO/A</text>
-<defs><clipPath id="kit6_3"><rect x="1376" y="442" width="220" height="67"/></clipPath></defs>
-<text x="1095" y="501" font-family="DejaVu Sans" font-size="80" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit6_3)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 11; totale: 25</title>CURIOSO/A</text>
-<defs><clipPath id="kit7_0"><rect x="963" y="1427" width="310" height="65"/></clipPath></defs>
-<text x="963" y="1485" font-family="DejaVu Sans" font-size="78" font-weight="bold" fill="#234A8C" clip-path="url(#kit7_0)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 7; totale: 24</title>SIMPATICO/A</text>
-<defs><clipPath id="kit7_1"><rect x="1273" y="1427" width="48" height="65"/></clipPath></defs>
-<text x="963" y="1485" font-family="DejaVu Sans" font-size="78" font-weight="bold" fill="#39754B" clip-path="url(#kit7_1)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 7; totale: 24</title>SIMPATICO/A</text>
-<defs><clipPath id="kit7_2"><rect x="1321" y="1427" width="48" height="65"/></clipPath></defs>
-<text x="963" y="1485" font-family="DejaVu Sans" font-size="78" font-weight="bold" fill="#7BBA48" clip-path="url(#kit7_2)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 7; totale: 24</title>SIMPATICO/A</text>
-<defs><clipPath id="kit7_3"><rect x="1369" y="1427" width="167" height="65"/></clipPath></defs>
-<text x="963" y="1485" font-family="DejaVu Sans" font-size="78" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit7_3)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 7; totale: 24</title>SIMPATICO/A</text>
-<defs><clipPath id="kit8_0"><rect x="987" y="360" width="79" height="64"/></clipPath></defs>
-<text x="987" y="417" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#234A8C" clip-path="url(#kit8_0)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 15; totale: 23</title>BELLISSIMO/A</text>
-<defs><clipPath id="kit8_1"><rect x="1066" y="360" width="80" height="64"/></clipPath></defs>
-<text x="987" y="417" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#39754B" clip-path="url(#kit8_1)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 15; totale: 23</title>BELLISSIMO/A</text>
-<defs><clipPath id="kit8_2"><rect x="1146" y="360" width="52" height="64"/></clipPath></defs>
-<text x="987" y="417" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#7BBA48" clip-path="url(#kit8_2)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 15; totale: 23</title>BELLISSIMO/A</text>
-<defs><clipPath id="kit8_3"><rect x="1198" y="360" width="397" height="64"/></clipPath></defs>
-<text x="987" y="417" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit8_3)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 15; totale: 23</title>BELLISSIMO/A</text>
-<defs><clipPath id="kit9_0"><rect x="450" y="565" width="92" height="64"/></clipPath></defs>
-<text x="450" y="622" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#234A8C" clip-path="url(#kit9_0)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 11; totale: 23</title>CARINO/A</text>
-<defs><clipPath id="kit9_1"><rect x="542" y="565" width="110" height="64"/></clipPath></defs>
-<text x="450" y="622" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#39754B" clip-path="url(#kit9_1)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 11; totale: 23</title>CARINO/A</text>
-<defs><clipPath id="kit9_2"><rect x="652" y="565" width="18" height="64"/></clipPath></defs>
-<text x="450" y="622" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#7BBA48" clip-path="url(#kit9_2)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 11; totale: 23</title>CARINO/A</text>
-<defs><clipPath id="kit9_3"><rect x="670" y="565" width="202" height="64"/></clipPath></defs>
-<text x="450" y="622" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit9_3)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 11; totale: 23</title>CARINO/A</text>
-<defs><clipPath id="kit10_0"><rect x="457" y="442" width="309" height="64"/></clipPath></defs>
-<text x="457" y="499" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#234A8C" clip-path="url(#kit10_0)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 8; totale: 23</title>EDUCATIVO/A</text>
-<defs><clipPath id="kit10_1"><rect x="766" y="442" width="77" height="64"/></clipPath></defs>
-<text x="457" y="499" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#39754B" clip-path="url(#kit10_1)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 8; totale: 23</title>EDUCATIVO/A</text>
-<defs><clipPath id="kit10_3"><rect x="843" y="442" width="206" height="64"/></clipPath></defs>
-<text x="457" y="499" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit10_3)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 8; totale: 23</title>EDUCATIVO/A</text>
-<defs><clipPath id="kit11_0"><rect x="1559" y="1345" width="214" height="64"/></clipPath></defs>
-<text x="1559" y="1402" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#234A8C" clip-path="url(#kit11_0)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 15; totale: 23</title>INFORMATIVO/A</text>
-<defs><clipPath id="kit11_1"><rect x="1773" y="1345" width="30" height="64"/></clipPath></defs>
-<text x="1559" y="1402" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#39754B" clip-path="url(#kit11_1)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 15; totale: 23</title>INFORMATIVO/A</text>
-<defs><clipPath id="kit11_3"><rect x="1803" y="1345" width="458" height="64"/></clipPath></defs>
-<text x="1559" y="1402" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit11_3)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 15; totale: 23</title>INFORMATIVO/A</text>
-<defs><clipPath id="kit12_0"><rect x="1616" y="446" width="145" height="64"/></clipPath></defs>
-<text x="1616" y="503" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#234A8C" clip-path="url(#kit12_0)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 12; totale: 23</title>INTERATTIVO/A</text>
-<defs><clipPath id="kit12_1"><rect x="1761" y="446" width="58" height="64"/></clipPath></defs>
-<text x="1616" y="503" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#39754B" clip-path="url(#kit12_1)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 12; totale: 23</title>INTERATTIVO/A</text>
-<defs><clipPath id="kit12_2"><rect x="1819" y="446" width="116" height="64"/></clipPath></defs>
-<text x="1616" y="503" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#7BBA48" clip-path="url(#kit12_2)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 12; totale: 23</title>INTERATTIVO/A</text>
-<defs><clipPath id="kit12_3"><rect x="1935" y="446" width="347" height="64"/></clipPath></defs>
-<text x="1616" y="503" font-family="DejaVu Sans" font-size="77" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit12_3)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 12; totale: 23</title>INTERATTIVO/A</text>
-<defs><clipPath id="kit13_0"><rect x="347" y="1343" width="60" height="59"/></clipPath></defs>
-<text x="347" y="1395" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#234A8C" clip-path="url(#kit13_0)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 16; totale: 19</title>SCIENTIFICO/A</text>
-<defs><clipPath id="kit13_2"><rect x="407" y="1343" width="30" height="59"/></clipPath></defs>
-<text x="347" y="1395" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#7BBA48" clip-path="url(#kit13_2)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 16; totale: 19</title>SCIENTIFICO/A</text>
-<defs><clipPath id="kit13_3"><rect x="437" y="1343" width="483" height="59"/></clipPath></defs>
-<text x="347" y="1395" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit13_3)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 16; totale: 19</title>SCIENTIFICO/A</text>
-<defs><clipPath id="kit14_0"><rect x="1877" y="1230" width="76" height="58"/></clipPath></defs>
-<text x="1877" y="1287" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#234A8C" clip-path="url(#kit14_0)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 6; totale: 15</title>CURIOSITÀ</text>
-<defs><clipPath id="kit14_1"><rect x="1953" y="1230" width="25" height="58"/></clipPath></defs>
-<text x="1877" y="1287" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#39754B" clip-path="url(#kit14_1)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 6; totale: 15</title>CURIOSITÀ</text>
-<defs><clipPath id="kit14_2"><rect x="1978" y="1230" width="126" height="58"/></clipPath></defs>
-<text x="1877" y="1287" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#7BBA48" clip-path="url(#kit14_2)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 6; totale: 15</title>CURIOSITÀ</text>
-<defs><clipPath id="kit14_3"><rect x="2104" y="1230" width="151" height="58"/></clipPath></defs>
-<text x="1877" y="1287" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit14_3)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 6; totale: 15</title>CURIOSITÀ</text>
-<defs><clipPath id="kit15_1"><rect x="1882" y="577" width="27" height="52"/></clipPath></defs>
-<text x="1882" y="623" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#39754B" clip-path="url(#kit15_1)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 13; totale: 15</title>PIACIUTO/A</text>
-<defs><clipPath id="kit15_2"><rect x="1909" y="577" width="26" height="52"/></clipPath></defs>
-<text x="1882" y="623" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#7BBA48" clip-path="url(#kit15_2)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 13; totale: 15</title>PIACIUTO/A</text>
-<defs><clipPath id="kit15_3"><rect x="1935" y="577" width="348" height="52"/></clipPath></defs>
-<text x="1882" y="623" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit15_3)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 13; totale: 15</title>PIACIUTO/A</text>
-<defs><clipPath id="kit16_0"><rect x="240" y="1230" width="149" height="44"/></clipPath></defs>
-<text x="240" y="1273" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#234A8C" clip-path="url(#kit16_0)"><title>Roma: 4; Perugia: 0; Bari: 0; Pisa: 9; totale: 13</title>EMOZIONANTE</text>
-<defs><clipPath id="kit16_3"><rect x="389" y="1230" width="334" height="44"/></clipPath></defs>
-<text x="240" y="1273" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit16_3)"><title>Roma: 4; Perugia: 0; Bari: 0; Pisa: 9; totale: 13</title>EMOZIONANTE</text>
-<defs><clipPath id="kit17_0"><rect x="113" y="1071" width="247" height="49"/></clipPath></defs>
-<text x="113" y="1114" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#234A8C" clip-path="url(#kit17_0)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; totale: 13</title>FORMATIVO/A</text>
-<defs><clipPath id="kit17_1"><rect x="360" y="1071" width="35" height="49"/></clipPath></defs>
-<text x="113" y="1114" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#39754B" clip-path="url(#kit17_1)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; totale: 13</title>FORMATIVO/A</text>
-<defs><clipPath id="kit17_2"><rect x="395" y="1071" width="36" height="49"/></clipPath></defs>
-<text x="113" y="1114" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#7BBA48" clip-path="url(#kit17_2)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; totale: 13</title>FORMATIVO/A</text>
-<defs><clipPath id="kit17_3"><rect x="431" y="1071" width="141" height="49"/></clipPath></defs>
-<text x="113" y="1114" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit17_3)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; totale: 13</title>FORMATIVO/A</text>
-<defs><clipPath id="kit18_0"><rect x="2029" y="1051" width="205" height="41"/></clipPath></defs>
-<text x="2029" y="1091" font-family="DejaVu Sans" font-size="53" font-weight="bold" fill="#234A8C" clip-path="url(#kit18_0)"><title>Roma: 5; Perugia: 1; Bari: 0; Pisa: 5; totale: 11</title>AFFASCINANTE</text>
-<defs><clipPath id="kit18_1"><rect x="2234" y="1051" width="42" height="41"/></clipPath></defs>
-<text x="2029" y="1091" font-family="DejaVu Sans" font-size="53" font-weight="bold" fill="#39754B" clip-path="url(#kit18_1)"><title>Roma: 5; Perugia: 1; Bari: 0; Pisa: 5; totale: 11</title>AFFASCINANTE</text>
-<defs><clipPath id="kit18_3"><rect x="2276" y="1051" width="205" height="41"/></clipPath></defs>
-<text x="2029" y="1091" font-family="DejaVu Sans" font-size="53" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit18_3)"><title>Roma: 5; Perugia: 1; Bari: 0; Pisa: 5; totale: 11</title>AFFASCINANTE</text>
-<defs><clipPath id="kit19_0"><rect x="1563" y="1431" width="238" height="45"/></clipPath></defs>
-<text x="1563" y="1471" font-family="DejaVu Sans" font-size="53" font-weight="bold" fill="#234A8C" clip-path="url(#kit19_0)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 5; totale: 11</title>FANTASTICO/A</text>
-<defs><clipPath id="kit19_3"><rect x="1801" y="1431" width="198" height="45"/></clipPath></defs>
-<text x="1563" y="1471" font-family="DejaVu Sans" font-size="53" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit19_3)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 5; totale: 11</title>FANTASTICO/A</text>
-<defs><clipPath id="kit20_0"><rect x="2032" y="1126" width="235" height="43"/></clipPath></defs>
-<text x="2032" y="1164" font-family="DejaVu Sans" font-size="51" font-weight="bold" fill="#234A8C" clip-path="url(#kit20_0)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 4; totale: 10</title>IMMERSIVO/A</text>
-<defs><clipPath id="kit20_3"><rect x="2267" y="1126" width="157" height="43"/></clipPath></defs>
-<text x="2032" y="1164" font-family="DejaVu Sans" font-size="51" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit20_3)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 4; totale: 10</title>IMMERSIVO/A</text>
-<defs><clipPath id="kit21_0"><rect x="2084" y="757" width="80" height="43"/></clipPath></defs>
-<text x="2084" y="795" font-family="DejaVu Sans" font-size="51" font-weight="bold" fill="#234A8C" clip-path="url(#kit21_0)"><title>Roma: 3; Perugia: 0; Bari: 2; Pisa: 5; totale: 10</title>NUOVO/A</text>
-<defs><clipPath id="kit21_2"><rect x="2164" y="757" width="54" height="43"/></clipPath></defs>
-<text x="2084" y="795" font-family="DejaVu Sans" font-size="51" font-weight="bold" fill="#7BBA48" clip-path="url(#kit21_2)"><title>Roma: 3; Perugia: 0; Bari: 2; Pisa: 5; totale: 10</title>NUOVO/A</text>
-<defs><clipPath id="kit21_3"><rect x="2218" y="757" width="134" height="43"/></clipPath></defs>
-<text x="2084" y="795" font-family="DejaVu Sans" font-size="51" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit21_3)"><title>Roma: 3; Perugia: 0; Bari: 2; Pisa: 5; totale: 10</title>NUOVO/A</text>
-<defs><clipPath id="kit22_0"><rect x="170" y="1150" width="176" height="40"/></clipPath></defs>
-<text x="170" y="1186" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#234A8C" clip-path="url(#kit22_0)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; totale: 9</title>INNOVATIVO/A</text>
-<defs><clipPath id="kit22_1"><rect x="346" y="1150" width="45" height="40"/></clipPath></defs>
-<text x="170" y="1186" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#39754B" clip-path="url(#kit22_1)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; totale: 9</title>INNOVATIVO/A</text>
-<defs><clipPath id="kit22_2"><rect x="391" y="1150" width="88" height="40"/></clipPath></defs>
-<text x="170" y="1186" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#7BBA48" clip-path="url(#kit22_2)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; totale: 9</title>INNOVATIVO/A</text>
-<defs><clipPath id="kit22_3"><rect x="479" y="1150" width="88" height="40"/></clipPath></defs>
-<text x="170" y="1186" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit22_3)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; totale: 9</title>INNOVATIVO/A</text>
-<defs><clipPath id="kit23_0"><rect x="199" y="757" width="100" height="37"/></clipPath></defs>
-<text x="199" y="793" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#234A8C" clip-path="url(#kit23_0)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; totale: 9</title>PIACEVOLE</text>
-<defs><clipPath id="kit23_1"><rect x="299" y="757" width="33" height="37"/></clipPath></defs>
-<text x="199" y="793" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#39754B" clip-path="url(#kit23_1)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; totale: 9</title>PIACEVOLE</text>
-<defs><clipPath id="kit23_2"><rect x="332" y="757" width="34" height="37"/></clipPath></defs>
-<text x="199" y="793" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#7BBA48" clip-path="url(#kit23_2)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; totale: 9</title>PIACEVOLE</text>
-<defs><clipPath id="kit23_3"><rect x="366" y="757" width="133" height="37"/></clipPath></defs>
-<text x="199" y="793" font-family="DejaVu Sans" font-size="48" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit23_3)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; totale: 9</title>PIACEVOLE</text>
-<defs><clipPath id="kit24_2"><rect x="2084" y="689" width="61" height="34"/></clipPath></defs>
-<text x="2084" y="723" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#7BBA48" clip-path="url(#kit24_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 6; totale: 8</title>DIFFICILE</text>
-<defs><clipPath id="kit24_3"><rect x="2145" y="689" width="182" height="34"/></clipPath></defs>
-<text x="2084" y="723" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit24_3)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 6; totale: 8</title>DIFFICILE</text>
-<defs><clipPath id="kit25_0"><rect x="1054" y="1510" width="271" height="34"/></clipPath></defs>
-<text x="1054" y="1544" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#234A8C" clip-path="url(#kit25_0)"><title>Roma: 5; Perugia: 0; Bari: 1; Pisa: 2; totale: 8</title>ENTUSIASMANTE</text>
-<defs><clipPath id="kit25_2"><rect x="1325" y="1510" width="54" height="34"/></clipPath></defs>
-<text x="1054" y="1544" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#7BBA48" clip-path="url(#kit25_2)"><title>Roma: 5; Perugia: 0; Bari: 1; Pisa: 2; totale: 8</title>ENTUSIASMANTE</text>
-<defs><clipPath id="kit25_3"><rect x="1379" y="1510" width="108" height="34"/></clipPath></defs>
-<text x="1054" y="1544" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit25_3)"><title>Roma: 5; Perugia: 0; Bari: 1; Pisa: 2; totale: 8</title>ENTUSIASMANTE</text>
-<defs><clipPath id="kit26_0"><rect x="1632" y="392" width="33" height="33"/></clipPath></defs>
-<text x="1632" y="425" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#234A8C" clip-path="url(#kit26_0)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 5; totale: 8</title>IMPARARE</text>
-<defs><clipPath id="kit26_1"><rect x="1665" y="392" width="33" height="33"/></clipPath></defs>
-<text x="1632" y="425" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#39754B" clip-path="url(#kit26_1)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 5; totale: 8</title>IMPARARE</text>
-<defs><clipPath id="kit26_2"><rect x="1698" y="392" width="34" height="33"/></clipPath></defs>
-<text x="1632" y="425" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#7BBA48" clip-path="url(#kit26_2)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 5; totale: 8</title>IMPARARE</text>
-<defs><clipPath id="kit26_3"><rect x="1732" y="392" width="166" height="33"/></clipPath></defs>
-<text x="1632" y="425" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit26_3)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 5; totale: 8</title>IMPARARE</text>
-<defs><clipPath id="kit27_0"><rect x="217" y="704" width="208" height="34"/></clipPath></defs>
-<text x="217" y="738" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#234A8C" clip-path="url(#kit27_0)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 2; totale: 8</title>ORIGINALE</text>
-<defs><clipPath id="kit27_3"><rect x="425" y="704" width="69" height="34"/></clipPath></defs>
-<text x="217" y="738" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit27_3)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 2; totale: 8</title>ORIGINALE</text>
-<defs><clipPath id="kit28_0"><rect x="408" y="1295" width="104" height="29"/></clipPath></defs>
-<text x="408" y="1324" font-family="DejaVu Sans" font-size="39" font-weight="bold" fill="#234A8C" clip-path="url(#kit28_0)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 3; totale: 6</title>INTELLIGENTE</text>
-<defs><clipPath id="kit28_2"><rect x="512" y="1295" width="52" height="29"/></clipPath></defs>
-<text x="408" y="1324" font-family="DejaVu Sans" font-size="39" font-weight="bold" fill="#7BBA48" clip-path="url(#kit28_2)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 3; totale: 6</title>INTELLIGENTE</text>
-<defs><clipPath id="kit28_3"><rect x="564" y="1295" width="157" height="29"/></clipPath></defs>
-<text x="408" y="1324" font-family="DejaVu Sans" font-size="39" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit28_3)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 3; totale: 6</title>INTELLIGENTE</text>
-<defs><clipPath id="kit29_0"><rect x="1872" y="531" width="28" height="26"/></clipPath></defs>
-<text x="1872" y="557" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#234A8C" clip-path="url(#kit29_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 3; totale: 5</title>FACILE</text>
-<defs><clipPath id="kit29_1"><rect x="1900" y="531" width="28" height="26"/></clipPath></defs>
-<text x="1872" y="557" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#39754B" clip-path="url(#kit29_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 3; totale: 5</title>FACILE</text>
-<defs><clipPath id="kit29_3"><rect x="1928" y="531" width="84" height="26"/></clipPath></defs>
-<text x="1872" y="557" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit29_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 3; totale: 5</title>FACILE</text>
-<defs><clipPath id="kit30_0"><rect x="728" y="394" width="92" height="30"/></clipPath></defs>
-<text x="728" y="420" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#234A8C" clip-path="url(#kit30_0)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 3; totale: 5</title>GIOCOSO/A</text>
-<defs><clipPath id="kit30_3"><rect x="820" y="394" width="137" height="30"/></clipPath></defs>
-<text x="728" y="420" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit30_3)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 3; totale: 5</title>GIOCOSO/A</text>
-<defs><clipPath id="kit31_0"><rect x="632" y="1422" width="56" height="26"/></clipPath></defs>
-<text x="632" y="1448" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#234A8C" clip-path="url(#kit31_0)"><title>Roma: 1; Perugia: 2; Bari: 0; Pisa: 2; totale: 5</title>PARTICOLARE</text>
-<defs><clipPath id="kit31_1"><rect x="688" y="1422" width="113" height="26"/></clipPath></defs>
-<text x="632" y="1448" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#39754B" clip-path="url(#kit31_1)"><title>Roma: 1; Perugia: 2; Bari: 0; Pisa: 2; totale: 5</title>PARTICOLARE</text>
-<defs><clipPath id="kit31_3"><rect x="801" y="1422" width="112" height="26"/></clipPath></defs>
-<text x="632" y="1448" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit31_3)"><title>Roma: 1; Perugia: 2; Bari: 0; Pisa: 2; totale: 5</title>PARTICOLARE</text>
-<defs><clipPath id="kit32_0"><rect x="232" y="648" width="105" height="30"/></clipPath></defs>
-<text x="232" y="674" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#234A8C" clip-path="url(#kit32_0)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; totale: 5</title>STUPENDO/A</text>
-<defs><clipPath id="kit32_1"><rect x="337" y="648" width="53" height="30"/></clipPath></defs>
-<text x="232" y="674" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#39754B" clip-path="url(#kit32_1)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; totale: 5</title>STUPENDO/A</text>
-<defs><clipPath id="kit32_2"><rect x="390" y="648" width="105" height="30"/></clipPath></defs>
-<text x="232" y="674" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#7BBA48" clip-path="url(#kit32_2)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; totale: 5</title>STUPENDO/A</text>
-<defs><clipPath id="kit33_0"><rect x="734" y="1469" width="102" height="30"/></clipPath></defs>
-<text x="734" y="1495" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#234A8C" clip-path="url(#kit33_0)"><title>Roma: 3; Perugia: 2; Bari: 0; Pisa: 0; totale: 5</title>UNICO/A</text>
-<defs><clipPath id="kit33_1"><rect x="836" y="1469" width="68" height="30"/></clipPath></defs>
-<text x="734" y="1495" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#39754B" clip-path="url(#kit33_1)"><title>Roma: 3; Perugia: 2; Bari: 0; Pisa: 0; totale: 5</title>UNICO/A</text>
-<defs><clipPath id="kit34_0"><rect x="523" y="524" width="228" height="23"/></clipPath></defs>
-<text x="523" y="547" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit34_0)"><title>Roma: 3; Perugia: 0; Bari: 0; Pisa: 1; totale: 4</title>APPASSIONANTE</text>
-<defs><clipPath id="kit34_3"><rect x="751" y="524" width="76" height="23"/></clipPath></defs>
-<text x="523" y="547" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit34_3)"><title>Roma: 3; Perugia: 0; Bari: 0; Pisa: 1; totale: 4</title>APPASSIONANTE</text>
-<defs><clipPath id="kit35_0"><rect x="1510" y="1512" width="58" height="26"/></clipPath></defs>
-<text x="1510" y="1535" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit35_0)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; totale: 4</title>DIDATTICO/A</text>
-<defs><clipPath id="kit35_2"><rect x="1568" y="1512" width="59" height="26"/></clipPath></defs>
-<text x="1510" y="1535" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit35_2)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; totale: 4</title>DIDATTICO/A</text>
-<defs><clipPath id="kit35_3"><rect x="1627" y="1512" width="117" height="26"/></clipPath></defs>
-<text x="1510" y="1535" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit35_3)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; totale: 4</title>DIDATTICO/A</text>
-<defs><clipPath id="kit36_2"><rect x="1639" y="343" width="118" height="30"/></clipPath></defs>
-<text x="1639" y="373" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit36_2)"><title>Roma: 0; Perugia: 0; Bari: 3; Pisa: 1; totale: 4</title>FELICITÀ</text>
-<defs><clipPath id="kit36_3"><rect x="1757" y="343" width="40" height="30"/></clipPath></defs>
-<text x="1639" y="373" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit36_3)"><title>Roma: 0; Perugia: 0; Bari: 3; Pisa: 1; totale: 4</title>FELICITÀ</text>
-<defs><clipPath id="kit37_0"><rect x="702" y="350" width="58" height="26"/></clipPath></defs>
-<text x="702" y="373" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit37_0)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; totale: 4</title>INCLUSIVO/A</text>
-<defs><clipPath id="kit37_2"><rect x="760" y="350" width="58" height="26"/></clipPath></defs>
-<text x="702" y="373" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit37_2)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; totale: 4</title>INCLUSIVO/A</text>
-<defs><clipPath id="kit37_3"><rect x="818" y="350" width="116" height="26"/></clipPath></defs>
-<text x="702" y="373" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit37_3)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; totale: 4</title>INCLUSIVO/A</text>
-<defs><clipPath id="kit38_0"><rect x="2045" y="1187" width="80" height="23"/></clipPath></defs>
-<text x="2045" y="1210" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit38_0)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 1; totale: 4</title>INDIMENTICABILE</text>
-<defs><clipPath id="kit38_2"><rect x="2125" y="1187" width="159" height="23"/></clipPath></defs>
-<text x="2045" y="1210" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit38_2)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 1; totale: 4</title>INDIMENTICABILE</text>
-<defs><clipPath id="kit38_3"><rect x="2284" y="1187" width="80" height="23"/></clipPath></defs>
-<text x="2045" y="1210" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit38_3)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 1; totale: 4</title>INDIMENTICABILE</text>
-<defs><clipPath id="kit39_2"><rect x="839" y="1520" width="90" height="26"/></clipPath></defs>
-<text x="839" y="1543" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit39_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 2; totale: 4</title>NOIOSO/A</text>
-<defs><clipPath id="kit39_3"><rect x="929" y="1520" width="90" height="26"/></clipPath></defs>
-<text x="839" y="1543" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit39_3)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 2; totale: 4</title>NOIOSO/A</text>
-<defs><clipPath id="kit40_0"><rect x="291" y="578" width="34" height="30"/></clipPath></defs>
-<text x="291" y="608" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit40_0)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 1; totale: 4</title>NOVITÀ</text>
-<defs><clipPath id="kit40_2"><rect x="325" y="578" width="70" height="30"/></clipPath></defs>
-<text x="291" y="608" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit40_2)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 1; totale: 4</title>NOVITÀ</text>
-<defs><clipPath id="kit40_3"><rect x="395" y="578" width="34" height="30"/></clipPath></defs>
-<text x="291" y="608" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit40_3)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 1; totale: 4</title>NOVITÀ</text>
-<defs><clipPath id="kit41_0"><rect x="2143" y="647" width="36" height="23"/></clipPath></defs>
-<text x="2143" y="670" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit41_0)"><title>Roma: 2; Perugia: 0; Bari: 2; Pisa: 0; totale: 4</title>TOP</text>
-<defs><clipPath id="kit41_2"><rect x="2179" y="647" width="36" height="23"/></clipPath></defs>
-<text x="2143" y="670" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit41_2)"><title>Roma: 2; Perugia: 0; Bari: 2; Pisa: 0; totale: 4</title>TOP</text>
-<defs><clipPath id="kit42_0"><rect x="1890" y="1307" width="67" height="20"/></clipPath></defs>
-<text x="1890" y="1327" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#234A8C" clip-path="url(#kit42_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; totale: 3</title>AVVINCENTE</text>
-<defs><clipPath id="kit42_1"><rect x="1957" y="1307" width="66" height="20"/></clipPath></defs>
-<text x="1890" y="1327" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#39754B" clip-path="url(#kit42_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; totale: 3</title>AVVINCENTE</text>
-<defs><clipPath id="kit42_3"><rect x="2023" y="1307" width="67" height="20"/></clipPath></defs>
-<text x="1890" y="1327" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit42_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; totale: 3</title>AVVINCENTE</text>
-<defs><clipPath id="kit43_0"><rect x="2063" y="535" width="76" height="23"/></clipPath></defs>
-<text x="2063" y="555" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#234A8C" clip-path="url(#kit43_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; totale: 3</title>COMPLESSO/A</text>
-<defs><clipPath id="kit43_1"><rect x="2139" y="535" width="75" height="23"/></clipPath></defs>
-<text x="2063" y="555" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#39754B" clip-path="url(#kit43_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; totale: 3</title>COMPLESSO/A</text>
-<defs><clipPath id="kit43_3"><rect x="2214" y="535" width="76" height="23"/></clipPath></defs>
-<text x="2063" y="555" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit43_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; totale: 3</title>COMPLESSO/A</text>
-<defs><clipPath id="kit44_1"><rect x="1158" y="1562" width="127" height="23"/></clipPath></defs>
-<text x="1158" y="1582" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#39754B" clip-path="url(#kit44_1)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; totale: 3</title>CREATIVO/A</text>
-<defs><clipPath id="kit44_3"><rect x="1285" y="1562" width="64" height="23"/></clipPath></defs>
-<text x="1158" y="1582" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit44_3)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; totale: 3</title>CREATIVO/A</text>
-<defs><clipPath id="kit45_1"><rect x="1405" y="1564" width="172" height="23"/></clipPath></defs>
-<text x="1405" y="1584" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#39754B" clip-path="url(#kit45_1)"><title>Roma: 0; Perugia: 3; Bari: 0; Pisa: 0; totale: 3</title>DIVERSO/A</text>
-<defs><clipPath id="kit46_3"><rect x="497" y="399" width="200" height="23"/></clipPath></defs>
-<text x="497" y="419" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit46_3)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 3; totale: 3</title>DIVERTITO/A</text>
-<defs><clipPath id="kit47_1"><rect x="1762" y="1504" width="71" height="23"/></clipPath></defs>
-<text x="1762" y="1524" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#39754B" clip-path="url(#kit47_1)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; totale: 3</title>FICO/A</text>
-<defs><clipPath id="kit47_3"><rect x="1833" y="1504" width="35" height="23"/></clipPath></defs>
-<text x="1762" y="1524" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit47_3)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; totale: 3</title>FICO/A</text>
-<defs><clipPath id="kit48_0"><rect x="2235" y="651" width="127" height="20"/></clipPath></defs>
-<text x="2235" y="671" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#234A8C" clip-path="url(#kit48_0)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 0; totale: 3</title>INTRIGANTE</text>
-<defs><clipPath id="kit48_2"><rect x="2362" y="651" width="63" height="20"/></clipPath></defs>
-<text x="2235" y="671" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#7BBA48" clip-path="url(#kit48_2)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 0; totale: 3</title>INTRIGANTE</text>
-<defs><clipPath id="kit49_3"><rect x="865" y="1567" width="261" height="23"/></clipPath></defs>
-<text x="865" y="1587" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit49_3)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 3; totale: 3</title>ORGANIZZATO/A</text>
-<defs><clipPath id="kit50_0"><rect x="1959" y="408" width="160" height="20"/></clipPath></defs>
-<text x="1959" y="428" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#234A8C" clip-path="url(#kit50_0)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 1; totale: 3</title>SENSAZIONALE</text>
-<defs><clipPath id="kit50_3"><rect x="2119" y="408" width="80" height="20"/></clipPath></defs>
-<text x="1959" y="428" font-family="DejaVu Sans" font-size="28" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit50_3)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 1; totale: 3</title>SENSAZIONALE</text>
-<defs><clipPath id="kit51_0"><rect x="300" y="529" width="99" height="17"/></clipPath></defs>
-<text x="300" y="546" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#234A8C" clip-path="url(#kit51_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; totale: 2</title>ACCATTIVANTE</text>
-<defs><clipPath id="kit51_3"><rect x="399" y="529" width="99" height="17"/></clipPath></defs>
-<text x="300" y="546" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit51_3)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; totale: 2</title>ACCATTIVANTE</text>
-<defs><clipPath id="kit52_2"><rect x="2120" y="1307" width="104" height="19"/></clipPath></defs>
-<text x="2120" y="1324" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#7BBA48" clip-path="url(#kit52_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; totale: 2</title>ALTERNATIVO/A</text>
-<defs><clipPath id="kit52_3"><rect x="2224" y="1307" width="105" height="19"/></clipPath></defs>
-<text x="2120" y="1324" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit52_3)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; totale: 2</title>ALTERNATIVO/A</text>
-<defs><clipPath id="kit53_0"><rect x="1835" y="356" width="120" height="17"/></clipPath></defs>
-<text x="1835" y="373" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#234A8C" clip-path="url(#kit53_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 0; totale: 2</title>COLLABORAZIONE</text>
-<defs><clipPath id="kit53_1"><rect x="1955" y="356" width="120" height="17"/></clipPath></defs>
-<text x="1835" y="373" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#39754B" clip-path="url(#kit53_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 0; totale: 2</title>COLLABORAZIONE</text>
-<defs><clipPath id="kit54_1"><rect x="555" y="1470" width="80" height="19"/></clipPath></defs>
-<text x="555" y="1487" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#39754B" clip-path="url(#kit54_1)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 0; totale: 2</title>DINAMICO/A</text>
-<defs><clipPath id="kit54_2"><rect x="635" y="1470" width="80" height="19"/></clipPath></defs>
-<text x="555" y="1487" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#7BBA48" clip-path="url(#kit54_2)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 0; totale: 2</title>DINAMICO/A</text>
-<defs><clipPath id="kit55_2"><rect x="1615" y="1557" width="137" height="17"/></clipPath></defs>
-<text x="1615" y="1574" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#7BBA48" clip-path="url(#kit55_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 0; totale: 2</title>INFANTILE</text>
-<defs><clipPath id="kit56_0"><rect x="2374" y="787" width="65" height="19"/></clipPath></defs>
-<text x="2374" y="804" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#234A8C" clip-path="url(#kit56_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; totale: 2</title>OTTIMO/A</text>
-<defs><clipPath id="kit56_3"><rect x="2439" y="787" width="65" height="19"/></clipPath></defs>
-<text x="2374" y="804" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit56_3)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; totale: 2</title>OTTIMO/A</text>
-<defs><clipPath id="kit57_2"><rect x="512" y="1432" width="101" height="17"/></clipPath></defs>
-<text x="512" y="1449" font-family="DejaVu Sans" font-size="23" font-weight="bold" fill="#7BBA48" clip-path="url(#kit57_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 0; totale: 2</title>PUZZLE</text>
-<defs><clipPath id="kit58_3"><rect x="2347" y="706" width="80" height="13"/></clipPath></defs>
-<text x="2347" y="718" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit58_3)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 1; totale: 1</title>BUFFO/A</text>
-<defs><clipPath id="kit59_0"><rect x="2274" y="1243" width="85" height="13"/></clipPath></defs>
-<text x="2274" y="1255" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#234A8C" clip-path="url(#kit59_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 0; totale: 1</title>BUONO/A</text>
-<defs><clipPath id="kit60_1"><rect x="615" y="1519" width="165" height="12"/></clipPath></defs>
-<text x="615" y="1531" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#39754B" clip-path="url(#kit60_1)"><title>Roma: 0; Perugia: 1; Bari: 0; Pisa: 0; totale: 1</title>COINVOLGIMENTO</text>
-<defs><clipPath id="kit61_0"><rect x="208" y="1292" width="166" height="12"/></clipPath></defs>
-<text x="208" y="1304" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#234A8C" clip-path="url(#kit61_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 0; totale: 1</title>CONCENTRAZIONE</text>
-<defs><clipPath id="kit62_2"><rect x="2033" y="1430" width="82" height="13"/></clipPath></defs>
-<text x="2033" y="1442" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#7BBA48" clip-path="url(#kit62_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; totale: 1</title>CORTO/A</text>
-<defs><clipPath id="kit63_2"><rect x="580" y="368" width="84" height="12"/></clipPath></defs>
-<text x="580" y="380" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#7BBA48" clip-path="url(#kit63_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; totale: 1</title>CULTURA</text>
-<defs><clipPath id="kit64_2"><rect x="1910" y="1496" width="103" height="12"/></clipPath></defs>
-<text x="1910" y="1508" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#7BBA48" clip-path="url(#kit64_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; totale: 1</title>DELUSIONE</text>
-<defs><clipPath id="kit65_2"><rect x="2301" y="621" width="135" height="12"/></clipPath></defs>
-<text x="2301" y="633" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#7BBA48" clip-path="url(#kit65_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; totale: 1</title>DIVULGAZIONE</text>
-<defs><clipPath id="kit66_1"><rect x="355" y="485" width="83" height="13"/></clipPath></defs>
-<text x="355" y="497" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#39754B" clip-path="url(#kit66_1)"><title>Roma: 0; Perugia: 1; Bari: 0; Pisa: 0; totale: 1</title>GANZO/A</text>
-<defs><clipPath id="kit67_0"><rect x="2277" y="1275" width="51" height="12"/></clipPath></defs>
-<text x="2277" y="1287" font-family="DejaVu Sans" font-size="16" font-weight="bold" fill="#234A8C" clip-path="url(#kit67_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 0; totale: 1</title>UTILE</text>
+<text x="85" y="89" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#18304F">HEPscape! · LE PAROLE DI ROMA E PERUGIA E BARI E PISA E NAPOLI</text>
+<text x="85" y="167" font-family="DejaVu Sans" font-size="29" font-weight="normal" fill="#18304F">68 parole diverse · 914 risposte Q2 non vuote · Tutti gli eventi</text>
+<text x="85.0" y="240" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="#234A8C">● Roma: 230 risposte</text>
+<text x="571.0" y="240" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="#39754B">● Perugia: 44 risposte</text>
+<text x="1057.0" y="240" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="#7BBA48">● Bari: 66 risposte</text>
+<text x="1543.0" y="240" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="#5F8FC4">● Pisa: 516 risposte</text>
+<text x="2029.0" y="240" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="#A4528A">● Napoli: 58 risposte</text>
+<defs><clipPath id="kit0_0"><rect x="342" y="844" width="526" height="171"/></clipPath></defs>
+<text x="342" y="1012" font-family="DejaVu Sans" font-size="227" font-weight="bold" fill="#234A8C" clip-path="url(#kit0_0)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 203; Napoli: 20; totale: 357</title>INTERESSANTE</text>
+<defs><clipPath id="kit0_1"><rect x="868" y="844" width="75" height="171"/></clipPath></defs>
+<text x="342" y="1012" font-family="DejaVu Sans" font-size="227" font-weight="bold" fill="#39754B" clip-path="url(#kit0_1)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 203; Napoli: 20; totale: 357</title>INTERESSANTE</text>
+<defs><clipPath id="kit0_2"><rect x="943" y="844" width="118" height="171"/></clipPath></defs>
+<text x="342" y="1012" font-family="DejaVu Sans" font-size="227" font-weight="bold" fill="#7BBA48" clip-path="url(#kit0_2)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 203; Napoli: 20; totale: 357</title>INTERESSANTE</text>
+<defs><clipPath id="kit0_3"><rect x="1061" y="844" width="1090" height="171"/></clipPath></defs>
+<text x="342" y="1012" font-family="DejaVu Sans" font-size="227" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit0_3)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 203; Napoli: 20; totale: 357</title>INTERESSANTE</text>
+<defs><clipPath id="kit0_4"><rect x="2151" y="844" width="107" height="171"/></clipPath></defs>
+<text x="342" y="1012" font-family="DejaVu Sans" font-size="227" font-weight="bold" fill="#A4528A" clip-path="url(#kit0_4)"><title>Roma: 98; Perugia: 14; Bari: 22; Pisa: 203; Napoli: 20; totale: 357</title>INTERESSANTE</text>
+<defs><clipPath id="kit1_0"><rect x="656" y="1033" width="335" height="134"/></clipPath></defs>
+<text x="656" y="1167" font-family="DejaVu Sans" font-size="184" font-weight="bold" fill="#234A8C" clip-path="url(#kit1_0)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 120; Napoli: 19; totale: 235</title>DIVERTENTE</text>
+<defs><clipPath id="kit1_1"><rect x="991" y="1033" width="109" height="134"/></clipPath></defs>
+<text x="656" y="1167" font-family="DejaVu Sans" font-size="184" font-weight="bold" fill="#39754B" clip-path="url(#kit1_1)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 120; Napoli: 19; totale: 235</title>DIVERTENTE</text>
+<defs><clipPath id="kit1_2"><rect x="1100" y="1033" width="83" height="134"/></clipPath></defs>
+<text x="656" y="1167" font-family="DejaVu Sans" font-size="184" font-weight="bold" fill="#7BBA48" clip-path="url(#kit1_2)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 120; Napoli: 19; totale: 235</title>DIVERTENTE</text>
+<defs><clipPath id="kit1_3"><rect x="1183" y="1033" width="658" height="134"/></clipPath></defs>
+<text x="656" y="1167" font-family="DejaVu Sans" font-size="184" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit1_3)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 120; Napoli: 19; totale: 235</title>DIVERTENTE</text>
+<defs><clipPath id="kit1_4"><rect x="1841" y="1033" width="104" height="134"/></clipPath></defs>
+<text x="656" y="1167" font-family="DejaVu Sans" font-size="184" font-weight="bold" fill="#A4528A" clip-path="url(#kit1_4)"><title>Roma: 61; Perugia: 20; Bari: 15; Pisa: 120; Napoli: 19; totale: 235</title>DIVERTENTE</text>
+<defs><clipPath id="kit2_0"><rect x="698" y="692" width="227" height="133"/></clipPath></defs>
+<text x="698" y="811" font-family="DejaVu Sans" font-size="160" font-weight="bold" fill="#234A8C" clip-path="url(#kit2_0)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 109; Napoli: 12; totale: 178</title>BELLO/BELLA</text>
+<defs><clipPath id="kit2_1"><rect x="925" y="692" width="33" height="133"/></clipPath></defs>
+<text x="698" y="811" font-family="DejaVu Sans" font-size="160" font-weight="bold" fill="#39754B" clip-path="url(#kit2_1)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 109; Napoli: 12; totale: 178</title>BELLO/BELLA</text>
+<defs><clipPath id="kit2_2"><rect x="958" y="692" width="120" height="133"/></clipPath></defs>
+<text x="698" y="811" font-family="DejaVu Sans" font-size="160" font-weight="bold" fill="#7BBA48" clip-path="url(#kit2_2)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 109; Napoli: 12; totale: 178</title>BELLO/BELLA</text>
+<defs><clipPath id="kit2_3"><rect x="1078" y="692" width="728" height="133"/></clipPath></defs>
+<text x="698" y="811" font-family="DejaVu Sans" font-size="160" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit2_3)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 109; Napoli: 12; totale: 178</title>BELLO/BELLA</text>
+<defs><clipPath id="kit2_4"><rect x="1806" y="692" width="80" height="133"/></clipPath></defs>
+<text x="698" y="811" font-family="DejaVu Sans" font-size="160" font-weight="bold" fill="#A4528A" clip-path="url(#kit2_4)"><title>Roma: 34; Perugia: 5; Bari: 18; Pisa: 109; Napoli: 12; totale: 178</title>BELLO/BELLA</text>
+<defs><clipPath id="kit3_0"><rect x="843" y="1185" width="390" height="78"/></clipPath></defs>
+<text x="843" y="1262" font-family="DejaVu Sans" font-size="103" font-weight="bold" fill="#234A8C" clip-path="url(#kit3_0)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 27; Napoli: 6; totale: 74</title>COINVOLGENTE</text>
+<defs><clipPath id="kit3_1"><rect x="1233" y="1185" width="49" height="78"/></clipPath></defs>
+<text x="843" y="1262" font-family="DejaVu Sans" font-size="103" font-weight="bold" fill="#39754B" clip-path="url(#kit3_1)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 27; Napoli: 6; totale: 74</title>COINVOLGENTE</text>
+<defs><clipPath id="kit3_2"><rect x="1282" y="1185" width="61" height="78"/></clipPath></defs>
+<text x="843" y="1262" font-family="DejaVu Sans" font-size="103" font-weight="bold" fill="#7BBA48" clip-path="url(#kit3_2)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 27; Napoli: 6; totale: 74</title>COINVOLGENTE</text>
+<defs><clipPath id="kit3_3"><rect x="1343" y="1185" width="330" height="78"/></clipPath></defs>
+<text x="843" y="1262" font-family="DejaVu Sans" font-size="103" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit3_3)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 27; Napoli: 6; totale: 74</title>COINVOLGENTE</text>
+<defs><clipPath id="kit3_4"><rect x="1673" y="1185" width="73" height="78"/></clipPath></defs>
+<text x="843" y="1262" font-family="DejaVu Sans" font-size="103" font-weight="bold" fill="#A4528A" clip-path="url(#kit3_4)"><title>Roma: 32; Perugia: 4; Bari: 5; Pisa: 27; Napoli: 6; totale: 74</title>COINVOLGENTE</text>
+<defs><clipPath id="kit4_0"><rect x="969" y="589" width="239" height="84"/></clipPath></defs>
+<text x="969" y="664" font-family="DejaVu Sans" font-size="100" font-weight="bold" fill="#234A8C" clip-path="url(#kit4_0)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 39; Napoli: 2; totale: 69</title>ISTRUTTIVO/A</text>
+<defs><clipPath id="kit4_1"><rect x="1208" y="589" width="45" height="84"/></clipPath></defs>
+<text x="969" y="664" font-family="DejaVu Sans" font-size="100" font-weight="bold" fill="#39754B" clip-path="url(#kit4_1)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 39; Napoli: 2; totale: 69</title>ISTRUTTIVO/A</text>
+<defs><clipPath id="kit4_2"><rect x="1253" y="589" width="34" height="84"/></clipPath></defs>
+<text x="969" y="664" font-family="DejaVu Sans" font-size="100" font-weight="bold" fill="#7BBA48" clip-path="url(#kit4_2)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 39; Napoli: 2; totale: 69</title>ISTRUTTIVO/A</text>
+<defs><clipPath id="kit4_3"><rect x="1287" y="589" width="443" height="84"/></clipPath></defs>
+<text x="969" y="664" font-family="DejaVu Sans" font-size="100" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit4_3)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 39; Napoli: 2; totale: 69</title>ISTRUTTIVO/A</text>
+<defs><clipPath id="kit4_4"><rect x="1730" y="589" width="23" height="84"/></clipPath></defs>
+<text x="969" y="664" font-family="DejaVu Sans" font-size="100" font-weight="bold" fill="#A4528A" clip-path="url(#kit4_4)"><title>Roma: 21; Perugia: 4; Bari: 3; Pisa: 39; Napoli: 2; totale: 69</title>ISTRUTTIVO/A</text>
+<defs><clipPath id="kit5_0"><rect x="1002" y="1283" width="87" height="60"/></clipPath></defs>
+<text x="1002" y="1336" font-family="DejaVu Sans" font-size="72" font-weight="bold" fill="#234A8C" clip-path="url(#kit5_0)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 19; Napoli: 3; totale: 36</title>CURIOSO/A</text>
+<defs><clipPath id="kit5_1"><rect x="1089" y="1283" width="50" height="60"/></clipPath></defs>
+<text x="1002" y="1336" font-family="DejaVu Sans" font-size="72" font-weight="bold" fill="#39754B" clip-path="url(#kit5_1)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 19; Napoli: 3; totale: 36</title>CURIOSO/A</text>
+<defs><clipPath id="kit5_2"><rect x="1139" y="1283" width="38" height="60"/></clipPath></defs>
+<text x="1002" y="1336" font-family="DejaVu Sans" font-size="72" font-weight="bold" fill="#7BBA48" clip-path="url(#kit5_2)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 19; Napoli: 3; totale: 36</title>CURIOSO/A</text>
+<defs><clipPath id="kit5_3"><rect x="1177" y="1283" width="237" height="60"/></clipPath></defs>
+<text x="1002" y="1336" font-family="DejaVu Sans" font-size="72" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit5_3)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 19; Napoli: 3; totale: 36</title>CURIOSO/A</text>
+<defs><clipPath id="kit5_4"><rect x="1414" y="1283" width="37" height="60"/></clipPath></defs>
+<text x="1002" y="1336" font-family="DejaVu Sans" font-size="72" font-weight="bold" fill="#A4528A" clip-path="url(#kit5_4)"><title>Roma: 7; Perugia: 4; Bari: 3; Pisa: 19; Napoli: 3; totale: 36</title>CURIOSO/A</text>
+<defs><clipPath id="kit6_0"><rect x="1004" y="512" width="189" height="59"/></clipPath></defs>
+<text x="1004" y="564" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#234A8C" clip-path="url(#kit6_0)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 14; Napoli: 5; totale: 34</title>EDUCATIVO/A</text>
+<defs><clipPath id="kit6_1"><rect x="1193" y="512" width="47" height="59"/></clipPath></defs>
+<text x="1004" y="564" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#39754B" clip-path="url(#kit6_1)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 14; Napoli: 5; totale: 34</title>EDUCATIVO/A</text>
+<defs><clipPath id="kit6_3"><rect x="1240" y="512" width="221" height="59"/></clipPath></defs>
+<text x="1004" y="564" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit6_3)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 14; Napoli: 5; totale: 34</title>EDUCATIVO/A</text>
+<defs><clipPath id="kit6_4"><rect x="1461" y="512" width="79" height="59"/></clipPath></defs>
+<text x="1004" y="564" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#A4528A" clip-path="url(#kit6_4)"><title>Roma: 12; Perugia: 3; Bari: 0; Pisa: 14; Napoli: 5; totale: 34</title>EDUCATIVO/A</text>
+<defs><clipPath id="kit7_0"><rect x="442" y="621" width="209" height="53"/></clipPath></defs>
+<text x="442" y="673" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#234A8C" clip-path="url(#kit7_0)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 17; Napoli: 2; totale: 34</title>STIMOLANTE</text>
+<defs><clipPath id="kit7_2"><rect x="651" y="621" width="15" height="53"/></clipPath></defs>
+<text x="442" y="673" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#7BBA48" clip-path="url(#kit7_2)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 17; Napoli: 2; totale: 34</title>STIMOLANTE</text>
+<defs><clipPath id="kit7_3"><rect x="666" y="621" width="254" height="53"/></clipPath></defs>
+<text x="442" y="673" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit7_3)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 17; Napoli: 2; totale: 34</title>STIMOLANTE</text>
+<defs><clipPath id="kit7_4"><rect x="920" y="621" width="30" height="53"/></clipPath></defs>
+<text x="442" y="673" font-family="DejaVu Sans" font-size="70" font-weight="bold" fill="#A4528A" clip-path="url(#kit7_4)"><title>Roma: 14; Perugia: 0; Bari: 1; Pisa: 17; Napoli: 2; totale: 34</title>STIMOLANTE</text>
+<defs><clipPath id="kit8_0"><rect x="986" y="1362" width="34" height="58"/></clipPath></defs>
+<text x="986" y="1413" font-family="DejaVu Sans" font-size="69" font-weight="bold" fill="#234A8C" clip-path="url(#kit8_0)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 28; Napoli: 2; totale: 33</title>SCIENTIFICO/A</text>
+<defs><clipPath id="kit8_2"><rect x="1020" y="1362" width="18" height="58"/></clipPath></defs>
+<text x="986" y="1413" font-family="DejaVu Sans" font-size="69" font-weight="bold" fill="#7BBA48" clip-path="url(#kit8_2)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 28; Napoli: 2; totale: 33</title>SCIENTIFICO/A</text>
+<defs><clipPath id="kit8_3"><rect x="1038" y="1362" width="481" height="58"/></clipPath></defs>
+<text x="986" y="1413" font-family="DejaVu Sans" font-size="69" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit8_3)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 28; Napoli: 2; totale: 33</title>SCIENTIFICO/A</text>
+<defs><clipPath id="kit8_4"><rect x="1519" y="1362" width="34" height="58"/></clipPath></defs>
+<text x="986" y="1413" font-family="DejaVu Sans" font-size="69" font-weight="bold" fill="#A4528A" clip-path="url(#kit8_4)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 28; Napoli: 2; totale: 33</title>SCIENTIFICO/A</text>
+<defs><clipPath id="kit9_0"><rect x="1473" y="1284" width="95" height="55"/></clipPath></defs>
+<text x="1473" y="1333" font-family="DejaVu Sans" font-size="66" font-weight="bold" fill="#234A8C" clip-path="url(#kit9_0)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 15; Napoli: 4; totale: 30</title>INTERATTIVO/A</text>
+<defs><clipPath id="kit9_1"><rect x="1568" y="1284" width="38" height="55"/></clipPath></defs>
+<text x="1473" y="1333" font-family="DejaVu Sans" font-size="66" font-weight="bold" fill="#39754B" clip-path="url(#kit9_1)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 15; Napoli: 4; totale: 30</title>INTERATTIVO/A</text>
+<defs><clipPath id="kit9_2"><rect x="1606" y="1284" width="76" height="55"/></clipPath></defs>
+<text x="1473" y="1333" font-family="DejaVu Sans" font-size="66" font-weight="bold" fill="#7BBA48" clip-path="url(#kit9_2)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 15; Napoli: 4; totale: 30</title>INTERATTIVO/A</text>
+<defs><clipPath id="kit9_3"><rect x="1682" y="1284" width="284" height="55"/></clipPath></defs>
+<text x="1473" y="1333" font-family="DejaVu Sans" font-size="66" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit9_3)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 15; Napoli: 4; totale: 30</title>INTERATTIVO/A</text>
+<defs><clipPath id="kit9_4"><rect x="1966" y="1284" width="76" height="55"/></clipPath></defs>
+<text x="1473" y="1333" font-family="DejaVu Sans" font-size="66" font-weight="bold" fill="#A4528A" clip-path="url(#kit9_4)"><title>Roma: 5; Perugia: 2; Bari: 4; Pisa: 15; Napoli: 4; totale: 30</title>INTERATTIVO/A</text>
+<defs><clipPath id="kit10_0"><rect x="1071" y="442" width="56" height="51"/></clipPath></defs>
+<text x="1071" y="487" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#234A8C" clip-path="url(#kit10_0)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 17; Napoli: 1; totale: 26</title>BELLISSIMO/A</text>
+<defs><clipPath id="kit10_1"><rect x="1127" y="442" width="55" height="51"/></clipPath></defs>
+<text x="1071" y="487" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#39754B" clip-path="url(#kit10_1)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 17; Napoli: 1; totale: 26</title>BELLISSIMO/A</text>
+<defs><clipPath id="kit10_2"><rect x="1182" y="442" width="38" height="51"/></clipPath></defs>
+<text x="1071" y="487" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#7BBA48" clip-path="url(#kit10_2)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 17; Napoli: 1; totale: 26</title>BELLISSIMO/A</text>
+<defs><clipPath id="kit10_3"><rect x="1220" y="442" width="315" height="51"/></clipPath></defs>
+<text x="1071" y="487" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit10_3)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 17; Napoli: 1; totale: 26</title>BELLISSIMO/A</text>
+<defs><clipPath id="kit10_4"><rect x="1535" y="442" width="19" height="51"/></clipPath></defs>
+<text x="1071" y="487" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#A4528A" clip-path="url(#kit10_4)"><title>Roma: 3; Perugia: 3; Bari: 2; Pisa: 17; Napoli: 1; totale: 26</title>BELLISSIMO/A</text>
+<defs><clipPath id="kit11_0"><rect x="1561" y="513" width="226" height="51"/></clipPath></defs>
+<text x="1561" y="558" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#234A8C" clip-path="url(#kit11_0)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 8; Napoli: 1; totale: 26</title>SIMPATICO/A</text>
+<defs><clipPath id="kit11_1"><rect x="1787" y="513" width="34" height="51"/></clipPath></defs>
+<text x="1561" y="558" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#39754B" clip-path="url(#kit11_1)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 8; Napoli: 1; totale: 26</title>SIMPATICO/A</text>
+<defs><clipPath id="kit11_2"><rect x="1821" y="513" width="35" height="51"/></clipPath></defs>
+<text x="1561" y="558" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#7BBA48" clip-path="url(#kit11_2)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 8; Napoli: 1; totale: 26</title>SIMPATICO/A</text>
+<defs><clipPath id="kit11_3"><rect x="1856" y="513" width="139" height="51"/></clipPath></defs>
+<text x="1561" y="558" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit11_3)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 8; Napoli: 1; totale: 26</title>SIMPATICO/A</text>
+<defs><clipPath id="kit11_4"><rect x="1995" y="513" width="17" height="51"/></clipPath></defs>
+<text x="1561" y="558" font-family="DejaVu Sans" font-size="61" font-weight="bold" fill="#A4528A" clip-path="url(#kit11_4)"><title>Roma: 13; Perugia: 2; Bari: 2; Pisa: 8; Napoli: 1; totale: 26</title>SIMPATICO/A</text>
+<defs><clipPath id="kit12_0"><rect x="1766" y="1188" width="66" height="50"/></clipPath></defs>
+<text x="1766" y="1233" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#234A8C" clip-path="url(#kit12_0)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 13; Napoli: 0; totale: 25</title>CARINO/A</text>
+<defs><clipPath id="kit12_1"><rect x="1832" y="1188" width="78" height="50"/></clipPath></defs>
+<text x="1766" y="1233" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#39754B" clip-path="url(#kit12_1)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 13; Napoli: 0; totale: 25</title>CARINO/A</text>
+<defs><clipPath id="kit12_2"><rect x="1910" y="1188" width="13" height="50"/></clipPath></defs>
+<text x="1766" y="1233" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#7BBA48" clip-path="url(#kit12_2)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 13; Napoli: 0; totale: 25</title>CARINO/A</text>
+<defs><clipPath id="kit12_3"><rect x="1923" y="1188" width="171" height="50"/></clipPath></defs>
+<text x="1766" y="1233" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit12_3)"><title>Roma: 5; Perugia: 6; Bari: 1; Pisa: 13; Napoli: 0; totale: 25</title>CARINO/A</text>
+<defs><clipPath id="kit13_0"><rect x="403" y="548" width="153" height="50"/></clipPath></defs>
+<text x="403" y="593" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#234A8C" clip-path="url(#kit13_0)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 16; Napoli: 1; totale: 25</title>INFORMATIVO/A</text>
+<defs><clipPath id="kit13_1"><rect x="556" y="548" width="21" height="50"/></clipPath></defs>
+<text x="403" y="593" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#39754B" clip-path="url(#kit13_1)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 16; Napoli: 1; totale: 25</title>INFORMATIVO/A</text>
+<defs><clipPath id="kit13_3"><rect x="577" y="548" width="349" height="50"/></clipPath></defs>
+<text x="403" y="593" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit13_3)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 16; Napoli: 1; totale: 25</title>INFORMATIVO/A</text>
+<defs><clipPath id="kit13_4"><rect x="926" y="548" width="22" height="50"/></clipPath></defs>
+<text x="403" y="593" font-family="DejaVu Sans" font-size="60" font-weight="bold" fill="#A4528A" clip-path="url(#kit13_4)"><title>Roma: 7; Perugia: 1; Bari: 0; Pisa: 16; Napoli: 1; totale: 25</title>INFORMATIVO/A</text>
+<defs><clipPath id="kit14_0"><rect x="1782" y="625" width="50" height="49"/></clipPath></defs>
+<text x="1782" y="673" font-family="DejaVu Sans" font-size="52" font-weight="bold" fill="#234A8C" clip-path="url(#kit14_0)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 9; Napoli: 1; totale: 19</title>CURIOSITÀ</text>
+<defs><clipPath id="kit14_1"><rect x="1832" y="625" width="16" height="49"/></clipPath></defs>
+<text x="1782" y="673" font-family="DejaVu Sans" font-size="52" font-weight="bold" fill="#39754B" clip-path="url(#kit14_1)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 9; Napoli: 1; totale: 19</title>CURIOSITÀ</text>
+<defs><clipPath id="kit14_2"><rect x="1848" y="625" width="83" height="49"/></clipPath></defs>
+<text x="1782" y="673" font-family="DejaVu Sans" font-size="52" font-weight="bold" fill="#7BBA48" clip-path="url(#kit14_2)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 9; Napoli: 1; totale: 19</title>CURIOSITÀ</text>
+<defs><clipPath id="kit14_3"><rect x="1931" y="625" width="148" height="49"/></clipPath></defs>
+<text x="1782" y="673" font-family="DejaVu Sans" font-size="52" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit14_3)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 9; Napoli: 1; totale: 19</title>CURIOSITÀ</text>
+<defs><clipPath id="kit14_4"><rect x="2079" y="625" width="17" height="49"/></clipPath></defs>
+<text x="1782" y="673" font-family="DejaVu Sans" font-size="52" font-weight="bold" fill="#A4528A" clip-path="url(#kit14_4)"><title>Roma: 3; Perugia: 1; Bari: 5; Pisa: 9; Napoli: 1; totale: 19</title>CURIOSITÀ</text>
+<defs><clipPath id="kit15_0"><rect x="441" y="1189" width="102" height="35"/></clipPath></defs>
+<text x="441" y="1224" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#234A8C" clip-path="url(#kit15_0)"><title>Roma: 4; Perugia: 0; Bari: 0; Pisa: 11; Napoli: 0; totale: 15</title>EMOZIONANTE</text>
+<defs><clipPath id="kit15_3"><rect x="543" y="1189" width="279" height="35"/></clipPath></defs>
+<text x="441" y="1224" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit15_3)"><title>Roma: 4; Perugia: 0; Bari: 0; Pisa: 11; Napoli: 0; totale: 15</title>EMOZIONANTE</text>
+<defs><clipPath id="kit16_1"><rect x="1906" y="775" width="20" height="39"/></clipPath></defs>
+<text x="1906" y="810" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#39754B" clip-path="url(#kit16_1)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 13; Napoli: 0; totale: 15</title>PIACIUTO/A</text>
+<defs><clipPath id="kit16_2"><rect x="1926" y="775" width="20" height="39"/></clipPath></defs>
+<text x="1906" y="810" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#7BBA48" clip-path="url(#kit16_2)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 13; Napoli: 0; totale: 15</title>PIACIUTO/A</text>
+<defs><clipPath id="kit16_3"><rect x="1946" y="775" width="258" height="39"/></clipPath></defs>
+<text x="1906" y="810" font-family="DejaVu Sans" font-size="46" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit16_3)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 13; Napoli: 0; totale: 15</title>PIACIUTO/A</text>
+<defs><clipPath id="kit17_0"><rect x="586" y="1281" width="159" height="38"/></clipPath></defs>
+<text x="586" y="1315" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#234A8C" clip-path="url(#kit17_0)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 6; Napoli: 2; totale: 14</title>FANTASTICO/A</text>
+<defs><clipPath id="kit17_3"><rect x="745" y="1281" width="160" height="38"/></clipPath></defs>
+<text x="586" y="1315" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit17_3)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 6; Napoli: 2; totale: 14</title>FANTASTICO/A</text>
+<defs><clipPath id="kit17_4"><rect x="905" y="1281" width="53" height="38"/></clipPath></defs>
+<text x="586" y="1315" font-family="DejaVu Sans" font-size="45" font-weight="bold" fill="#A4528A" clip-path="url(#kit17_4)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 6; Napoli: 2; totale: 14</title>FANTASTICO/A</text>
+<defs><clipPath id="kit18_0"><rect x="338" y="773" width="183" height="36"/></clipPath></defs>
+<text x="338" y="805" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#234A8C" clip-path="url(#kit18_0)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 0; totale: 13</title>FORMATIVO/A</text>
+<defs><clipPath id="kit18_1"><rect x="521" y="773" width="26" height="36"/></clipPath></defs>
+<text x="338" y="805" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#39754B" clip-path="url(#kit18_1)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 0; totale: 13</title>FORMATIVO/A</text>
+<defs><clipPath id="kit18_2"><rect x="547" y="773" width="26" height="36"/></clipPath></defs>
+<text x="338" y="805" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#7BBA48" clip-path="url(#kit18_2)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 0; totale: 13</title>FORMATIVO/A</text>
+<defs><clipPath id="kit18_3"><rect x="573" y="773" width="105" height="36"/></clipPath></defs>
+<text x="338" y="805" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit18_3)"><title>Roma: 7; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 0; totale: 13</title>FORMATIVO/A</text>
+<defs><clipPath id="kit19_0"><rect x="1911" y="718" width="121" height="32"/></clipPath></defs>
+<text x="1911" y="750" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#234A8C" clip-path="url(#kit19_0)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 5; Napoli: 2; totale: 13</title>ORIGINALE</text>
+<defs><clipPath id="kit19_3"><rect x="2032" y="718" width="101" height="32"/></clipPath></defs>
+<text x="1911" y="750" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit19_3)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 5; Napoli: 2; totale: 13</title>ORIGINALE</text>
+<defs><clipPath id="kit19_4"><rect x="2133" y="718" width="40" height="32"/></clipPath></defs>
+<text x="1911" y="750" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#A4528A" clip-path="url(#kit19_4)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 5; Napoli: 2; totale: 13</title>ORIGINALE</text>
+<defs><clipPath id="kit20_0"><rect x="1964" y="1042" width="66" height="32"/></clipPath></defs>
+<text x="1964" y="1074" font-family="DejaVu Sans" font-size="42" font-weight="bold" fill="#234A8C" clip-path="url(#kit20_0)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 3; totale: 12</title>PIACEVOLE</text>
+<defs><clipPath id="kit20_1"><rect x="2030" y="1042" width="22" height="32"/></clipPath></defs>
+<text x="1964" y="1074" font-family="DejaVu Sans" font-size="42" font-weight="bold" fill="#39754B" clip-path="url(#kit20_1)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 3; totale: 12</title>PIACEVOLE</text>
+<defs><clipPath id="kit20_2"><rect x="2052" y="1042" width="22" height="32"/></clipPath></defs>
+<text x="1964" y="1074" font-family="DejaVu Sans" font-size="42" font-weight="bold" fill="#7BBA48" clip-path="url(#kit20_2)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 3; totale: 12</title>PIACEVOLE</text>
+<defs><clipPath id="kit20_3"><rect x="2074" y="1042" width="89" height="32"/></clipPath></defs>
+<text x="1964" y="1074" font-family="DejaVu Sans" font-size="42" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit20_3)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 3; totale: 12</title>PIACEVOLE</text>
+<defs><clipPath id="kit20_4"><rect x="2163" y="1042" width="66" height="32"/></clipPath></defs>
+<text x="1964" y="1074" font-family="DejaVu Sans" font-size="42" font-weight="bold" fill="#A4528A" clip-path="url(#kit20_4)"><title>Roma: 3; Perugia: 1; Bari: 1; Pisa: 4; Napoli: 3; totale: 12</title>PIACEVOLE</text>
+<defs><clipPath id="kit21_0"><rect x="289" y="1048" width="155" height="30"/></clipPath></defs>
+<text x="289" y="1078" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#234A8C" clip-path="url(#kit21_0)"><title>Roma: 5; Perugia: 1; Bari: 0; Pisa: 5; Napoli: 0; totale: 11</title>AFFASCINANTE</text>
+<defs><clipPath id="kit21_1"><rect x="444" y="1048" width="30" height="30"/></clipPath></defs>
+<text x="289" y="1078" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#39754B" clip-path="url(#kit21_1)"><title>Roma: 5; Perugia: 1; Bari: 0; Pisa: 5; Napoli: 0; totale: 11</title>AFFASCINANTE</text>
+<defs><clipPath id="kit21_3"><rect x="474" y="1048" width="155" height="30"/></clipPath></defs>
+<text x="289" y="1078" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit21_3)"><title>Roma: 5; Perugia: 1; Bari: 0; Pisa: 5; Napoli: 0; totale: 11</title>AFFASCINANTE</text>
+<defs><clipPath id="kit22_0"><rect x="349" y="704" width="120" height="34"/></clipPath></defs>
+<text x="349" y="734" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#234A8C" clip-path="url(#kit22_0)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; Napoli: 2; totale: 11</title>INNOVATIVO/A</text>
+<defs><clipPath id="kit22_1"><rect x="469" y="704" width="30" height="34"/></clipPath></defs>
+<text x="349" y="734" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#39754B" clip-path="url(#kit22_1)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; Napoli: 2; totale: 11</title>INNOVATIVO/A</text>
+<defs><clipPath id="kit22_2"><rect x="499" y="704" width="60" height="34"/></clipPath></defs>
+<text x="349" y="734" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#7BBA48" clip-path="url(#kit22_2)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; Napoli: 2; totale: 11</title>INNOVATIVO/A</text>
+<defs><clipPath id="kit22_3"><rect x="559" y="704" width="60" height="34"/></clipPath></defs>
+<text x="349" y="734" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit22_3)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; Napoli: 2; totale: 11</title>INNOVATIVO/A</text>
+<defs><clipPath id="kit22_4"><rect x="619" y="704" width="60" height="34"/></clipPath></defs>
+<text x="349" y="734" font-family="DejaVu Sans" font-size="40" font-weight="bold" fill="#A4528A" clip-path="url(#kit22_4)"><title>Roma: 4; Perugia: 1; Bari: 2; Pisa: 2; Napoli: 2; totale: 11</title>INNOVATIVO/A</text>
+<defs><clipPath id="kit23_0"><rect x="683" y="495" width="175" height="32"/></clipPath></defs>
+<text x="683" y="524" font-family="DejaVu Sans" font-size="38" font-weight="bold" fill="#234A8C" clip-path="url(#kit23_0)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 4; Napoli: 0; totale: 10</title>IMMERSIVO/A</text>
+<defs><clipPath id="kit23_3"><rect x="858" y="495" width="116" height="32"/></clipPath></defs>
+<text x="683" y="524" font-family="DejaVu Sans" font-size="38" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit23_3)"><title>Roma: 6; Perugia: 0; Bari: 0; Pisa: 4; Napoli: 0; totale: 10</title>IMMERSIVO/A</text>
+<defs><clipPath id="kit24_0"><rect x="1967" y="1104" width="60" height="32"/></clipPath></defs>
+<text x="1967" y="1133" font-family="DejaVu Sans" font-size="38" font-weight="bold" fill="#234A8C" clip-path="url(#kit24_0)"><title>Roma: 3; Perugia: 0; Bari: 2; Pisa: 5; Napoli: 0; totale: 10</title>NUOVO/A</text>
+<defs><clipPath id="kit24_2"><rect x="2027" y="1104" width="40" height="32"/></clipPath></defs>
+<text x="1967" y="1133" font-family="DejaVu Sans" font-size="38" font-weight="bold" fill="#7BBA48" clip-path="url(#kit24_2)"><title>Roma: 3; Perugia: 0; Bari: 2; Pisa: 5; Napoli: 0; totale: 10</title>NUOVO/A</text>
+<defs><clipPath id="kit24_3"><rect x="2067" y="1104" width="100" height="32"/></clipPath></defs>
+<text x="1967" y="1133" font-family="DejaVu Sans" font-size="38" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit24_3)"><title>Roma: 3; Perugia: 0; Bari: 2; Pisa: 5; Napoli: 0; totale: 10</title>NUOVO/A</text>
+<defs><clipPath id="kit25_2"><rect x="444" y="1104" width="43" height="26"/></clipPath></defs>
+<text x="444" y="1130" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#7BBA48" clip-path="url(#kit25_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 6; Napoli: 1; totale: 9</title>DIFFICILE</text>
+<defs><clipPath id="kit25_3"><rect x="487" y="1104" width="129" height="26"/></clipPath></defs>
+<text x="444" y="1130" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit25_3)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 6; Napoli: 1; totale: 9</title>DIFFICILE</text>
+<defs><clipPath id="kit25_4"><rect x="616" y="1104" width="21" height="26"/></clipPath></defs>
+<text x="444" y="1130" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#A4528A" clip-path="url(#kit25_4)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 6; Napoli: 1; totale: 9</title>DIFFICILE</text>
+<defs><clipPath id="kit26_0"><rect x="1584" y="1361" width="24" height="26"/></clipPath></defs>
+<text x="1584" y="1387" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#234A8C" clip-path="url(#kit26_0)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 6; Napoli: 0; totale: 9</title>IMPARARE</text>
+<defs><clipPath id="kit26_1"><rect x="1608" y="1361" width="23" height="26"/></clipPath></defs>
+<text x="1584" y="1387" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#39754B" clip-path="url(#kit26_1)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 6; Napoli: 0; totale: 9</title>IMPARARE</text>
+<defs><clipPath id="kit26_2"><rect x="1631" y="1361" width="24" height="26"/></clipPath></defs>
+<text x="1584" y="1387" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#7BBA48" clip-path="url(#kit26_2)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 6; Napoli: 0; totale: 9</title>IMPARARE</text>
+<defs><clipPath id="kit26_3"><rect x="1655" y="1361" width="141" height="26"/></clipPath></defs>
+<text x="1584" y="1387" font-family="DejaVu Sans" font-size="36" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit26_3)"><title>Roma: 1; Perugia: 1; Bari: 1; Pisa: 6; Napoli: 0; totale: 9</title>IMPARARE</text>
+<defs><clipPath id="kit27_0"><rect x="626" y="1340" width="202" height="25"/></clipPath></defs>
+<text x="626" y="1365" font-family="DejaVu Sans" font-size="34" font-weight="bold" fill="#234A8C" clip-path="url(#kit27_0)"><title>Roma: 5; Perugia: 0; Bari: 1; Pisa: 2; Napoli: 0; totale: 8</title>ENTUSIASMANTE</text>
+<defs><clipPath id="kit27_2"><rect x="828" y="1340" width="40" height="25"/></clipPath></defs>
+<text x="626" y="1365" font-family="DejaVu Sans" font-size="34" font-weight="bold" fill="#7BBA48" clip-path="url(#kit27_2)"><title>Roma: 5; Perugia: 0; Bari: 1; Pisa: 2; Napoli: 0; totale: 8</title>ENTUSIASMANTE</text>
+<defs><clipPath id="kit27_3"><rect x="868" y="1340" width="81" height="25"/></clipPath></defs>
+<text x="626" y="1365" font-family="DejaVu Sans" font-size="34" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit27_3)"><title>Roma: 5; Perugia: 0; Bari: 1; Pisa: 2; Napoli: 0; totale: 8</title>ENTUSIASMANTE</text>
+<defs><clipPath id="kit28_0"><rect x="1609" y="467" width="33" height="26"/></clipPath></defs>
+<text x="1609" y="490" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit28_0)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 4; Napoli: 1; totale: 7</title>DIDATTICO/A</text>
+<defs><clipPath id="kit28_2"><rect x="1642" y="467" width="34" height="26"/></clipPath></defs>
+<text x="1609" y="490" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit28_2)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 4; Napoli: 1; totale: 7</title>DIDATTICO/A</text>
+<defs><clipPath id="kit28_3"><rect x="1676" y="467" width="134" height="26"/></clipPath></defs>
+<text x="1609" y="490" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit28_3)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 4; Napoli: 1; totale: 7</title>DIDATTICO/A</text>
+<defs><clipPath id="kit28_4"><rect x="1810" y="467" width="33" height="26"/></clipPath></defs>
+<text x="1609" y="490" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#A4528A" clip-path="url(#kit28_4)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 4; Napoli: 1; totale: 7</title>DIDATTICO/A</text>
+<defs><clipPath id="kit29_0"><rect x="1829" y="584" width="18" height="23"/></clipPath></defs>
+<text x="1829" y="607" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit29_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 1; totale: 7</title>FACILE</text>
+<defs><clipPath id="kit29_1"><rect x="1847" y="584" width="17" height="23"/></clipPath></defs>
+<text x="1829" y="607" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#39754B" clip-path="url(#kit29_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 1; totale: 7</title>FACILE</text>
+<defs><clipPath id="kit29_3"><rect x="1864" y="584" width="71" height="23"/></clipPath></defs>
+<text x="1829" y="607" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit29_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 1; totale: 7</title>FACILE</text>
+<defs><clipPath id="kit29_4"><rect x="1935" y="584" width="18" height="23"/></clipPath></defs>
+<text x="1829" y="607" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#A4528A" clip-path="url(#kit29_4)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 1; totale: 7</title>FACILE</text>
+<defs><clipPath id="kit30_0"><rect x="800" y="451" width="67" height="26"/></clipPath></defs>
+<text x="800" y="474" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit30_0)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; Napoli: 2; totale: 7</title>STUPENDO/A</text>
+<defs><clipPath id="kit30_1"><rect x="867" y="451" width="33" height="26"/></clipPath></defs>
+<text x="800" y="474" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#39754B" clip-path="url(#kit30_1)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; Napoli: 2; totale: 7</title>STUPENDO/A</text>
+<defs><clipPath id="kit30_2"><rect x="900" y="451" width="67" height="26"/></clipPath></defs>
+<text x="800" y="474" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#7BBA48" clip-path="url(#kit30_2)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; Napoli: 2; totale: 7</title>STUPENDO/A</text>
+<defs><clipPath id="kit30_4"><rect x="967" y="451" width="67" height="26"/></clipPath></defs>
+<text x="800" y="474" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#A4528A" clip-path="url(#kit30_4)"><title>Roma: 2; Perugia: 1; Bari: 2; Pisa: 0; Napoli: 2; totale: 7</title>STUPENDO/A</text>
+<defs><clipPath id="kit31_0"><rect x="1289" y="398" width="65" height="26"/></clipPath></defs>
+<text x="1289" y="421" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#234A8C" clip-path="url(#kit31_0)"><title>Roma: 3; Perugia: 2; Bari: 0; Pisa: 2; Napoli: 0; totale: 7</title>UNICO/A</text>
+<defs><clipPath id="kit31_1"><rect x="1354" y="398" width="44" height="26"/></clipPath></defs>
+<text x="1289" y="421" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#39754B" clip-path="url(#kit31_1)"><title>Roma: 3; Perugia: 2; Bari: 0; Pisa: 2; Napoli: 0; totale: 7</title>UNICO/A</text>
+<defs><clipPath id="kit31_3"><rect x="1398" y="398" width="43" height="26"/></clipPath></defs>
+<text x="1289" y="421" font-family="DejaVu Sans" font-size="32" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit31_3)"><title>Roma: 3; Perugia: 2; Bari: 0; Pisa: 2; Napoli: 0; totale: 7</title>UNICO/A</text>
+<defs><clipPath id="kit32_0"><rect x="1116" y="1439" width="137" height="21"/></clipPath></defs>
+<text x="1116" y="1460" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#234A8C" clip-path="url(#kit32_0)"><title>Roma: 3; Perugia: 0; Bari: 0; Pisa: 2; Napoli: 1; totale: 6</title>APPASSIONANTE</text>
+<defs><clipPath id="kit32_3"><rect x="1253" y="1439" width="91" height="21"/></clipPath></defs>
+<text x="1116" y="1460" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit32_3)"><title>Roma: 3; Perugia: 0; Bari: 0; Pisa: 2; Napoli: 1; totale: 6</title>APPASSIONANTE</text>
+<defs><clipPath id="kit32_4"><rect x="1344" y="1439" width="46" height="21"/></clipPath></defs>
+<text x="1116" y="1460" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#A4528A" clip-path="url(#kit32_4)"><title>Roma: 3; Perugia: 0; Bari: 0; Pisa: 2; Napoli: 1; totale: 6</title>APPASSIONANTE</text>
+<defs><clipPath id="kit33_0"><rect x="602" y="1242" width="34" height="21"/></clipPath></defs>
+<text x="602" y="1263" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#234A8C" clip-path="url(#kit33_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 0; totale: 6</title>AVVINCENTE</text>
+<defs><clipPath id="kit33_1"><rect x="636" y="1242" width="35" height="21"/></clipPath></defs>
+<text x="602" y="1263" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#39754B" clip-path="url(#kit33_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 0; totale: 6</title>AVVINCENTE</text>
+<defs><clipPath id="kit33_3"><rect x="671" y="1242" width="137" height="21"/></clipPath></defs>
+<text x="602" y="1263" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit33_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 4; Napoli: 0; totale: 6</title>AVVINCENTE</text>
+<defs><clipPath id="kit34_0"><rect x="1018" y="399" width="77" height="21"/></clipPath></defs>
+<text x="1018" y="420" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#234A8C" clip-path="url(#kit34_0)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 3; Napoli: 0; totale: 6</title>INTELLIGENTE</text>
+<defs><clipPath id="kit34_2"><rect x="1095" y="399" width="38" height="21"/></clipPath></defs>
+<text x="1018" y="420" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#7BBA48" clip-path="url(#kit34_2)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 3; Napoli: 0; totale: 6</title>INTELLIGENTE</text>
+<defs><clipPath id="kit34_3"><rect x="1133" y="399" width="115" height="21"/></clipPath></defs>
+<text x="1018" y="420" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit34_3)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 3; Napoli: 0; totale: 6</title>INTELLIGENTE</text>
+<defs><clipPath id="kit35_2"><rect x="791" y="1386" width="55" height="24"/></clipPath></defs>
+<text x="791" y="1407" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#7BBA48" clip-path="url(#kit35_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 2; totale: 6</title>NOIOSO/A</text>
+<defs><clipPath id="kit35_3"><rect x="846" y="1386" width="55" height="24"/></clipPath></defs>
+<text x="791" y="1407" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit35_3)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 2; totale: 6</title>NOIOSO/A</text>
+<defs><clipPath id="kit35_4"><rect x="901" y="1386" width="55" height="24"/></clipPath></defs>
+<text x="791" y="1407" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#A4528A" clip-path="url(#kit35_4)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 2; totale: 6</title>NOIOSO/A</text>
+<defs><clipPath id="kit36_0"><rect x="1413" y="1438" width="37" height="21"/></clipPath></defs>
+<text x="1413" y="1459" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#234A8C" clip-path="url(#kit36_0)"><title>Roma: 1; Perugia: 2; Bari: 0; Pisa: 3; Napoli: 0; totale: 6</title>PARTICOLARE</text>
+<defs><clipPath id="kit36_1"><rect x="1450" y="1438" width="75" height="21"/></clipPath></defs>
+<text x="1413" y="1459" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#39754B" clip-path="url(#kit36_1)"><title>Roma: 1; Perugia: 2; Bari: 0; Pisa: 3; Napoli: 0; totale: 6</title>PARTICOLARE</text>
+<defs><clipPath id="kit36_3"><rect x="1525" y="1438" width="112" height="21"/></clipPath></defs>
+<text x="1413" y="1459" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit36_3)"><title>Roma: 1; Perugia: 2; Bari: 0; Pisa: 3; Napoli: 0; totale: 6</title>PARTICOLARE</text>
+<defs><clipPath id="kit37_0"><rect x="465" y="1149" width="68" height="22"/></clipPath></defs>
+<text x="465" y="1169" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#234A8C" clip-path="url(#kit37_0)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 3; Napoli: 0; totale: 5</title>GIOCOSO/A</text>
+<defs><clipPath id="kit37_3"><rect x="533" y="1149" width="103" height="22"/></clipPath></defs>
+<text x="465" y="1169" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit37_3)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 3; Napoli: 0; totale: 5</title>GIOCOSO/A</text>
+<defs><clipPath id="kit38_0"><rect x="1480" y="402" width="54" height="20"/></clipPath></defs>
+<text x="1480" y="422" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#234A8C" clip-path="url(#kit38_0)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 0; totale: 5</title>INDIMENTICABILE</text>
+<defs><clipPath id="kit38_2"><rect x="1534" y="402" width="107" height="20"/></clipPath></defs>
+<text x="1480" y="422" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#7BBA48" clip-path="url(#kit38_2)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 0; totale: 5</title>INDIMENTICABILE</text>
+<defs><clipPath id="kit38_3"><rect x="1641" y="402" width="107" height="20"/></clipPath></defs>
+<text x="1480" y="422" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit38_3)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 0; totale: 5</title>INDIMENTICABILE</text>
+<defs><clipPath id="kit39_0"><rect x="1660" y="1409" width="23" height="25"/></clipPath></defs>
+<text x="1660" y="1434" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#234A8C" clip-path="url(#kit39_0)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 0; totale: 5</title>NOVITÀ</text>
+<defs><clipPath id="kit39_2"><rect x="1683" y="1409" width="47" height="25"/></clipPath></defs>
+<text x="1660" y="1434" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#7BBA48" clip-path="url(#kit39_2)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 0; totale: 5</title>NOVITÀ</text>
+<defs><clipPath id="kit39_3"><rect x="1730" y="1409" width="46" height="25"/></clipPath></defs>
+<text x="1660" y="1434" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit39_3)"><title>Roma: 1; Perugia: 0; Bari: 2; Pisa: 2; Napoli: 0; totale: 5</title>NOVITÀ</text>
+<defs><clipPath id="kit40_0"><rect x="904" y="1446" width="48" height="20"/></clipPath></defs>
+<text x="904" y="1464" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#234A8C" clip-path="url(#kit40_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 2; Napoli: 0; totale: 4</title>COMPLESSO/A</text>
+<defs><clipPath id="kit40_1"><rect x="952" y="1446" width="48" height="20"/></clipPath></defs>
+<text x="904" y="1464" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#39754B" clip-path="url(#kit40_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 2; Napoli: 0; totale: 4</title>COMPLESSO/A</text>
+<defs><clipPath id="kit40_3"><rect x="1000" y="1446" width="97" height="20"/></clipPath></defs>
+<text x="904" y="1464" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit40_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 2; Napoli: 0; totale: 4</title>COMPLESSO/A</text>
+<defs><clipPath id="kit41_3"><rect x="1197" y="1478" width="128" height="20"/></clipPath></defs>
+<text x="1197" y="1496" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit41_3)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 3; Napoli: 1; totale: 4</title>DIVERTITO/A</text>
+<defs><clipPath id="kit41_4"><rect x="1325" y="1478" width="43" height="20"/></clipPath></defs>
+<text x="1197" y="1496" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#A4528A" clip-path="url(#kit41_4)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 3; Napoli: 1; totale: 4</title>DIVERTITO/A</text>
+<defs><clipPath id="kit42_2"><rect x="876" y="408" width="88" height="22"/></clipPath></defs>
+<text x="876" y="430" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#7BBA48" clip-path="url(#kit42_2)"><title>Roma: 0; Perugia: 0; Bari: 3; Pisa: 1; Napoli: 0; totale: 4</title>FELICITÀ</text>
+<defs><clipPath id="kit42_3"><rect x="964" y="408" width="30" height="22"/></clipPath></defs>
+<text x="876" y="430" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit42_3)"><title>Roma: 0; Perugia: 0; Bari: 3; Pisa: 1; Napoli: 0; totale: 4</title>FELICITÀ</text>
+<defs><clipPath id="kit43_0"><rect x="1814" y="1359" width="44" height="20"/></clipPath></defs>
+<text x="1814" y="1377" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#234A8C" clip-path="url(#kit43_0)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; Napoli: 0; totale: 4</title>INCLUSIVO/A</text>
+<defs><clipPath id="kit43_2"><rect x="1858" y="1359" width="43" height="20"/></clipPath></defs>
+<text x="1814" y="1377" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#7BBA48" clip-path="url(#kit43_2)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; Napoli: 0; totale: 4</title>INCLUSIVO/A</text>
+<defs><clipPath id="kit43_3"><rect x="1901" y="1359" width="87" height="20"/></clipPath></defs>
+<text x="1814" y="1377" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit43_3)"><title>Roma: 1; Perugia: 0; Bari: 1; Pisa: 2; Napoli: 0; totale: 4</title>INCLUSIVO/A</text>
+<defs><clipPath id="kit44_0"><rect x="1215" y="362" width="82" height="18"/></clipPath></defs>
+<text x="1215" y="380" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#234A8C" clip-path="url(#kit44_0)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 1; totale: 4</title>INTRIGANTE</text>
+<defs><clipPath id="kit44_2"><rect x="1297" y="362" width="40" height="18"/></clipPath></defs>
+<text x="1215" y="380" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#7BBA48" clip-path="url(#kit44_2)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 1; totale: 4</title>INTRIGANTE</text>
+<defs><clipPath id="kit44_4"><rect x="1337" y="362" width="41" height="18"/></clipPath></defs>
+<text x="1215" y="380" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#A4528A" clip-path="url(#kit44_4)"><title>Roma: 2; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 1; totale: 4</title>INTRIGANTE</text>
+<defs><clipPath id="kit45_0"><rect x="1992" y="588" width="27" height="18"/></clipPath></defs>
+<text x="1992" y="606" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#234A8C" clip-path="url(#kit45_0)"><title>Roma: 2; Perugia: 0; Bari: 2; Pisa: 0; Napoli: 0; totale: 4</title>TOP</text>
+<defs><clipPath id="kit45_2"><rect x="2019" y="588" width="27" height="18"/></clipPath></defs>
+<text x="1992" y="606" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#7BBA48" clip-path="url(#kit45_2)"><title>Roma: 2; Perugia: 0; Bari: 2; Pisa: 0; Napoli: 0; totale: 4</title>TOP</text>
+<defs><clipPath id="kit46_2"><rect x="1416" y="363" width="63" height="17"/></clipPath></defs>
+<text x="1416" y="378" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#7BBA48" clip-path="url(#kit46_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; Napoli: 1; totale: 3</title>ALTERNATIVO/A</text>
+<defs><clipPath id="kit46_3"><rect x="1479" y="363" width="62" height="17"/></clipPath></defs>
+<text x="1416" y="378" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit46_3)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; Napoli: 1; totale: 3</title>ALTERNATIVO/A</text>
+<defs><clipPath id="kit46_4"><rect x="1541" y="363" width="63" height="17"/></clipPath></defs>
+<text x="1416" y="378" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#A4528A" clip-path="url(#kit46_4)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; Napoli: 1; totale: 3</title>ALTERNATIVO/A</text>
+<defs><clipPath id="kit47_1"><rect x="2080" y="1154" width="72" height="15"/></clipPath></defs>
+<text x="2080" y="1169" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#39754B" clip-path="url(#kit47_1)"><title>Roma: 0; Perugia: 1; Bari: 0; Pisa: 2; Napoli: 0; totale: 3</title>COINVOLGIMENTO</text>
+<defs><clipPath id="kit47_3"><rect x="2152" y="1154" width="144" height="15"/></clipPath></defs>
+<text x="2080" y="1169" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit47_3)"><title>Roma: 0; Perugia: 1; Bari: 0; Pisa: 2; Napoli: 0; totale: 3</title>COINVOLGIMENTO</text>
+<defs><clipPath id="kit48_0"><rect x="982" y="364" width="71" height="15"/></clipPath></defs>
+<text x="982" y="379" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#234A8C" clip-path="url(#kit48_0)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>COLLABORAZIONE</text>
+<defs><clipPath id="kit48_1"><rect x="1053" y="364" width="72" height="15"/></clipPath></defs>
+<text x="982" y="379" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#39754B" clip-path="url(#kit48_1)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>COLLABORAZIONE</text>
+<defs><clipPath id="kit48_3"><rect x="1125" y="364" width="71" height="15"/></clipPath></defs>
+<text x="982" y="379" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit48_3)"><title>Roma: 1; Perugia: 1; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>COLLABORAZIONE</text>
+<defs><clipPath id="kit49_1"><rect x="1419" y="1481" width="95" height="17"/></clipPath></defs>
+<text x="1419" y="1496" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#39754B" clip-path="url(#kit49_1)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>CREATIVO/A</text>
+<defs><clipPath id="kit49_3"><rect x="1514" y="1481" width="47" height="17"/></clipPath></defs>
+<text x="1419" y="1496" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit49_3)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>CREATIVO/A</text>
+<defs><clipPath id="kit50_1"><rect x="416" y="1242" width="49" height="17"/></clipPath></defs>
+<text x="416" y="1257" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#39754B" clip-path="url(#kit50_1)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 1; Napoli: 0; totale: 3</title>DINAMICO/A</text>
+<defs><clipPath id="kit50_2"><rect x="465" y="1242" width="48" height="17"/></clipPath></defs>
+<text x="416" y="1257" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#7BBA48" clip-path="url(#kit50_2)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 1; Napoli: 0; totale: 3</title>DINAMICO/A</text>
+<defs><clipPath id="kit50_3"><rect x="513" y="1242" width="49" height="17"/></clipPath></defs>
+<text x="416" y="1257" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit50_3)"><title>Roma: 0; Perugia: 1; Bari: 1; Pisa: 1; Napoli: 0; totale: 3</title>DINAMICO/A</text>
+<defs><clipPath id="kit51_1"><rect x="2116" y="676" width="129" height="17"/></clipPath></defs>
+<text x="2116" y="691" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#39754B" clip-path="url(#kit51_1)"><title>Roma: 0; Perugia: 3; Bari: 0; Pisa: 0; Napoli: 0; totale: 3</title>DIVERSO/A</text>
+<defs><clipPath id="kit52_1"><rect x="341" y="1109" width="53" height="17"/></clipPath></defs>
+<text x="341" y="1124" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#39754B" clip-path="url(#kit52_1)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>FICO/A</text>
+<defs><clipPath id="kit52_3"><rect x="394" y="1109" width="27" height="17"/></clipPath></defs>
+<text x="341" y="1124" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit52_3)"><title>Roma: 0; Perugia: 2; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>FICO/A</text>
+<defs><clipPath id="kit53_3"><rect x="964" y="1485" width="196" height="17"/></clipPath></defs>
+<text x="964" y="1500" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit53_3)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 3; Napoli: 0; totale: 3</title>ORGANIZZATO/A</text>
+<defs><clipPath id="kit54_2"><rect x="680" y="1384" width="59" height="15"/></clipPath></defs>
+<text x="680" y="1399" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#7BBA48" clip-path="url(#kit54_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 1; Napoli: 0; totale: 3</title>PUZZLE</text>
+<defs><clipPath id="kit54_3"><rect x="739" y="1384" width="30" height="15"/></clipPath></defs>
+<text x="680" y="1399" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit54_3)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 1; Napoli: 0; totale: 3</title>PUZZLE</text>
+<defs><clipPath id="kit55_0"><rect x="600" y="449" width="120" height="15"/></clipPath></defs>
+<text x="600" y="464" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#234A8C" clip-path="url(#kit55_0)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>SENSAZIONALE</text>
+<defs><clipPath id="kit55_3"><rect x="720" y="449" width="60" height="15"/></clipPath></defs>
+<text x="600" y="464" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit55_3)"><title>Roma: 2; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 3</title>SENSAZIONALE</text>
+<defs><clipPath id="kit56_0"><rect x="2116" y="1198" width="22" height="15"/></clipPath></defs>
+<text x="2116" y="1213" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#234A8C" clip-path="url(#kit56_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 2; Napoli: 0; totale: 3</title>UTILE</text>
+<defs><clipPath id="kit56_3"><rect x="2138" y="1198" width="44" height="15"/></clipPath></defs>
+<text x="2116" y="1213" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit56_3)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 2; Napoli: 0; totale: 3</title>UTILE</text>
+<defs><clipPath id="kit57_0"><rect x="1864" y="478" width="72" height="12"/></clipPath></defs>
+<text x="1864" y="490" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#234A8C" clip-path="url(#kit57_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 2</title>ACCATTIVANTE</text>
+<defs><clipPath id="kit57_3"><rect x="1936" y="478" width="72" height="12"/></clipPath></defs>
+<text x="1864" y="490" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit57_3)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 2</title>ACCATTIVANTE</text>
+<defs><clipPath id="kit58_2"><rect x="563" y="516" width="45" height="12"/></clipPath></defs>
+<text x="563" y="528" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#7BBA48" clip-path="url(#kit58_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; Napoli: 0; totale: 2</title>CULTURA</text>
+<defs><clipPath id="kit58_3"><rect x="608" y="516" width="45" height="12"/></clipPath></defs>
+<text x="563" y="528" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit58_3)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 1; Napoli: 0; totale: 2</title>CULTURA</text>
+<defs><clipPath id="kit59_2"><rect x="2187" y="1094" width="72" height="12"/></clipPath></defs>
+<text x="2187" y="1106" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#7BBA48" clip-path="url(#kit59_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 1; totale: 2</title>DIVULGAZIONE</text>
+<defs><clipPath id="kit59_4"><rect x="2259" y="1094" width="71" height="12"/></clipPath></defs>
+<text x="2187" y="1106" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#A4528A" clip-path="url(#kit59_4)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 1; totale: 2</title>DIVULGAZIONE</text>
+<defs><clipPath id="kit60_2"><rect x="1778" y="436" width="100" height="12"/></clipPath></defs>
+<text x="1778" y="448" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#7BBA48" clip-path="url(#kit60_2)"><title>Roma: 0; Perugia: 0; Bari: 2; Pisa: 0; Napoli: 0; totale: 2</title>INFANTILE</text>
+<defs><clipPath id="kit61_0"><rect x="778" y="1429" width="48" height="14"/></clipPath></defs>
+<text x="778" y="1441" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#234A8C" clip-path="url(#kit61_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 2</title>OTTIMO/A</text>
+<defs><clipPath id="kit61_3"><rect x="826" y="1429" width="47" height="14"/></clipPath></defs>
+<text x="778" y="1441" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit61_3)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 2</title>OTTIMO/A</text>
+<defs><clipPath id="kit62_3"><rect x="1837" y="1256" width="59" height="10"/></clipPath></defs>
+<text x="1837" y="1265" font-family="DejaVu Sans" font-size="12" font-weight="bold" fill="#5F8FC4" clip-path="url(#kit62_3)"><title>Roma: 0; Perugia: 0; Bari: 0; Pisa: 1; Napoli: 0; totale: 1</title>BUFFO/A</text>
+<defs><clipPath id="kit63_0"><rect x="379" y="1158" width="63" height="10"/></clipPath></defs>
+<text x="379" y="1167" font-family="DejaVu Sans" font-size="12" font-weight="bold" fill="#234A8C" clip-path="url(#kit63_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 0; Napoli: 0; totale: 1</title>BUONO/A</text>
+<defs><clipPath id="kit64_0"><rect x="1612" y="440" width="123" height="9"/></clipPath></defs>
+<text x="1612" y="449" font-family="DejaVu Sans" font-size="12" font-weight="bold" fill="#234A8C" clip-path="url(#kit64_0)"><title>Roma: 1; Perugia: 0; Bari: 0; Pisa: 0; Napoli: 0; totale: 1</title>CONCENTRAZIONE</text>
+<defs><clipPath id="kit65_2"><rect x="2068" y="593" width="60" height="10"/></clipPath></defs>
+<text x="2068" y="602" font-family="DejaVu Sans" font-size="12" font-weight="bold" fill="#7BBA48" clip-path="url(#kit65_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 0; totale: 1</title>CORTO/A</text>
+<defs><clipPath id="kit66_2"><rect x="1976" y="1257" width="77" height="9"/></clipPath></defs>
+<text x="1976" y="1266" font-family="DejaVu Sans" font-size="12" font-weight="bold" fill="#7BBA48" clip-path="url(#kit66_2)"><title>Roma: 0; Perugia: 0; Bari: 1; Pisa: 0; Napoli: 0; totale: 1</title>DELUSIONE</text>
+<defs><clipPath id="kit67_1"><rect x="2223" y="795" width="62" height="10"/></clipPath></defs>
+<text x="2223" y="804" font-family="DejaVu Sans" font-size="12" font-weight="bold" fill="#39754B" clip-path="url(#kit67_1)"><title>Roma: 0; Perugia: 1; Bari: 0; Pisa: 0; Napoli: 0; totale: 1</title>GANZO/A</text>
 <text x="85" y="1685" font-family="DejaVu Sans" font-size="26" font-weight="normal" fill="#18304F">Dimensione = radice del totale di schede che citano la parola; ogni parola conta una volta per scheda.</text>
 <text x="85" y="1730" font-family="DejaVu Sans" font-size="26" font-weight="normal" fill="#18304F">Quote colorate della larghezza = contributo di ciascun kit al totale. Conteggi grezzi, non percentuali normalizzate.</text>
 <text x="85" y="1773" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#18304F">Varianti di genere e numero accorpate; una presenza per gruppo e scheda. Parole condivise mostrate una volta.</text></svg>

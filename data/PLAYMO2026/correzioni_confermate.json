@@ -1,0 +1,221 @@
+{
+  "corrections": [
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 4,
+      "question": "Q3",
+      "value": 0,
+      "confirmation": "molto più"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 4,
+      "question": "Q4",
+      "value": 0,
+      "confirmation": "molto più"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 9,
+      "question": "Q2",
+      "value": "COMPLESSA PER UN’ETÀ COSÌ PICCOLA",
+      "confirmation": "ok maschile mai"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 13,
+      "question": "Q9",
+      "value": 1,
+      "confirmation": "ok maschile mai"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 25,
+      "question": "Q7",
+      "value": 2,
+      "confirmation": "ok maschile mai"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 28,
+      "question": "Q2",
+      "value": "È STATA BELLISIMO E COSÌ MI FA IMPARARE BENE",
+      "confirmation": "ok tutte; confermata lettura frase, refuso conservato"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 56,
+      "question": "Q2",
+      "value": "BELLA ESPERIZIO",
+      "confirmation": "ok tutte; confermata lettura frase, refuso conservato"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 30,
+      "question": "Q5",
+      "value": 0,
+      "confirmation": "sì femminile; conferma delle quattro letture proposte"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 36,
+      "question": "Q4",
+      "value": 0,
+      "confirmation": "sì femminile; conferma delle quattro letture proposte"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 62,
+      "question": "Q11",
+      "value": 1,
+      "confirmation": "sì femminile; conferma delle quattro letture proposte"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 66,
+      "question": "Q9",
+      "value": 0,
+      "confirmation": "sì femminile; conferma delle quattro letture proposte"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 68,
+      "question": "Q6",
+      "value": 0,
+      "confirmation": "ok al blocco di sei letture; refusi conservati"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 74,
+      "question": "Q9",
+      "value": 3,
+      "confirmation": "ok al blocco di sei letture; refusi conservati"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 76,
+      "question": "Q9",
+      "value": 1,
+      "confirmation": "ok al blocco di sei letture; refusi conservati"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 84,
+      "question": "Q10",
+      "value": 7,
+      "confirmation": "ok al blocco di sei letture; refusi conservati"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 86,
+      "question": "Q10",
+      "value": 7,
+      "confirmation": "ok al blocco di sei letture; refusi conservati"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 87,
+      "question": "Q2",
+      "value": "E SSORBELLISIMA E SCIENTIFICA",
+      "confirmation": "ok al blocco di sei letture; refusi conservati"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 90,
+      "question": "Q8",
+      "value": 1,
+      "confirmation": "ok al blocco di sei letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 99,
+      "question": "Q8",
+      "value": 1,
+      "confirmation": "ok al blocco di sei letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 108,
+      "question": "Q8",
+      "value": 1,
+      "confirmation": "ok al blocco di sei letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 114,
+      "question": "Q1",
+      "value": 1,
+      "confirmation": "ok al blocco di sei letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 140,
+      "question": "Q8",
+      "value": 1,
+      "confirmation": "ok al blocco di sei letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 169,
+      "question": "Q2",
+      "value": "PER ME UN RIPASSO UTILE!",
+      "confirmation": "ok al blocco di sei letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 171,
+      "question": "Q8",
+      "value": 0,
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 183,
+      "question": "Q3",
+      "value": 0,
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 233,
+      "question": "Q2",
+      "value": "INTERESSANTE, OPERATIVO",
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 251,
+      "question": "Q3",
+      "value": 0,
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 251,
+      "question": "Q4",
+      "value": 0,
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 251,
+      "question": "Q7",
+      "value": 1,
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 251,
+      "question": "Q8",
+      "value": 0,
+      "confirmation": "ok al blocco finale di otto letture"
+    },
+    {
+      "pdf": "modena_questionari.pdf",
+      "page": 255,
+      "question": "Q11",
+      "value": null,
+      "confirmation": "ok al blocco finale di otto letture"
+    }
+  ]
+}

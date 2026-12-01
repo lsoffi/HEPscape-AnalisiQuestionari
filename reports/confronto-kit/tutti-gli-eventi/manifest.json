@@ -1,10 +1,11 @@
 {
-  "questionnaires": 917,
+  "questionnaires": 1124,
   "kits": {
     "Roma": 271,
     "Perugia": 46,
     "Bari": 98,
-    "Pisa": 502
+    "Pisa": 632,
+    "Napoli": 77
   },
   "samples": [
     [
@@ -42,6 +43,18 @@
       "Lucca",
       "Lucca Comics & Games 2026",
       479
+    ],
+    [
+      "Pisa",
+      "Modena",
+      "PlayMO",
+      130
+    ],
+    [
+      "Napoli",
+      "Napoli",
+      "Futuro Remoto",
+      77
     ]
   ],
   "figures": [

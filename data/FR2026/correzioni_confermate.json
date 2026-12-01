@@ -1,0 +1,91 @@
+{
+  "event": "Futuro Remoto",
+  "corrections": [
+    {
+      "pdf": "3591_001.pdf",
+      "page": 3,
+      "question": "Q10",
+      "value": 1,
+      "label": "11–14",
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3591_001.pdf",
+      "page": 13,
+      "question": "Q2",
+      "value": "bello, stupendo, divertito",
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3591_001.pdf",
+      "page": 23,
+      "question": "Q9",
+      "value": 1,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3591_001.pdf",
+      "page": 31,
+      "question": "Q9",
+      "value": 0,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3591_001.pdf",
+      "page": 38,
+      "question": "Q3",
+      "value": 0,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3591_001.pdf",
+      "page": 53,
+      "question": "Q2",
+      "value": "divertente",
+      "confirmed_by": "utente",
+      "note": "Seconda parola indicata come vuota dall’utente; conservata la parola leggibile divertente."
+    },
+    {
+      "pdf": "3592_174.pdf",
+      "page": 25,
+      "question": "Q7",
+      "value": 2,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3592_174.pdf",
+      "page": 27,
+      "question": "Q2",
+      "value": "bella, interessante, un po’ pesante",
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3592_174.pdf",
+      "page": 44,
+      "question": "Q4",
+      "value": 0,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3592_174.pdf",
+      "page": 54,
+      "question": "Q6",
+      "value": 0,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3592_174.pdf",
+      "page": 70,
+      "question": "Q5",
+      "value": 0,
+      "confirmed_by": "utente"
+    },
+    {
+      "pdf": "3592_174.pdf",
+      "page": 83,
+      "question": "Q11",
+      "value": 0,
+      "confirmed_by": "utente"
+    }
+  ]
+}

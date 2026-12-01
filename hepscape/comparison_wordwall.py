@@ -70,7 +70,7 @@ def generate(texts, kits, output, event):
         85,
         55,
         "HEPscape! · LE PAROLE DI " + " E ".join(k.upper() for k in kits),
-        45 if len(kits) == 4 else 56,
+        36 if len(kits) >= 5 else 45 if len(kits) == 4 else 56,
         bold=True,
     )
     text(
@@ -84,7 +84,7 @@ def generate(texts, kits, output, event):
             85 + j * ((W - 170) / len(kits)),
             215,
             f"● {kit}: {len(texts[j])} risposte",
-            29 if len(kits) == 4 else 33,
+            26 if len(kits) >= 5 else 29 if len(kits) == 4 else 33,
             colors[j],
             True,
         )

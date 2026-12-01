@@ -6,7 +6,7 @@ import unicodedata
 from datetime import datetime
 from pathlib import Path
 
-KITS = ("Roma", "Bari", "Perugia", "Pisa", "Padova")
+KITS = ("Roma", "Bari", "Perugia", "Pisa", "Padova", "Napoli")
 
 
 def normalize(value):
@@ -40,7 +40,7 @@ def destination(args):
                 "Per l’analisi automatica specificare --kit Roma (o un altro kit), --kit tutti, oppure --out."
             )
         kit = input(
-            "Quale kit vuoi analizzare? (Roma, Bari, Perugia, Pisa, Padova, tutti): "
+            "Quale kit vuoi analizzare? (Roma, Bari, Perugia, Pisa, Padova, Napoli, tutti): "
         )
     canonical = {normalize(k): k for k in KITS}
     canonical.update({"tutti": None, "all": None})

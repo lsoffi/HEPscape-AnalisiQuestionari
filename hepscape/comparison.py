@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from .schema import OPTIONS
 
-COLORS = ["#234A8C", "#7BBA48", "#5F8FC4", "#39754B"]
+COLORS = ["#234A8C", "#7BBA48", "#5F8FC4", "#39754B", "#A4528A"]
 
 
 def kit_colors(kits):
@@ -19,6 +19,7 @@ def kit_colors(kits):
         "bari": COLORS[1],
         "pisa": COLORS[2],
         "perugia": COLORS[3],
+        "napoli": COLORS[4],
     }
     return [
         mapping.get(k.casefold(), COLORS[i % len(COLORS)]) for i, k in enumerate(kits)
@@ -145,11 +146,11 @@ def generate(groups, kits, output, event):
         save(fig, slug, title, subtitle)
 
     for part, outcomes in enumerate(
-        [OUTCOMES[:2], OUTCOMES[2:]] if len(kits) == 4 else [OUTCOMES], 1
+        [OUTCOMES[:2], OUTCOMES[2:]] if len(kits) >= 4 else [OUTCOMES], 1
     ):
         stratified(
             10,
-            "05_eta" + (f"_{part}" if len(kits) == 4 else ""),
+            "05_eta" + (f"_{part}" if len(kits) >= 4 else ""),
             "Confronto nelle stesse fasce di età",
             "Fasce originali Q10; esclusi i mancanti in età o esito. Nessuna standardizzazione complessiva.",
             outcomes,
@@ -161,12 +162,12 @@ def generate(groups, kits, output, event):
     total = lambda w: sum(c[w] for c in counters)
     words = sorted(vocab, key=lambda w: (-total(w), w))[:20]
     fig, word_axes = plt.subplots(
-        1, 2 if len(kits) == 4 else 1, figsize=(16, 12), squeeze=False
+        1, 2 if len(kits) >= 4 else 1, figsize=(16, 12), squeeze=False
     )
     for j, (kit, ts, c) in enumerate(zip(kits, texts, counters)):
         for i, w in enumerate(words):
-            ax = word_axes.flat[i // 10] if len(kits) == 4 else word_axes.flat[0]
-            i = i % 10 if len(kits) == 4 else i
+            ax = word_axes.flat[i // 10] if len(kits) >= 4 else word_axes.flat[0]
+            i = i % 10 if len(kits) >= 4 else i
             pct = 100 * c[w] / len(ts) if ts else 0
             ax.barh(i + (j - center) * step, pct, height=step * 0.9, color=colors[j])
             ax.text(
@@ -183,13 +184,13 @@ def generate(groups, kits, output, event):
         or [1]
     )
     for panel, ax in enumerate(word_axes.flat):
-        labels = words[panel * 10 : (panel + 1) * 10] if len(kits) == 4 else words
+        labels = words[panel * 10 : (panel + 1) * 10] if len(kits) >= 4 else words
         ax.set_yticks(range(len(labels)), labels, fontsize=9)
         ax.invert_yaxis()
         ax.set_xlim(0, max_pct * 1.35)
         ax.set_xlabel("% delle risposte Q2 non vuote del kit")
     fig.subplots_adjust(
-        left=0.16 if len(kits) == 4 else 0.24,
+        left=0.16 if len(kits) >= 4 else 0.24,
         right=0.95,
         top=0.85,
         bottom=0.13,
@@ -249,11 +250,13 @@ def generate(groups, kits, output, event):
         "Aumenti dichiarati dopo l’attività; “nessuno” comprende risposte uguali o inferiori a prima.",
     )
     fig, axs = plt.subplots(
-        2 if len(kits) == 4 else 1,
-        2 if len(kits) == 4 else len(kits),
-        figsize=(18, 12 if len(kits) == 4 else 10),
+        2 if len(kits) >= 4 else 1,
+        math.ceil(len(kits) / 2) if len(kits) >= 4 else len(kits),
+        figsize=(18, 12 if len(kits) >= 4 else 10),
         squeeze=False,
     )
+    for unused_ax in list(axs.flat)[len(kits):]:
+        unused_ax.set_visible(False)
     for ax, kit, rs in zip(axs.flat, kits, groups):
         matrix = np.zeros((3, 3), dtype=int)
         for r in rs:

@@ -10,7 +10,7 @@
     "kit": "Tutti i kit",
     "location": "Tutte le location"
   },
-  "questionnaires": 917,
+  "questionnaires": 1124,
   "figures": [
     "01_risposte",
     "02_partecipanti",
@@ -66,23 +66,22 @@
   "workbook": "data/questionari.xlsx",
   "missing": [
     6,
-    171,
-    14,
-    13,
+    210,
+    17,
+    18,
     9,
-    11,
+    13,
     12,
-    39,
-    13,
-    9,
-    13
+    49,
+    17,
+    11,
+    18
   ],
-  "valid_Q2": 746,
+  "valid_Q2": 914,
   "provisional": false,
-  "review": "data/LCG2026/correzioni_confermate.json",
-  "excluded_lucca_pages": [
-    117,
-    175,
-    13
+  "review": [
+    "data/LCG2026/correzioni_confermate.json",
+    "data/FR2026/correzioni_confermate.json",
+    "data/PLAYMO2026/correzioni_confermate.json"
   ]
 }

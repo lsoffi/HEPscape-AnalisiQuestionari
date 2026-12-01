@@ -76,14 +76,18 @@ def prepare():
         writer = csv.writer(stream)
         writer.writerow(['ID', 'nome_pdf', 'pagina_risposte', 'domanda', 'originale', 'correzione', 'confermato'])
         writer.writerows(audit)
+    from integra_napoli import prepare as prepare_napoli
+    napoli_audit = prepare_napoli()
+    from integra_modena import prepare as prepare_modena
+    modena_audit = prepare_modena()
     combined, provenance = [], []
-    for source in [ROOT/'data/ern2026/questionari_verificati.json', ROOT/'data/LIC2026/questionari.json', SOURCE.parent/'questionari.json']:
+    for source in [ROOT/'data/ern2026/questionari_verificati.json', ROOT/'data/LIC2026/questionari.json', SOURCE.parent/'questionari.json', ROOT/'data/FR2026/questionari.json', ROOT/'data/PLAYMO2026/questionari.json']:
         data = json.loads(source.read_text())
         validate(data, require_review=True)
         combined.extend([{**r, 'event': data['event']} for r in data['records']])
         provenance.append(dict(path=str(source.relative_to(ROOT)), questionnaires=len(data['records']),
                                sha256=hashlib.sha256(source.read_bytes()).hexdigest()))
-    assert len(combined) == 917 and len({r['id'] for r in combined}) == 917
+    assert len(combined) == 1124 and len({r['id'] for r in combined}) == 1124
     canonical = dict(version=1, event='Tutti gli eventi', records=combined, sources=provenance)
     validate(canonical, require_review=True)
     (ROOT/'data/questionari.json').write_text(json.dumps(canonical, ensure_ascii=False, indent=2)+'\n')
@@ -102,11 +106,11 @@ def prepare():
                     r['city'], r['kit'], 'Confermata', r.get('source_sha256', ''), r['event']])
     analysis = [r[:14] for r in coded]
     lucca = [r for r in analysis if r[12]=='Lucca']
-    stats = dict(total=917, lucca=479, corrections=len(applied), excluded_sheets=len(excluded), pending_cells=0,
+    stats = dict(total=len(combined), lucca=479, napoli=77, modena=130, napoli_corrections=len(napoli_audit), corrections=len(applied), excluded_sheets=len(excluded), pending_cells=0,
                  kits=dict(Counter(r[13] for r in analysis)),
                  blank_by_question={q: sum(r['answers'][q] is None for r in records) for q in QUESTIONS})
     payload = dict(options=OPTIONS, headers=headers, rawheaders=rawheaders, metadata=metadata, coded=coded, raw=raw,
-                   audit=audit, analysis=analysis, lucca_analysis=lucca, provenance=provenance, stats=stats)
+                   audit=audit, napoli_audit=napoli_audit, modena_audit=modena_audit, analysis=analysis, lucca_analysis=lucca, provenance=provenance, stats=stats)
     (OUT/'payload.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2)+'\n')
     print(json.dumps(stats, ensure_ascii=False))
     return payload
@@ -115,9 +119,11 @@ def prepare():
 def reports(payload=None, *, overall_only=False):
     from hepscape.plots import generate
     rows = read_workbook(WORKBOOK)
-    assert len(rows) == 917
+    assert len(rows) == len(json.loads((ROOT/'data/questionari.json').read_text())['records'])
     selections = [(ROOT/'reports/complessivo', 'Tutti gli eventi', None, None),
-                  (ROOT/'kits/pisa/lucca/LCG2026', EVENT, 'Pisa', 'Lucca')]
+                  (ROOT/'kits/pisa/lucca/LCG2026', EVENT, 'Pisa', 'Lucca'),
+                  (ROOT/'kits/napoli/napoli/FR2026', 'Futuro Remoto', 'Napoli', 'Napoli'),
+                  (ROOT/'kits/pisa/modena/PLAYMO2026', 'PlayMO', 'Pisa', 'Modena')]
     if overall_only:
         selections = selections[:1]
     for output, event, kit, city in selections:
@@ -126,8 +132,11 @@ def reports(payload=None, *, overall_only=False):
         path = output/'manifest.json'
         manifest = json.loads(path.read_text())
         manifest.update(workbook='data/questionari.xlsx', provisional=False,
-                        review='data/LCG2026/correzioni_confermate.json',
-                        excluded_lucca_pages=[117, 175, 13])
+                        review=['data/PLAYMO2026/correzioni_confermate.json'] if city == 'Modena' else
+                               ['data/FR2026/correzioni_confermate.json'] if kit == 'Napoli' else
+                               ['data/LCG2026/correzioni_confermate.json'] if kit == 'Pisa' else
+                               ['data/LCG2026/correzioni_confermate.json', 'data/FR2026/correzioni_confermate.json', 'data/PLAYMO2026/correzioni_confermate.json'],
+                        excluded_lucca_pages=[] if city in ('Napoli', 'Modena') else [117, 175, 13])
         path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
 
 

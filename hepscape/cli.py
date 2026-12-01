@@ -48,7 +48,7 @@ def parser():
     )
     pl.add_argument(
         "--kit",
-        help="Kit da analizzare: Roma, Bari, Perugia, Pisa, Padova oppure tutti",
+        help="Kit da analizzare: Roma, Bari, Perugia, Pisa, Padova, Napoli oppure tutti",
     )
     scope = pl.add_mutually_exclusive_group()
     scope.add_argument(

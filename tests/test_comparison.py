@@ -52,9 +52,11 @@ def test_colors_follow_kit_identity():
     assert kit_colors(["Pisa", "Bari", "Perugia", "Roma"]) == list(
         reversed(kit_colors(["Roma", "Perugia", "Bari", "Pisa"]))
     )
+    assert len(set(kit_colors(["Roma", "Perugia", "Bari", "Pisa", "Napoli"]))) == 5
 
 
-def test_four_kit_wordwall_preserves_counts_and_colors(tmp_path):
+@pytest.mark.parametrize('include_napoli', [False, True])
+def test_multi_kit_wordwall_preserves_counts_and_colors(tmp_path, include_napoli):
     import csv
     from hepscape.comparison_wordwall import generate
 
@@ -65,14 +67,17 @@ def test_four_kit_wordwall_preserves_counts_and_colors(tmp_path):
         ["INTERESSANTE DIVERTENTE"],
         ["INTERESSANTE PUZZLE"],
     ]
+    if include_napoli:
+        kits.append('Napoli')
+        texts.append(['INTERESSANTE SCOPERTA'])
     generate(texts, kits, tmp_path, "Test")
     with (tmp_path / "word_wall_insieme.csv").open(encoding="utf-8-sig") as f:
         words = {r["parola"]: r for r in csv.DictReader(f)}
-    assert words["INTERESSANTE"]["totale"] == "4"
+    assert words["INTERESSANTE"]["totale"] == str(len(kits))
     assert words["CURIOSO/A"]["Perugia"] == "1"
     assert words["CURIOSO/A"]["Roma"] == "0"
     for kit in kits:
-        assert float(words["INTERESSANTE"][f"quota_{kit}"]) == 0.25
+        assert float(words["INTERESSANTE"][f"quota_{kit}"]) == pytest.approx(1 / len(kits))
     svg = (tmp_path / "12_word_wall_insieme.svg").read_text()
     assert "#39754B" in svg and "Pisa: 1 risposte" in svg
 

@@ -1,4 +1,4 @@
-HEPscape! - Analisi descrittiva di 917 questionari | Tutti gli eventi
+HEPscape! - Analisi descrittiva di 1124 questionari | Tutti gli eventi
 Il campione riguarda esclusivamente HEPscape!, non tutte le attività degli eventi di raccolta.
 Palette dal sito https://web.infn.it/hepscape/: blu #234A8C / #335BA6, azzurro #5F8FC4, verde #7BBA48.
 Fonte: data/questionari.xlsx - workbook principale unico, foglio Dati codificati.

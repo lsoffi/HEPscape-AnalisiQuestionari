@@ -20,7 +20,7 @@ function sheet(name,rows,headerRow,widths){
 const title=[`HEPscape! - ${p.stats.total} questionari - tutti gli eventi`];
 const meta=p.metadata.map(x=>x.map(v=>v??''));
 
-const codedRows=[title,...meta,['Workbook principale unico. Lucca: 479 schede, 29 correzioni confermate, 3 esclusioni integrali.'],['Fonti: ERN2026, LIC2026, data/LCG2026/trascrizione_originale.tsv'],p.headers,...p.coded].map(r=>Array.from({length:15},(_,i)=>r[i]??null));
+const codedRows=[title,...meta,['Workbook unico. Lucca: 479 schede; Napoli: 77 schede; Modena: 130 schede (kit Pisa).'],['Fonti: ERN2026, LIC2026, LCG2026, FR2026, PLAYMO2026 (Modena)'],p.headers,...p.coded].map(r=>Array.from({length:15},(_,i)=>r[i]??null));
 const s=sheet('Dati codificati',codedRows,5,[48,24,58]);
 s.getRange('A1:O1').merge();s.getRange('A4:O4').merge();s.getRange('A5:O5').merge();
 s.getRange('A1').values=[[title[0]]];s.getRange('A4').values=[[codedRows[3][0]]];s.getRange('A5').values=[[codedRows[4][0]]];
@@ -36,12 +36,16 @@ for(const [q, labels] of Object.entries(p.options)) {
 const raw=sheet('Risposte originali',[p.rawheaders,...p.raw],0,[48,28,65,28,28,28,28,24,24,25,25,25,70,52,20,20,26,35,32]);
 const rev=sheet('Revisioni Lucca',[['ID','PDF','Pagina','Domanda','Risposta originale','Correzione','Confermato'],...p.audit],0,[50,45,10,12,66,35,16]);
 rev.getRange(`F2:G${p.audit.length+1}`).format.fill='#E8F1DC';
+const napoli=sheet('Revisioni Napoli',[['ID','PDF','Pagina','Domanda','Risposta originale','Correzione','Confermato'],...p.napoli_audit],0,[50,45,10,12,66,35,16]);
+napoli.getRange(`F2:G${p.napoli_audit.length+1}`).format.fill='#E8F1DC';
+const modena=sheet('Revisioni Modena',[['ID','PDF','Pagina','Domanda','Risposta originale','Correzione','Confermato'],...p.modena_audit],0,[50,45,10,12,66,35,16]);
+modena.getRange(`F2:G${p.modena_audit.length+1}`).format.fill='#E8F1DC';
 raw.getRange(`A2:S${p.raw.length+1}`).format.rowHeight=80;
 wb.recalculate();
 console.log((await wb.inspect({kind:'table',range:"'Dati codificati'!A444:O447",include:'values',tableMaxRows:4,tableMaxCols:5})).ndjson);
 console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#NUM!',options:{useRegex:true,maxResults:10},summary:'Formula errors'})).ndjson);
 await fs.mkdir(`${root}/data`,{recursive:true});
-for(const [name,range,file] of [['Dati codificati','A1:D8','workbook-coded.png'],['Risposte originali','A1:D5','workbook-originals.png'],['Revisioni Lucca','B1:G7','workbook-review.png']]){
+for(const [name,range,file] of [['Dati codificati','A1001:D1005','workbook-coded.png'],['Risposte originali','A1000:D1003','workbook-originals.png'],['Revisioni Modena','B1:G7','workbook-review.png']]){
  const blob=await wb.render({sheetName:name,range,scale:1.5});await fs.writeFile(`${root}/work/lucca-20261103/${file}`,new Uint8Array(await blob.arrayBuffer()));
 }
 await (await SpreadsheetFile.exportXlsx(wb)).save(`${root}/data/questionari.xlsx`);

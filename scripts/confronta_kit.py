@@ -1,4 +1,4 @@
-"""Confronto descrittivo di tutte le domande chiuse fra due, tre o quattro kit."""
+"""Confronto descrittivo di tutte le domande chiuse fra due e cinque kit."""
 
 import argparse
 import csv
@@ -37,10 +37,10 @@ def main():
     p.add_argument("--out", default="reports/confronto-roma-bari-pisa/ERN2026")
     p.add_argument("--event", default="Evento ERNEST - ERN 2026")
     args = p.parse_args()
-    if len(args.kits) not in (2, 3, 4) or len(
+    if len(args.kits) not in (2, 3, 4, 5) or len(
         set(k.casefold() for k in args.kits)
     ) != len(args.kits):
-        p.error("Scegli da due a quattro kit distinti.")
+        p.error("Scegli da due a cinque kit distinti.")
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     rows = read_workbook(args.workbook, include_event=True)
@@ -69,8 +69,9 @@ def main():
     table = []
     questions = list(TITLES)
     for start in range(0, len(questions), 4):
+        one_row = len(groups) >= 4 and start == 8
         fig, axes = plt.subplots(
-            1 if len(groups) == 4 and start == 8 else 2, 2, figsize=(16, 12)
+            1 if one_row else 2, 2, figsize=(16, 12)
         )
         for ax, q in zip(axes.flat, questions[start : start + 4]):
             idx = int(q[1:])
@@ -94,7 +95,7 @@ def main():
                         y[k] + (j - center) * step,
                         f"{pc:.1f}%",
                         va="center",
-                        fontsize=7 if len(groups) == 4 else 8,
+                        fontsize=7 if len(groups) >= 4 else 8,
                     )
                     table.append([q, kit, labels[k], count, n, len(rs) - n, pc])
             ax.set_yticks(y, labels)
@@ -105,8 +106,9 @@ def main():
             ax.set_title(q + " · " + TITLES[q], loc="left", fontweight="bold")
             ax.legend(
                 loc="upper center",
-                bbox_to_anchor=(0.5, -0.19),
+                bbox_to_anchor=(0.5, -0.10 if one_row else -0.19),
                 fontsize=8,
+                ncol=2 if len(groups) >= 4 else 1,
                 frameon=False,
             )
         for ax in list(axes.flat)[len(questions[start : start + 4]) :]:
@@ -132,7 +134,7 @@ def main():
             fontsize=10,
         )
         fig.subplots_adjust(
-            left=0.17, right=0.96, top=0.85, bottom=0.13, hspace=0.85, wspace=0.6
+            left=0.17, right=0.96, top=0.85, bottom=0.23 if one_row else 0.17, hspace=0.85, wspace=0.6
         )
         name = f"confronto_{start//4+1:02d}"
         fig.savefig(out / (name + ".png"), dpi=160)
